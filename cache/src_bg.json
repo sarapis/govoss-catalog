@@ -2565,6 +2565,22 @@
  {
   "country": "BG",
   "desc_lang": "bg",
+  "entry_url": "https://github.com/governmentbg/PEU-New",
+  "is_fork": false,
+  "last_activity": "2026-11-11T13:38:19Z",
+  "license": "EUPL-1.2",
+  "name": "PEU-New",
+  "repo": "https://github.com/governmentbg/PEU-New",
+  "repo_key": "github.com/governmentbg/peu-new",
+  "repo_owner": "governmentbg",
+  "short_desc": "\u0420\u0414-20-35/15.07.2025  \u0420\u0430\u0437\u0432\u0438\u0442\u0438\u0435 \u0438 \u043d\u0430\u0434\u0433\u0440\u0430\u0436\u0434\u0430\u043d\u0435 \u043d\u0430 \u041f\u0415\u0423 (\u043f\u043e\u0440\u0442\u0430\u043b \u043d\u0430 \u0435\u043b\u0435\u043a\u0442\u0440\u043e\u043d\u043d\u043e\u0442\u043e \u0443\u043f\u0440\u0430\u0432\u043b\u0435\u043d\u0438\u0435) \u0438\u0437\u043f\u043e\u043b\u0437\u0432\u0430\u0439\u043a\u0438 Open source \u0442\u0435\u0445\u043d\u043e\u043b\u043e\u0433\u0438\u0438",
+  "source": "BG/governmentbg",
+  "stars": 0,
+  "tier": "index"
+ },
+ {
+  "country": "BG",
+  "desc_lang": "bg",
   "entry_url": "https://github.com/governmentbg/PFG",
   "is_fork": false,
   "last_activity": "2026-08-11T07:23:31Z",

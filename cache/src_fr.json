@@ -82,7 +82,7 @@
    "other",
    "\u00e9ducation"
   ],
-  "version": "26.05"
+  "version": "26.06"
  },
  {
   "country": "FR",
@@ -668,6 +668,7 @@
    "CNRS",
    "Centre Hospitalier de SAINT-LAURENT-DU-PONT",
    "DINUM",
+   "INRAE",
    "Institut Laue Langevin (ILL)",
    "MD",
    "MEN",
@@ -884,7 +885,7 @@
    "Sorbonne Universit\u00e9",
    "other"
   ],
-  "version": "11.0.27",
+  "version": "11.0.29",
   "wikidata": "Q507430"
  },
  {
@@ -993,7 +994,7 @@
   "used_by": [
    "MI"
   ],
-  "version": "release_5.10.0"
+  "version": "release_5.11.0"
  },
  {
   "country": "FR",
@@ -1204,15 +1205,21 @@
    "accessibilit\u00e9",
    "assistant",
    "web",
-   "accessibility"
+   "accessibility",
+   "a11y",
+   "a11y-testing",
+   "audit",
+   "rgaa",
+   "wcag",
+   "web-extension"
   ],
-  "landing": "https://assistant-rgaa.empreintedigitale.fr/",
+  "landing": "https://assistant-rgaa.boscop.fr",
   "license": "MIT",
   "name": "Assistant RGAA",
   "note": "recommended to public agents; not necessarily gov-authored",
   "recommended_for_gov": true,
-  "repo": "https://github.com/empreinte-digitale/assistant-rgaa",
-  "repo_key": "github.com/empreinte-digitale/assistant-rgaa",
+  "repo": "https://github.com/boscop-fr/assistant-rgaa",
+  "repo_key": "github.com/boscop-fr/assistant-rgaa",
   "short_desc": "V\u00e9rification des r\u00e8gles d'accessibilit\u00e9 d'une application web",
   "sill_id": 13,
   "source": "FR/sill",
@@ -1220,8 +1227,7 @@
   "used_by": [
    "DINUM"
   ],
-  "version": "2.1.2",
-  "wikidata": "Q98731896"
+  "version": "v2.1.0"
  },
  {
   "categories": [
@@ -1836,7 +1842,7 @@
    "Setra_5192",
    "other"
   ],
-  "version": "5.2",
+  "version": "5.3",
   "wikidata": "Q173136"
  },
  {
@@ -1907,6 +1913,7 @@
   "tier": "index",
   "used_by": [
    "Institut Laue Langevin (ILL)",
+   "La Rochelle Universit\u00e9",
    "MI",
    "Mairie de Saint-Joseph (La R\u00e9union)"
   ]
@@ -1981,7 +1988,7 @@
    "MEN",
    "ville de claix"
   ],
-  "version": "v26.09.2"
+  "version": "v26.09.3"
  },
  {
   "categories": [
@@ -2379,13 +2386,7 @@
   "short_desc": "Domain-specific programming language designed for deriving correct-by-construction implementations from legislative texts",
   "software_type": "standalone/other",
   "source": "FR/awesome-codegouvfr",
-  "tier": "publiccode",
-  "used_by": [
-   {
-    "name": "Direction G\u00e9n\u00e9rale des Finances Publiques (DGFiP)",
-    "url": "https://gitlab.adullact.net/dgfip/ir-catala"
-   }
-  ]
+  "tier": "publiccode"
  },
  {
   "country": "FR",
@@ -2656,7 +2657,37 @@
    "MEN",
    "PREF"
   ],
-  "version": "v1.7.2"
+  "version": "v1.7.3"
+ },
+ {
+  "country": "FR",
+  "desc_lang": "fr",
+  "desc_src": "Logiciel de gestion de produits chimiques",
+  "desc_src_lang": "fr",
+  "entry_url": "https://code.gouv.fr/sill/detail?name=Chimith%C3%A8que",
+  "keywords": [
+   "chimie",
+   "chemistry",
+   "gestion",
+   "management",
+   "inventaire",
+   "inventory",
+   "database",
+   "golang"
+  ],
+  "license": "GPL-3.0-only",
+  "name": "Chimith\u00e8que",
+  "note": "recommended to public agents; not necessarily gov-authored",
+  "recommended_for_gov": true,
+  "repo": "https://github.com/tbellembois/gochimitheque",
+  "repo_key": "github.com/tbellembois/gochimitheque",
+  "short_desc": "Logiciel de gestion de produits chimiques",
+  "sill_id": 228,
+  "source": "FR/sill",
+  "tier": "index",
+  "used_by": [
+   "Universit\u00e9 Clermont Auvergne"
+  ]
  },
  {
   "country": "FR",
@@ -2801,7 +2832,7 @@
   "used_by": [
    "other"
   ],
-  "version": "v4.2.1"
+  "version": "v4.2.3"
  },
  {
   "country": "FR",
@@ -3423,7 +3454,7 @@
    "IGN",
    "MEN"
   ],
-  "version": "2.11.1"
+  "version": "2.11.2"
  },
  {
   "country": "FR",
@@ -3829,7 +3860,7 @@
   "used_by": [
    "MI"
   ],
-  "version": "v16.2.1"
+  "version": "v16.3.0"
  },
  {
   "categories": [
@@ -4115,7 +4146,7 @@
    "administration centrale",
    "other"
   ],
-  "version": "26.2.4"
+  "version": "26.2.5"
  },
  {
   "categories": [
@@ -4191,6 +4222,7 @@
    "DREAL Occitanie",
    "D\u00e9partement de la Vend\u00e9e",
    "Education Nationale",
+   "INRAE",
    "IRD: Institut de Recherche pour le D\u00e9veloppement",
    "Institut Laue Langevin (ILL)",
    "MC",
@@ -4214,6 +4246,7 @@
    "Universit\u00e9 de Franche-Comt\u00e9",
    "Universit\u00e9 de Guyane",
    "Universit\u00e9 de technologie de Compi\u00e8gne",
+   "Universit\u00e9 de technologie de Troyes",
    "Ville de Rive de Gier",
    "academie de Lyon",
    "other",
@@ -4876,7 +4909,7 @@
    "Instituts Nationaux Polytechniques (INP)",
    "PREF"
   ],
-  "version": "24.0.1",
+  "version": "24.0.3",
   "wikidata": "Q2076540"
  },
  {
@@ -5458,7 +5491,7 @@
    "Universit\u00e9 Le Havre Normandie",
    "other"
   ],
-  "version": "v1.12.34-rc.0"
+  "version": "v1.12.34-rc.1"
  },
  {
   "country": "FR",
@@ -5923,6 +5956,7 @@
    "IMT Atlantique",
    "IUT de St NAZAIRE",
    "Institut Agro",
+   "MEN",
    "MESR",
    "MESRI: Minist\u00e8re de l'Enseignement Sup\u00e9rieur, de la Recherche et de l'Innovation",
    "Nantes universit\u00e9 ",
@@ -6150,7 +6184,7 @@
    "universit\u00e9 de guyane",
    "\u00e9ducation"
   ],
-  "version": "3.71.1",
+  "version": "3.72.0",
   "wikidata": "Q300662"
  },
  {
@@ -6498,7 +6532,7 @@
    "MEN",
    "MESR"
   ],
-  "version": "weekly-2026.11.04"
+  "version": "weekly-2026.11.11"
  },
  {
   "categories": [
@@ -7423,6 +7457,7 @@
    "IEP Aix-en-provence",
    "IGN",
    "INRAE",
+   "La Rochelle Universit\u00e9",
    "MEN",
    "MEN - DNE - ETNA - \u00c9quipe nationale Nuage",
    "MESR",
@@ -7437,7 +7472,7 @@
    "Universit\u00e9 Le Havre Normandie",
    "other"
   ],
-  "version": "2.56.0",
+  "version": "2.56.1",
   "wikidata": "Q186055"
  },
  {
@@ -7663,7 +7698,7 @@
    "Universit\u00e9 de Lille",
    "other"
   ],
-  "version": "12.0.1"
+  "version": "12.0.2"
  },
  {
   "country": "FR",
@@ -7990,36 +8025,6 @@
   "wikidata": "Q7095747"
  },
  {
-  "categories": [
-   "Web Applications"
-  ],
-  "country": "FR",
-  "desc_lang": "fr",
-  "desc_src": "Logiciel de gestion de produits chimiques",
-  "desc_src_lang": "fr",
-  "entry_url": "https://code.gouv.fr/sill/detail?name=gochimitheque",
-  "keywords": [
-   "chimie",
-   "chemistry",
-   "gestion",
-   "management",
-   "inventaire",
-   "inventory",
-   "database",
-   "golang"
-  ],
-  "license": "GPL-3.0-only",
-  "name": "gochimitheque",
-  "note": "recommended to public agents; not necessarily gov-authored",
-  "recommended_for_gov": true,
-  "repo": "https://github.com/tbellembois/gochimitheque",
-  "repo_key": "github.com/tbellembois/gochimitheque",
-  "short_desc": "Logiciel de gestion de produits chimiques",
-  "sill_id": 228,
-  "source": "FR/sill",
-  "tier": "index"
- },
- {
   "country": "FR",
   "desc_lang": "fr",
   "desc_src": "Outil de conception d'eCRF (electronic case report form)",
@@ -8295,7 +8300,7 @@
    "MESR",
    "Minist\u00e8re des arm\u00e9es"
   ],
-  "version": "core_4.13.8"
+  "version": "core_4.13.9"
  },
  {
   "country": "FR",
@@ -8354,7 +8359,7 @@
    "amU",
    "other"
   ],
-  "version": "v1.4.444-g6f53d1d595"
+  "version": "v1.4.505-g1b5fb053eb"
  },
  {
   "country": "FR",
@@ -8403,6 +8408,7 @@
    "DIPN13",
    "ENSCR",
    "Eurom\u00e9tropole de Strasbourg",
+   "INRAE",
    "MEF/SG/DSCI",
    "MI",
    "MTE",
@@ -8480,7 +8486,7 @@
    "MI",
    "MI/SG/DTNUM/SDAIT/BS"
   ],
-  "version": "26.2.2",
+  "version": "27.0.1",
   "wikidata": "Q5618801"
  },
  {
@@ -8844,7 +8850,7 @@
    "CNRS",
    "DINUM"
   ],
-  "version": "7.0.12"
+  "version": "7.0.13"
  },
  {
   "country": "FR",
@@ -8885,7 +8891,11 @@
   "keywords": [
    "javascript",
    "hypermedia",
-   "HTML"
+   "HTML",
+   "hateoas",
+   "htmx",
+   "hyperscript",
+   "rest"
   ],
   "landing": "https://htmx.org",
   "license": "2-clause BSD",
@@ -8901,8 +8911,7 @@
   "used_by": [
    "MI"
   ],
-  "version": "4.0.1",
-  "wikidata": "Q109462071"
+  "version": "v4.0.1"
  },
  {
   "country": "FR",
@@ -9069,7 +9078,7 @@
   "used_by": [
    "DGFIP"
   ],
-  "version": "v3.4.0-rc.3"
+  "version": "v3.4.1"
  },
  {
   "country": "FR",
@@ -9916,7 +9925,7 @@
    "Universit\u00e9 de Limoges",
    "administration centrale"
   ],
-  "version": "v7.7.0b0"
+  "version": "v7.7.0b1"
  },
  {
   "country": "FR",
@@ -10459,7 +10468,7 @@
    "Institut Laue Langevin (ILL)",
    "MS"
   ],
-  "version": "26.8.1"
+  "version": "26.8.2"
  },
  {
   "categories": [
@@ -10887,7 +10896,7 @@
   "sill_id": 601,
   "source": "FR/sill",
   "tier": "index",
-  "version": "v0.26.0"
+  "version": "v0.27.0"
  },
  {
   "country": "FR",
@@ -11017,7 +11026,7 @@
    "CNRS",
    "DGDDI"
   ],
-  "version": "v13.40.0"
+  "version": "v13.42.0"
  },
  {
   "categories": [
@@ -11317,7 +11326,7 @@
    "pr\u00e9fecture 81",
    "universit\u00e9 lumi\u00e8re lyon 2"
   ],
-  "version": "26.2.7"
+  "version": "26.8.3"
  },
  {
   "categories": [
@@ -11396,6 +11405,7 @@
    "CentraleSup\u00e9lec",
    "DGDDI",
    "DREAL Pays Loire/SCTE/CSD",
+   "La Rochelle Universit\u00e9",
    "Lyc\u00e9e des m\u00e9tiers entre Meurthe et Sanon",
    "MA",
    "MEAE",
@@ -12200,51 +12210,6 @@
   "version": "5.14.2"
  },
  {
-  "categories": [
-   "Project Management & Collaboration"
-  ],
-  "country": "FR",
-  "desc_lang": "fr",
-  "desc_src": "Logiciel libre de messagerie instantan\u00e9e.",
-  "desc_src_lang": "fr",
-  "entry_url": "https://code.gouv.fr/sill/detail?name=Mattermost",
-  "keywords": [
-   "messagerie",
-   "messaging",
-   "chat",
-   "collaboration",
-   "\u00e9quipe",
-   "team",
-   "communication",
-   "golang",
-   "hacktoberfest",
-   "mattermost"
-  ],
-  "landing": "https://mattermost.com",
-  "license": "MIT licence",
-  "name": "Mattermost",
-  "note": "recommended to public agents; not necessarily gov-authored",
-  "recommended_for_gov": true,
-  "repo": "https://github.com/mattermost/mattermost",
-  "repo_key": "github.com/mattermost/mattermost",
-  "short_desc": "Logiciel libre de messagerie instantan\u00e9e.",
-  "sill_id": 291,
-  "source": "FR/sill",
-  "tier": "index",
-  "used_by": [
-   "ANCT",
-   "Acad\u00e9mie de Mayotte",
-   "Acad\u00e9mie de Rennes",
-   "CNRS",
-   "DGAC",
-   "GRETA",
-   "INRAE",
-   "MS",
-   "Universit\u00e9 de Bordeaux"
-  ],
-  "version": "v12.1.0"
- },
- {
   "country": "FR",
   "desc_lang": "fr",
   "desc_src": "logiciel libre de calcul formel",
@@ -12700,9 +12665,10 @@
    "database",
    "NoSQL",
    "syst\u00e8me de gestion de base de donn\u00e9es",
-   "DBMS"
+   "DBMS",
+   "c-plus-plus"
   ],
-  "landing": "https://www.mongodb.com/products/platform",
+  "landing": "https://www.mongodb.com/",
   "license": "N/A",
   "name": "MongoDB",
   "note": "recommended to public agents; not necessarily gov-authored",
@@ -12716,8 +12682,7 @@
   "used_by": [
    "MEN"
   ],
-  "version": "8.3.8",
-  "wikidata": "Q1165204"
+  "version": "show"
  },
  {
   "categories": [
@@ -12858,6 +12823,7 @@
    "INRAE",
    "INSEE",
    "Instituts Nationaux Polytechniques (INP)",
+   "La Rochelle Universit\u00e9",
    "Laboratoire national de m\u00e9trologie et d'essais",
    "Lyc\u00e9e Blaise Pascal",
    "Lyc\u00e9e les Lombards",
@@ -12954,6 +12920,7 @@
    "IRD: Institut de Recherche pour le D\u00e9veloppement",
    "IUT GMP Amiens",
    "Instituts Nationaux Polytechniques (INP)",
+   "La Rochelle Universit\u00e9",
    "MEN",
    "MEN - DNE - ETNA - \u00c9quipe nationale Nuage",
    "MESR",
@@ -12976,7 +12943,7 @@
    "acad\u00e9mie de montpellier",
    "other"
   ],
-  "version": "159.0",
+  "version": "160.0",
   "wikidata": "Q483604"
  },
  {
@@ -13242,7 +13209,7 @@
    "MTE",
    "R\u00e9gion bretagne"
   ],
-  "version": "v4.1"
+  "version": "v4.2"
  },
  {
   "country": "FR",
@@ -13483,7 +13450,7 @@
    "MD",
    "Nantes M\u00e9tropole"
   ],
-  "version": "v4.7.4"
+  "version": "v4.7.5"
  },
  {
   "country": "FR",
@@ -13669,7 +13636,7 @@
    "m2A",
    "other"
   ],
-  "version": "v35.0.3rc1"
+  "version": "v35.0.3"
  },
  {
   "categories": [
@@ -13867,7 +13834,7 @@
    "MEAE",
    "MS"
   ],
-  "version": "26.13.0"
+  "version": "26.13.1"
  },
  {
   "country": "FR",
@@ -13960,7 +13927,7 @@
    "iut d'auxerre",
    "other"
   ],
-  "version": "8.9.9"
+  "version": "8.9.9.1"
  },
  {
   "country": "FR",
@@ -14023,9 +13990,10 @@
   "tier": "index",
   "used_by": [
    "Acad\u00e9mie de Nancy-Metz",
-   "DGFIP"
+   "DGFIP",
+   "INRAE"
   ],
-  "version": "7.4-rc2",
+  "version": "7.4-rc3",
   "wikidata": "Q14579"
  },
  {
@@ -14468,7 +14436,7 @@
    "Sciences Po",
    "VIGINUM"
   ],
-  "version": "v0.40.15-rc1"
+  "version": "v0.40.16"
  },
  {
   "country": "FR",
@@ -14713,7 +14681,7 @@
    "INSEE",
    "MINEFI-SAFI"
   ],
-  "version": "web-v5.9.0-rc.1"
+  "version": "web-v5.10.0-rc.1"
  },
  {
   "country": "FR",
@@ -15089,7 +15057,7 @@
   "used_by": [
    "VIGINUM"
   ],
-  "version": "7.261106.0"
+  "version": "7.261109.3"
  },
  {
   "categories": [
@@ -15291,7 +15259,7 @@
   "used_by": [
    "DINUM"
   ],
-  "version": "0.9.1",
+  "version": "0.9.2",
   "wikidata": "Q140290134"
  },
  {
@@ -15502,7 +15470,7 @@
    "Prefecture 974",
    "Universit\u00e9 Grenoble Alpes"
   ],
-  "version": "v17.9.6"
+  "version": "v17.9.7"
  },
  {
   "country": "FR",
@@ -16003,7 +15971,7 @@
    "MI/SG/DTNUM/SDAS/BACI/SCPI",
    "MJ"
   ],
-  "version": "w2026-11-02"
+  "version": "w2026-11-11"
  },
  {
   "country": "FR",
@@ -16034,7 +16002,7 @@
   "sill_id": 586,
   "source": "FR/sill",
   "tier": "index",
-  "version": "v2.4.0-rc.5"
+  "version": "v2.4.0"
  },
  {
   "categories": [
@@ -16170,7 +16138,49 @@
    "MASAF : Minist\u00e8re de l'Agriculture et de la Souverainet\u00e9 Alimentaire et de la For\u00eat",
    "PREF"
   ],
-  "version": "pandoc-server-0.1.4.2"
+  "version": "pandoc-server-0.1.4.3"
+ },
+ {
+  "country": "FR",
+  "desc_lang": "fr",
+  "desc_src": "Logiciel libre de messagerie instantan\u00e9e.",
+  "desc_src_lang": "fr",
+  "entry_url": "https://code.gouv.fr/sill/detail?name=pandoc",
+  "keywords": [
+   "messagerie",
+   "messaging",
+   "chat",
+   "collaboration",
+   "\u00e9quipe",
+   "team",
+   "communication",
+   "golang",
+   "hacktoberfest",
+   "mattermost"
+  ],
+  "landing": "https://mattermost.com",
+  "license": "MIT licence",
+  "name": "pandoc",
+  "note": "recommended to public agents; not necessarily gov-authored",
+  "recommended_for_gov": true,
+  "repo": "https://github.com/mattermost/mattermost",
+  "repo_key": "github.com/mattermost/mattermost",
+  "short_desc": "Logiciel libre de messagerie instantan\u00e9e.",
+  "sill_id": 291,
+  "source": "FR/sill",
+  "tier": "index",
+  "used_by": [
+   "ANCT",
+   "Acad\u00e9mie de Mayotte",
+   "Acad\u00e9mie de Rennes",
+   "CNRS",
+   "DGAC",
+   "GRETA",
+   "INRAE",
+   "MS",
+   "Universit\u00e9 de Bordeaux"
+  ],
+  "version": "v12.1.0"
  },
  {
   "country": "FR",
@@ -16263,6 +16273,7 @@
    "Acad\u00e9mie de Nancy-Metz",
    "DDT53",
    "DRIEAT",
+   "Education Nationale",
    "MI",
    "SSIC",
    "sdis62"
@@ -16290,7 +16301,7 @@
   "sill_id": 528,
   "source": "FR/sill",
   "tier": "index",
-  "version": "11.31.1",
+  "version": "11.34.0",
   "wikidata": "Q16529629"
  },
  {
@@ -16385,6 +16396,7 @@
    "Universit\u00e9 Paris 1 Panth\u00e9on-Sorbonne",
    "Universit\u00e9 d'Angers",
    "Universit\u00e9 de Lorraine",
+   "acad\u00e9mie de Grenoble",
    "administration centrale",
    "irsn",
    "mairie de Croix-mare",
@@ -16433,7 +16445,7 @@
    "R\u00e9seau Canop\u00e9",
    "Setra_5192"
   ],
-  "version": "v8.3.2"
+  "version": "v9.0.0-rc.1"
  },
  {
   "country": "FR",
@@ -16501,7 +16513,7 @@
   "used_by": [
    "MI"
   ],
-  "version": "2.18.6",
+  "version": "2.19.1",
   "wikidata": "Q111586053"
  },
  {
@@ -16838,7 +16850,7 @@
    "MD",
    "UMR 7357 : Laboratoire ICube"
   ],
-  "version": "16.4.0"
+  "version": "16.5.0"
  },
  {
   "country": "FR",
@@ -16975,7 +16987,7 @@
    "CentraleSup\u00e9lec",
    "MESR"
   ],
-  "version": "v6.2.0-rc1"
+  "version": "v6.2.0"
  },
  {
   "country": "FR",
@@ -17217,7 +17229,7 @@
    "other",
    "vetagro sup"
   ],
-  "version": "19 release candidate 1",
+  "version": "19 release candidate 2",
   "wikidata": "Q192490"
  },
  {
@@ -17702,6 +17714,7 @@
    "DINUM/Etalab",
    "DREAL Bretagne",
    "Education Nationale",
+   "INRAE",
    "Institut Laue Langevin (ILL)",
    "MD",
    "MESR",
@@ -17951,7 +17964,7 @@
    "other",
    "universit\u00e9 lumi\u00e8re lyon 2"
   ],
-  "version": "v3.16.0a1"
+  "version": "v3.16.0a2"
  },
  {
   "country": "FR",
@@ -18080,7 +18093,8 @@
   "source": "FR/sill",
   "tier": "index",
   "used_by": [
-   "CentraleSup\u00e9lec"
+   "CentraleSup\u00e9lec",
+   "La Rochelle Universit\u00e9"
   ]
  },
  {
@@ -18152,6 +18166,7 @@
    "DREAL BFC",
    "DREAL Pays Loire/SCTE/CSD",
    "GRETA",
+   "La Rochelle Universit\u00e9",
    "Laboratoire national de m\u00e9trologie et d'essais",
    "MASAF : Minist\u00e8re de l'Agriculture et de la Souverainet\u00e9 Alimentaire et de la For\u00eat",
    "MESR",
@@ -18270,7 +18285,7 @@
    "06",
    "Arcep"
   ],
-  "version": "v1.75.2"
+  "version": "v1.76.0"
  },
  {
   "country": "FR",
@@ -18483,7 +18498,7 @@
    "MD",
    "Saint-Nazaire Agglom\u00e9ration (Carene)"
   ],
-  "version": "v1.4.43"
+  "version": "v1.4.44"
  },
  {
   "categories": [
@@ -18713,7 +18728,7 @@
    "MTE",
    "POLICE NATIONALE"
   ],
-  "version": "1.7.5",
+  "version": "1.7.6",
   "wikidata": "Q1769269"
  },
  {
@@ -18751,6 +18766,7 @@
    "DINUM",
    "DREAL Pays Loire/SCTE/CSD",
    "GRETA",
+   "La Rochelle Universit\u00e9",
    "MESR",
    "MTE",
    "Prefecture 21",
@@ -18758,7 +18774,7 @@
    "SGCD 51",
    "Setra_5192"
   ],
-  "version": "v2026.10.1+239"
+  "version": "v2026.11.0+203"
  },
  {
   "country": "FR",
@@ -18866,7 +18882,7 @@
    "Universit\u00e9 de Lorraine",
    "other"
   ],
-  "version": "v4.16_BETA"
+  "version": "v4.16_BETA2"
  },
  {
   "country": "FR",
@@ -18903,7 +18919,7 @@
    "DGDDI",
    "MEN"
   ],
-  "version": "v6.3.0"
+  "version": "v6.4.0-rc1"
  },
  {
   "country": "FR",
@@ -19565,7 +19581,7 @@
    "MI",
    "Universit\u00e9 de Lille"
   ],
-  "version": "v22.3.0"
+  "version": "v22.4.0"
  },
  {
   "categories": [
@@ -20576,7 +20592,7 @@
   "used_by": [
    "SG/DNUM/UNI/DSP/GASTA/PSTITM"
   ],
-  "version": "v5.5.0-beta2"
+  "version": "v5.5.0-beta4"
  },
  {
   "categories": [
@@ -20966,7 +20982,7 @@
   "used_by": [
    "Mairie de Saint-Joseph (La R\u00e9union)"
   ],
-  "version": "v2.6.2"
+  "version": "v2.6.3"
  },
  {
   "country": "FR",
@@ -21208,6 +21224,7 @@
   "used_by": [
    "Acad\u00e9mie de Mayotte",
    "DGFiP - Direction G\u00e9n\u00e9rale des Finances Publiques",
+   "INRAE",
    "MASAF : Minist\u00e8re de l'Agriculture et de la Souverainet\u00e9 Alimentaire",
    "academie d'Aix marseille"
   ],
@@ -21305,7 +21322,7 @@
   "sill_id": 472,
   "source": "FR/sill",
   "tier": "index",
-  "version": "v1.17.1"
+  "version": "v1.17.2"
  },
  {
   "country": "FR",
@@ -21484,7 +21501,7 @@
   "used_by": [
    "MI"
   ],
-  "version": "v3.33.0"
+  "version": "v3.34.0"
  },
  {
   "country": "FR",
@@ -21642,7 +21659,7 @@
    "Universit\u00e9 de Limoges",
    "other"
   ],
-  "version": "v3.8.0-rc.1"
+  "version": "v3.8.0-rc.3"
  },
  {
   "country": "FR",
@@ -21745,7 +21762,7 @@
    "Beta.gouv",
    "DINUM"
   ],
-  "version": "v11.25.2"
+  "version": "v11.28.3"
  },
  {
   "country": "FR",
@@ -21779,7 +21796,7 @@
    "DGDDI",
    "DGFIP"
   ],
-  "version": "25.10.7",
+  "version": "25.10.8",
   "wikidata": "Q1328132"
  },
  {
@@ -22375,7 +22392,7 @@
    "MD",
    "MEN"
   ],
-  "version": "2.5.9"
+  "version": "2.5.11"
  },
  {
   "country": "FR",
@@ -22478,7 +22495,7 @@
    "INSEE",
    "MESR"
   ],
-  "version": "2.2.1",
+  "version": "2.2.2",
   "wikidata": "Q88664426"
  },
  {
@@ -22700,7 +22717,7 @@
   "used_by": [
    "Arcep"
   ],
-  "version": "1.155.0",
+  "version": "1.156.0",
   "wikidata": "Q122753170"
  },
  {
@@ -22758,7 +22775,7 @@
    "other",
    "universit\u00e9 caen normandie"
   ],
-  "version": "v9.2.1302"
+  "version": "v9.2.1332"
  },
  {
   "country": "FR",
@@ -22782,6 +22799,7 @@
   "tier": "index",
   "used_by": [
    "Acad\u00e9mie d'Amiens",
+   "BFO",
    "CIVIS EPCI La R\u00e9union",
    "CNAPS",
    "DGFIP",
@@ -22855,8 +22873,7 @@
   "tier": "index",
   "used_by": [
    "CentraleSup\u00e9lec"
-  ],
-  "version": "vsda-v1.39.1"
+  ]
  },
  {
   "country": "FR",
@@ -22950,7 +22967,7 @@
    "Beta.gouv",
    "DINUM"
   ],
-  "version": "v8.3.6"
+  "version": "v8.3.8"
  },
  {
   "country": "FR",
@@ -23093,6 +23110,7 @@
    "MINISTERE INTERIEUR/SG/SHFD/C2MI",
    "MINISTERE INTERIEUR/SG/US REGROUPEMENT SGAMI/SGAMI33 BORDEAUX/DSIC/DSSD33",
    "Prefecture 21",
+   "Pr\u00e9fecture de Police de Paris",
    "SGC-SIC82",
    "SGCD du Nord",
    "Sorbonne Universit\u00e9",
@@ -23387,7 +23405,7 @@
    "Universit\u00e9 de Limoges",
    "other"
   ],
-  "version": "v13.00"
+  "version": "v13.07"
  },
  {
   "country": "FR",
@@ -23404,7 +23422,7 @@
    "nodejs",
    "open-source"
   ],
-  "landing": "https://beta.js.wiki",
+  "landing": "https://js.wiki",
   "license": "AGPLv3",
   "name": "Wiki.js",
   "note": "recommended to public agents; not necessarily gov-authored",
@@ -23486,7 +23504,7 @@
    "MD",
    "MI"
   ],
-  "version": "6.7"
+  "version": "6.7.1"
  },
  {
   "country": "FR",
@@ -23938,7 +23956,7 @@
   "used_by": [
    "CNFPT"
   ],
-  "version": "v5.0.0-alpha8"
+  "version": "v5.0.0-alpha9"
  },
  {
   "categories": [
@@ -24097,7 +24115,7 @@
    "CNRS",
    "MAASA :  : Minist\u00e8re de l'Agriculture, de l'Agro-alimentaire et de la Souverainet\u00e9 Alimentaire"
   ],
-  "version": "v1.28.0-pre"
+  "version": "v1.29.1-pre"
  },
  {
   "categories": [
@@ -24241,7 +24259,7 @@
    "universit\u00e9 caen normandie",
    "zotero"
   ],
-  "version": "10.0.8"
+  "version": "10.0.9"
  },
  {
   "contacts": [
