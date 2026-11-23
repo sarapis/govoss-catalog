@@ -582,6 +582,22 @@
    "code": [],
    "country": null,
    "created": null,
+   "description": "The UC San Francisco OSPO is part of the University of California's OSPO network. The UC OSPO network aims to strengthen collaboration and knowledge-sharing among the campuses, demonstrate the value of a networked approach to supporting open source, and identify a resource and governance structure to allow the network to grow and thrive. More information here.",
+   "email": null,
+   "id": "amap-university-of-california-san-francisco",
+   "kind": "university",
+   "name": "University of California San Francisco",
+   "ospo_note": "In the Scientific Software Core",
+   "policy": null,
+   "source": "academic-map",
+   "source_url": "https://github.com/sustainers/academic-map/blob/main/universities/university-of-california-san-francisco.md",
+   "type": "academic",
+   "url": "https://ssc.ucsf.edu/"
+  },
+  {
+   "code": [],
+   "country": null,
+   "created": null,
    "description": "The UC Santa Barbara OSPO is part of the University of California's OSPO network. The UC OSPO network aims to strengthen collaboration and knowledge-sharing among the campuses, demonstrate the value of a networked approach to supporting open source, and identify a resource and governance structure to allow the network to grow and thrive. More information here.",
    "email": null,
    "id": "amap-university-of-california-santa-barbara",
@@ -592,7 +608,7 @@
    "source": "academic-map",
    "source_url": "https://github.com/sustainers/academic-map/blob/main/universities/university-of-california-santa-barbara.md",
    "type": "academic",
-   "url": "https://github.com/sustainers/academic-map/blob/main/universities/university-of-california-santa-barbara.md"
+   "url": "https://ucospo.net/santa-barbara/"
   },
   {
    "code": [],
@@ -2741,22 +2757,22 @@
  ],
  "sources": {
   "academic-map": {
-   "count": 31,
-   "fetched_at": "2026-11-16T14:00:17Z",
+   "count": 32,
+   "fetched_at": "2026-11-23T23:00:29Z",
    "licence": "MIT (github.com/sustainers/academic-map)",
    "ok": true,
    "url": "https://sustainoss.org/academic-map/"
   },
   "floss-pso": {
    "count": 18,
-   "fetched_at": "2026-11-16T14:00:17Z",
+   "fetched_at": "2026-11-23T23:00:29Z",
    "licence": "CC0 1.0 (the FLOSS-PSO Network's OSPO list)",
    "ok": true,
    "url": "https://floss-pso.network/public-sector-ospos/"
   },
   "todo-landscape": {
    "count": 120,
-   "fetched_at": "2026-11-16T14:00:17Z",
+   "fetched_at": "2026-11-23T23:00:29Z",
    "licence": "Apache-2.0 (github.com/todogroup/ospolandscape)",
    "ok": true,
    "url": "https://landscape.todogroup.org/"

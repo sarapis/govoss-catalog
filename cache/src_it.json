@@ -1148,6 +1148,7 @@
    "Classificazione e fascicolazione tramite Intelligenza Artificiale",
    "Scrivania: Visualizzazione notifiche di processo"
   ],
+  "landing": "https://babel.nextsw.it",
   "license": "EUPL-1.2",
   "long_desc": "BABEL \u00e8 la piattaforma open source a riuso per la gestione documentale e il protocollo informatico della pubblica amministrazione, progettata e realizzata dall'Azienda USL di Bologna. \u00c8 in uso in aziende sanitarie, aziende ospedaliere ed enti pubblici di diverse regioni ed \u00e8 adottabile senza oneri di licenza. Protocollo, classificazione, fascicolazione, firma e versamento in conservazione seguono le Linee guida AgID sulla formazione, gestione e conservazione dei documenti informatici.\nBABEL \u00e8 un insieme di soluzioni integrate e nel contempo aperte alla collaborazione applicativa con sistemi di terze parti. Garantisce uno strato condiviso di servizi e di gestione dei flussi documentali: scrivania virtuale dell'utente, fascicoli e archivio digitale, firma digitale, convertitore di documenti, messaggistica istantanea, gateway PEC, rubriche federate, motore di workflow (BPMS) e accesso unico (Single Sign On).\nSu questo strato comune di servizi si innestano, come moduli verticali, le soluzioni per i singoli procedimenti amministrativi: protocollo informatico, determinazioni e deliberazioni. Tutte le applicazioni hanno interfacce pensate e collaudate per essere semplici e piacevoli da ut",
   "maintenance": "contract",
@@ -2366,7 +2367,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-14",
+  "released": "2026-11-22",
   "repo": "https://github.com/Comune-di-Montesilvano/ComunicaPA.git",
   "repo_key": "github.com/comune-di-montesilvano/comunicapa",
   "short_desc": "HUB open-source per l'invio massivo asincrono di comunicazioni della PA (TARI, avvisi, sanzioni) su PEC, Email, App IO, SEND, Postalizzazione.",
@@ -2374,7 +2375,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "e3bb9350-dc26-4137-a9b2-2af786d9fcf6",
-  "version": "v1.21.1"
+  "version": "v1.27.5"
  },
  {
   "active": true,
@@ -2714,7 +2715,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-09-21",
+  "released": "2026-09-23",
   "repo": "https://github.com/consiglionazionaledellericerche/cool-jconon",
   "repo_key": "github.com/consiglionazionaledellericerche/cool-jconon",
   "short_desc": "The system manages all the phases of a public call, from the publication, to the presentation of the application.",
@@ -2735,7 +2736,7 @@
    "AMA SpA L'Aquila",
    "SED SpA L'Aquila"
   ],
-  "version": "5.10.15"
+  "version": "5.10.16"
  },
  {
   "active": true,
@@ -2939,7 +2940,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-05",
+  "released": "2026-11-21",
   "repo": "https://github.com/Comune-di-Montesilvano/CruscottoPA",
   "repo_key": "github.com/comune-di-montesilvano/cruscottopa",
   "repo_owner": "Comune di Montesilvano",
@@ -2951,7 +2952,7 @@
   "used_by": [
    "Comune di Montesilvano"
   ],
-  "version": "0.17.0"
+  "version": "0.21.0"
  },
  {
   "active": true,
@@ -3722,7 +3723,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-04-13",
+  "released": "2026-11-18",
   "repo": "https://github.com/italia/design-angular-kit",
   "repo_key": "github.com/italia/design-angular-kit",
   "short_desc": "Libreria di componenti Angular per sviluppare interfacce web accessibili e coerenti per i siti e i servizi digitali della PA.",
@@ -3730,7 +3731,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "5299a59a-27e6-4d79-aae1-bf0cfb76ad8e",
-  "version": "v21.2.0"
+  "version": "v21.3.0"
  },
  {
   "active": true,
@@ -3933,7 +3934,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-16",
+  "released": "2026-11-20",
   "repo": "https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme",
   "repo_key": "github.com/scuolanormalesuperiore/design-laboratori-wordpress-theme",
   "repo_owner": "Scuola Normale Superiore",
@@ -3951,7 +3952,7 @@
    "Bio@SNS - Laboratorio di Biologia - Scuola Normale Superiore - https://laboratoriobiologia.sns.it",
    "Il PNRR alla Normale - Scuola Normale Superiore - https://pnrr.sns.it"
   ],
-  "version": "2.0.9"
+  "version": "2.1.0"
  },
  {
   "active": true,
@@ -5081,7 +5082,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-11-12",
+  "released": "2026-11-19",
   "repo": "https://github.com/consiglionazionaledellericerche/epas",
   "repo_key": "github.com/consiglionazionaledellericerche/epas",
   "short_desc": "ePAS \u00e8 il nuovo sistema di rilevazione e gestione delle presenze del personale pensato per le specifiche esigenze degli Enti Pubblici di Ricerca.",
@@ -5095,7 +5096,7 @@
    "Consorzio LAMMA",
    "Ministero dei Trasporti"
   ],
-  "version": "2.40.0"
+  "version": "2.43.0"
  },
  {
   "active": true,
@@ -14017,7 +14018,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-06",
+  "released": "2026-11-19",
   "repo": "https://github.com/link-it/govpay",
   "repo_key": "github.com/link-it/govpay",
   "repo_owner": "Link.it s.r.l.",
@@ -14032,7 +14033,7 @@
    "MIC - Ministero della Cultura",
    "MISE - Ministero dello Sviluppo Economico"
   ],
-  "version": "3.9.3.p7"
+  "version": "3.9.3.p8"
  },
  {
   "active": true,
@@ -14053,7 +14054,7 @@
    "Motore di Rendicontazione avanzato con smarcamento automatico/manuale e regole per gestionali terzi",
    "Ricevute pagoPA on-demand e tracciamento eventi via pagoPA Biz Events",
    "Frontoffice cittadini e sportello per pagamenti spontanei e da avviso IUV",
-   "Autenticazione OIDC con supporto SPID/CIE (integrabile tramite Login Proxy / SATOSA)",
+   "Autenticazione OIDC con supporto SPID/CIE e SPID persona giuridica per le imprese (integrabile tramite Login Proxy / SATOSA)",
    "Integrazione avanzata con App IO per avvisi di pagamento e notifiche di avvenuta regolarizzazione",
    "Marca da Bollo Telematica (@e.bollo SANP 3.12.0) con acquisto integrato backoffice e frontoffice",
    "Scanner TEFA per la gestione e ripartizione del tributo ambientale"
@@ -14065,7 +14066,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-03",
+  "released": "2026-11-22",
   "repo": "https://github.com/Comune-di-Montesilvano/GovPay-Interaction-Layer",
   "repo_key": "github.com/comune-di-montesilvano/govpay-interaction-layer",
   "short_desc": "Piattaforma containerizzata per la gestione dei pagamenti PagoPA, rendicontazione, marca da bollo e integrazione GovPay per enti locali.\n",
@@ -14077,7 +14078,7 @@
    "Comune di Montesilvano",
    "Provincia di Pescara"
   ],
-  "version": "1.8.1"
+  "version": "1.11.3"
  },
  {
   "active": true,
@@ -15612,7 +15613,7 @@
    "ios",
    "android"
   ],
-  "released": "2026-11-13",
+  "released": "2026-11-20",
   "repo": "https://github.com/pagopa/io-app",
   "repo_key": "github.com/pagopa/io-app",
   "repo_owner": "https://www.pagopa.it/",
@@ -15621,7 +15622,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "af6056fc-b2b2-4d31-9961-c9bd94e32bd4",
-  "version": "3.44.0-rc.0"
+  "version": "3.44.0-rc.5"
  },
  {
   "active": true,
@@ -15732,7 +15733,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-10-22",
+  "released": "2026-11-19",
   "repo": "https://github.com/italia/design-comuni-plone-theme",
   "repo_key": "github.com/italia/design-comuni-plone-theme",
   "repo_owner": "RedTurtle Technology srl",
@@ -15853,7 +15854,7 @@
    "Unione Val di Bisenzio",
    "Unioncamere Emilia-Romagna"
   ],
-  "version": "12.16.2"
+  "version": "12.17.1"
  },
  {
   "active": true,
@@ -16625,7 +16626,7 @@
    "linux",
    "android"
   ],
-  "released": "2026-10-27",
+  "released": "2026-11-09",
   "repo": "https://github.com/tdf/libreoffice-metadata",
   "repo_key": "github.com/tdf/libreoffice-metadata",
   "repo_owner": "The Document Foundation",
@@ -16634,7 +16635,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "14ee01d2-ef4b-46ac-a7cb-21df6af68d01",
-  "version": "26.8.2.2"
+  "version": "26.8.3.1"
  },
  {
   "active": true,
@@ -18910,7 +18911,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-16",
+  "released": "2026-11-20",
   "repo": "https://gitlab.com/opencity-labs/area-personale/core",
   "repo_key": "gitlab.com/opencity-labs/area-personale/core",
   "repo_owner": "OpenCity Labs srl",
@@ -19398,7 +19399,7 @@
    "Comune di Villadossola",
    "Citt\u00e0 Metropolitana di Genova"
   ],
-  "version": "4.21.0-rc.1"
+  "version": "4.21.1"
  },
  {
   "active": true,
@@ -19548,7 +19549,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-06",
+  "released": "2026-11-18",
   "repo": "https://gitlab.com/opencity-labs/sito-istituzionale/cms",
   "repo_key": "gitlab.com/opencity-labs/sito-istituzionale/cms",
   "repo_owner": "OpenCity Labs srl",
@@ -19810,7 +19811,7 @@
    "Comune di Ville di Fiemme",
    "Comune di Volano"
   ],
-  "version": "4.2.1"
+  "version": "4.3.1"
  },
  {
   "active": true,
@@ -20244,7 +20245,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-11-10",
+  "released": "2026-11-19",
   "repo": "https://github.com/Provincia-di-Pescara/pa-sso-proxy",
   "repo_key": "github.com/provincia-di-pescara/pa-sso-proxy",
   "short_desc": "SPID/CIE/eIDAS SSO proxy for Italian Public Administration.",
@@ -20252,7 +20253,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "92192e38-8fae-4d6c-8329-3847a37f5114",
-  "version": "0.12.0"
+  "version": "0.13.0"
  },
  {
   "active": true,
@@ -21157,7 +21158,7 @@
    "ISPRA",
    "CNR"
   ],
-  "version": "4.1.0"
+  "version": "4.2.0"
  },
  {
   "active": true,
@@ -22206,7 +22207,7 @@
   "used_by": [
    "ISPRA"
   ],
-  "version": "1"
+  "version": "1.0.1"
  },
  {
   "active": true,
@@ -23970,7 +23971,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "0c1127af-c1cc-4c16-89d7-539cbaa3c430",
-  "version": "1.0.1"
+  "version": "1.0.17"
  },
  {
   "active": true,
@@ -25381,7 +25382,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-11",
+  "released": "2026-11-17",
   "repo": "https://github.com/gbetorre/rischi",
   "repo_key": "github.com/gbetorre/rischi",
   "repo_owner": "Giovanroberto Torre",
@@ -25393,7 +25394,7 @@
   "used_by": [
    "Universit\u00e0 degli Studi di Verona"
   ],
-  "version": "2.8.8"
+  "version": "2.8.9"
  },
  {
   "active": true,
@@ -31089,7 +31090,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-16",
+  "released": "2026-11-17",
   "repo": "https://github.com/Comune-di-Montesilvano/UtenzePA.git",
   "repo_key": "github.com/comune-di-montesilvano/utenzepa",
   "short_desc": "Gestionale per il patrimonio, le utenze, i fornitori e le fatture del Comune di Montesilvano.",
@@ -31097,7 +31098,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "57151f0b-06a8-416e-95bd-66a200fe6390",
-  "version": "v1.58.3"
+  "version": "v1.58.6"
  },
  {
   "active": true,

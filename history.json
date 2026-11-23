@@ -14714,7 +14714,287 @@
     "liveness_ok": 28,
     "liveness_unknown": -3
    }
+  },
+  {
+   "run_at": "2026-11-23T23:21:09Z",
+   "started_at": "2026-11-23T12:00:05Z",
+   "trigger": "schedule",
+   "duration_s": 40864,
+   "ok": true,
+   "steps": [
+    {
+     "step": "harvest",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 39623
+    },
+    {
+     "step": "ospos fetch",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 7
+    },
+    {
+     "step": "enrich desc",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 2
+    },
+    {
+     "step": "translations",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "taxonomy",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "crosswalk",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 61
+    },
+    {
+     "step": "filters",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "dedupe",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "variants",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "first seen",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "liveness",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1165
+    },
+    {
+     "step": "build page",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "assemble site",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "json export",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 2
+    }
+   ],
+   "failures": {},
+   "entries": {
+    "active": 3248,
+    "filtered_out": 657,
+    "publiccode_tier": 1354,
+    "merged_away": 274,
+    "multi_country": 91
+   },
+   "sources": {
+    "be": {
+     "records": 249,
+     "checkpoint_mtime": "2026-11-23T22:56:26Z",
+     "seconds": 20.1
+    },
+    "bg": {
+     "records": 198,
+     "checkpoint_mtime": "2026-11-23T22:59:57Z",
+     "seconds": 11.4
+    },
+    "ca": {
+     "records": 67,
+     "checkpoint_mtime": "2026-11-23T22:58:46Z",
+     "seconds": 0.3
+    },
+    "ch": {
+     "records": 171,
+     "checkpoint_mtime": "2026-11-23T23:00:05Z",
+     "seconds": 2.6
+    },
+    "de": {
+     "records": 646,
+     "checkpoint_mtime": "2026-11-23T22:30:21Z",
+     "seconds": 37765.3
+    },
+    "digg": {
+     "records": 52,
+     "checkpoint_mtime": "2026-11-23T23:00:09Z",
+     "seconds": 4.2
+    },
+    "dpg": {
+     "records": 259,
+     "checkpoint_mtime": "2026-11-23T23:00:02Z",
+     "seconds": 4.9
+    },
+    "eu": {
+     "records": 31,
+     "checkpoint_mtime": "2026-11-23T22:56:06Z",
+     "seconds": 1544.5
+    },
+    "fi": {
+     "records": 72,
+     "checkpoint_mtime": "2026-11-23T22:56:26Z",
+     "seconds": 0.4
+    },
+    "fr": {
+     "records": 691,
+     "checkpoint_mtime": "2026-11-23T12:00:34Z",
+     "seconds": 28.9
+    },
+    "hbg": {
+     "records": 156,
+     "checkpoint_mtime": "2026-11-23T23:00:28Z",
+     "seconds": 19.2
+    },
+    "ie": {
+     "records": 5,
+     "checkpoint_mtime": "2026-11-23T22:58:53Z",
+     "seconds": 1.6
+    },
+    "it": {
+     "records": 576,
+     "checkpoint_mtime": "2026-11-23T12:00:56Z",
+     "seconds": 22.0
+    },
+    "muc": {
+     "records": 155,
+     "checkpoint_mtime": "2026-11-23T22:59:01Z",
+     "seconds": 2.8
+    },
+    "nl": {
+     "records": 231,
+     "checkpoint_mtime": "2026-11-23T22:58:46Z",
+     "seconds": 139.3
+    },
+    "nlreg": {
+     "records": 0,
+     "checkpoint_mtime": "2026-11-23T23:00:28Z",
+     "seconds": 0.0
+    },
+    "os2": {
+     "records": 300,
+     "checkpoint_mtime": "2026-11-23T22:59:46Z",
+     "seconds": 44.4
+    },
+    "pt": {
+     "records": 94,
+     "checkpoint_mtime": "2026-11-23T22:58:58Z",
+     "seconds": 5.8
+    },
+    "se": {
+     "records": 167,
+     "checkpoint_mtime": "2026-11-23T22:56:27Z",
+     "seconds": 0.5
+    },
+    "tw": {
+     "records": 59,
+     "checkpoint_mtime": "2026-11-23T22:58:51Z",
+     "seconds": 4.7
+    }
+   },
+   "catalogues": {
+    "BG/governmentbg": 185,
+    "IT/developers-italia": 561,
+    "DK/os2": 215,
+    "DE/opensource.muenchen.de": 155,
+    "FR/sill": 652,
+    "PT/arte": 40,
+    "DE/openCode": 551,
+    "GLOBAL/dpg": 252,
+    "NL/code.overheid.nl": 135,
+    "SE/helsingborg": 46,
+    "CH/swiss": 169,
+    "EU/code.europa.eu": 19,
+    "FI/avoinkoodi": 54,
+    "SE/offentligkod": 48,
+    "CA/code.open.canada.ca": 66,
+    "SE/digg": 39,
+    "BE/iMio": 105,
+    "FR/awesome-codegouvfr": 19,
+    "TW/code.gov.tw": 58,
+    "IE/ogcio": 3
+   },
+   "translation": {
+    "described": 3246,
+    "source_english": 1514,
+    "machine_translated": 1732,
+    "coverage_pct": 100.0,
+    "orphan_keys": 31,
+    "translation_keys": 1807
+   },
+   "categorisation": {
+    "classified": 2807,
+    "inferred": 1296,
+    "unclassified": 441
+   },
+   "liveness": {
+    "checked": "2026-11-23T23:01:41Z",
+    "total": 3643,
+    "ok": 3489,
+    "dead": 27,
+    "pending_dead": 1,
+    "unknown": 125,
+    "archived": 44,
+    "newly_dead": [
+     "code.overheid.nl/ntb/publiekschrijven"
+    ],
+    "revived": []
+   },
+   "filters": {
+    "no-description": 448,
+    "org-meta": 10,
+    "upstream-fork": 85,
+    "wordpress-plugin": 66,
+    "non-commercial-licence": 8,
+    "closed-licence": 12,
+    "deployment-recipe": 17,
+    "locale-bundle": 5,
+    "ci-plumbing": 6
+   },
+   "deploy_auth": "token-file",
+   "delta": {
+    "entries_active": 15,
+    "per_source": {
+     "be": 2,
+     "bg": 2,
+     "ch": 1,
+     "de": 13,
+     "hbg": -1,
+     "nl": 15,
+     "os2": -1,
+     "pt": 1
+    },
+    "translation_orphan_keys": 1,
+    "liveness_dead": 1,
+    "liveness_ok": -41,
+    "liveness_unknown": 70
+   }
   }
  ],
- "updated_at": "2026-11-16T14:11:45Z"
+ "updated_at": "2026-11-23T23:21:09Z"
 }
