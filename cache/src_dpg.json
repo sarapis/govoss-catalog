@@ -1633,6 +1633,36 @@
   "dpg_type": [
    "Open Software"
   ],
+  "entry_url": "https://www.digitalpublicgoods.net/r/coop",
+  "keywords": [
+   "SDG3",
+   "SDG5",
+   "SDG16"
+  ],
+  "landing": "https://github.com/roostorg/coop",
+  "license": "Apache-2.0",
+  "name": "Coop",
+  "note": "Digital Public Good (DPG Standard); may be NGO- or university-built rather than government-published",
+  "repo": "https://roost.tools/coop",
+  "repo_key": "roost.tools/coop",
+  "repo_owner": "Coop",
+  "sdgs": [
+   "SDG3: Good Health and Well-Being",
+   "SDG5: Gender Equity",
+   "SDG16: Peace\u00b8 Justice and Strong Institutions"
+  ],
+  "short_desc": "Open source review and moderation platform for anything that requires decisions at scale. Coop provides free, end-to-end CSAM detection, content review capabilities, moderator wellness features, and a NCMEC reporting workflow.",
+  "source": "GLOBAL/dpg",
+  "tier": "index",
+  "upstream_id": "GID0094264"
+ },
+ {
+  "country": "GLOBAL",
+  "desc_lang": "en",
+  "dpg": true,
+  "dpg_type": [
+   "Open Software"
+  ],
   "entry_url": "https://www.digitalpublicgoods.net/r/cqube",
   "keywords": [
    "SDG4"
@@ -3539,6 +3569,34 @@
    "Vanuatu",
    "Vietnam"
   ]
+ },
+ {
+  "country": "GLOBAL",
+  "desc_lang": "en",
+  "dpg": true,
+  "dpg_type": [
+   "Open Software"
+  ],
+  "entry_url": "https://www.digitalpublicgoods.net/r/gooey-ai",
+  "keywords": [
+   "SDG1",
+   "SDG9"
+  ],
+  "landing": "https://gooey.ai",
+  "license": "Apache-2.0",
+  "name": "Gooey.AI",
+  "note": "Digital Public Good (DPG Standard); may be NGO- or university-built rather than government-published",
+  "repo": "https://github.com/GooeyAI/gooey-server",
+  "repo_key": "github.com/gooeyai/gooey-server",
+  "repo_owner": "Gooey.AI",
+  "sdgs": [
+   "SDG1: End Poverty in all its forms everywhere",
+   "SDG9: Industry\u00b8 Innovation and Infrastructure"
+  ],
+  "short_desc": "Gooey.AI is a low\u2011code AI orchestration platform that enables rapid deployment of multimodal, multilingual, responsible AI solutions for public-good use cases.",
+  "source": "GLOBAL/dpg",
+  "tier": "index",
+  "upstream_id": "GID0093274"
  },
  {
   "country": "GLOBAL",

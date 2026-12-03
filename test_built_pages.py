@@ -569,11 +569,25 @@ def main():
             check("%s wordmark links home, current only on home" % pname,
                   (brand.group(1) if brand else None, bool(brand and "aria-current" in brand.group(2))),
                   (i18n.path_for(lang, "/"), name == "index.html"))
-            btn = re.search(r'<div class="t-r">.*?<a class="btn btn-primary" href="([^"]+)"([^>]*)>',
+            # the GovOSS logo (2026-12): named "GovOSS" in every language, the ring
+            # as a decorative image, and the ring again as favicon + touch icon
+            blink = re.search(r'<a class="brand"[^>]*>(.*?)</a>', pages[pname], re.S)
+            check("%s logo: link named GovOSS, ring image with empty alt" % pname,
+                  (bool(brand and 'aria-label="GovOSS"' in brand.group(2)),
+                   bool(blink and '<img class="bring" src="/govoss-mark.svg" alt=""' in blink.group(1))),
+                  (True, True))
+            check("%s head: SVG favicon and apple-touch-icon" % pname,
+                  ('<link rel="icon" type="image/svg+xml" href="/govoss-mark.svg">' in pages[pname],
+                   '<link rel="apple-touch-icon" href="/apple-touch-icon.png">' in pages[pname]),
+                  (True, True))
+            btn =re.search(r'<div class="t-r">.*?<a class="btn btn-primary" href="([^"]+)"([^>]*)>',
                             pages[pname], re.S)
             check("%s top-right button is Docs (current only on /docs)" % pname,
                   (btn.group(1) if btn else None, bool(btn and "aria-current" in btn.group(2))),
                   (i18n.path_for(lang, "/docs"), name == "docs.html"))
+    check("logo files are in site/ (build_site.sh copies them)",
+          [f for f in ("govoss-mark.svg", "apple-touch-icon.png")
+           if not os.path.isfile(os.path.join(SITE, f))], [])
     # ---- 12g. ONE PAGE HEADER (owner, 2026-10-07). Every page but home uses
     # theme.page_header(): one .ph band, the nav name as the ONLY h1, a lede, and
     # a meta line whose Data links resolve. Home keeps its own hero. /catalogs and

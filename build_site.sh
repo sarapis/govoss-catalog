@@ -40,4 +40,7 @@ cp deploy-cloudflare/_headers deploy-cloudflare/_redirects deploy-cloudflare/.as
 cp fonts/*.woff2 fonts/OFL-*.txt site/fonts/
 # the real Sarapis mark, pulled from next.sarapis.org - not redrawn
 cp assets/sarapis-mark.png site/
+# the GovOSS ring: header mark and favicon; the touch icon is rendered from it
+# (assets/logo/make_touch_icon.sh). Both are named at the root, where browsers look.
+cp assets/logo/govoss-mark.svg assets/logo/apple-touch-icon.png site/
 echo "site/ assembled: index.html + software.html + ca/ copies + _headers + _redirects + $(ls fonts/*.woff2 | wc -l | tr -d ' ') fonts"
