@@ -200,6 +200,85 @@ if fn and gates:
     finally:
         shutil.rmtree(tmp, ignore_errors=True)
 
+# ---- the catch-up (2026-12-03). launchd skips a Monday missed while the Mac is
+# POWERED OFF (2026-11-30), so the agent also runs at load with --if-due, and
+# schedule/due.py decides: due when no full run has STARTED since the last Monday
+# 07:00 local. Pure function first, on a fixed clock and zone.
+import datetime as dt
+import json
+import plistlib
+sys.path.insert(0, os.path.join(here, "schedule"))
+import due
+
+EST = dt.timezone(dt.timedelta(hours=-5))
+T = lambda s: dt.datetime.fromisoformat(s).replace(tzinfo=EST)
+H = lambda *runs: {"runs": [dict(started_at=s, trigger=t) for s, t in runs]}
+check("last_slot: Monday 07:00 exactly is its own slot",
+      due.last_slot(T("2026-11-30T07:00:00")), T("2026-11-30T07:00:00"))
+check("last_slot: Monday 06:59 belongs to the PREVIOUS Monday",
+      due.last_slot(T("2026-11-30T06:59:00")), T("2026-11-23T07:00:00"))
+check("last_slot: Thursday -> that week's Monday",
+      due.last_slot(T("2026-12-03T12:25:00")), T("2026-11-30T07:00:00"))
+cases = [
+    ("the calendar firing: last week's run, Monday 07:00 -> due",
+     H(("2026-11-23T12:00:05Z", "schedule")), "2026-11-30T07:00:00", True),
+    ("the real miss: off over Monday 07:00, login 10:07 -> due",
+     H(("2026-11-23T12:00:05Z", "schedule")), "2026-11-30T10:07:00", True),
+    ("a login later in a week that had its run -> not due",
+     H(("2026-11-30T12:00:05Z", "schedule")), "2026-12-03T09:00:00", False),
+    ("a hand-run FULL run after the slot covers the week",
+     H(("2026-12-01T15:00:00Z", "manual")), "2026-12-03T09:00:00", False),
+    ("a --no-harvest rebuild does NOT cover the week (it contacts no catalogue)",
+     H(("2026-11-23T12:00:05Z", "schedule"), ("2026-12-03T17:00:00Z", "rebuild")),
+     "2026-12-03T18:00:00", True),
+    ("compares instants, not strings: 11:59Z is BEFORE 07:00 EST",
+     H(("2026-11-30T11:59:00Z", "manual")), "2026-11-30T08:00:00", True),
+    ("no runs at all -> due", {"runs": []}, "2026-12-03T09:00:00", True),
+    ("a malformed row is skipped, not fatal",
+     {"runs": [{"trigger": "schedule"}, {"started_at": "garbage"}, None]},
+     "2026-12-03T09:00:00", True),
+]
+for label, hist, now, want in cases:
+    check("is_due: " + label, due.is_due(hist, T(now))[0], want)
+
+# run.sh --if-due, behavioural: a copy beside a netgate.py that leaves a mark and
+# says no, so "got past the due check" is visible as the gate's exit 1.
+tmp = tempfile.mkdtemp()
+try:
+    shutil.copy(os.path.join(here, "run.sh"), tmp)
+    os.mkdir(os.path.join(tmp, "schedule"))
+    shutil.copy(os.path.join(here, "schedule", "due.py"), os.path.join(tmp, "schedule"))
+    open(os.path.join(tmp, "netgate.py"), "w").write(
+        "import sys; open('GATED', 'w').write('x'); sys.exit(3)\n")
+    now = dt.datetime.now(dt.timezone.utc).isoformat()
+    for label, hist, args, want in [
+            ("--if-due, this week already run: exits 0, never reaches netgate",
+             json.dumps(H((now, "schedule"))), ["--if-due"], (0, False, True)),
+            ("--if-due, week missed: goes on to netgate",
+             json.dumps({"runs": []}), ["--if-due"], (1, True, False)),
+            ("--if-due, history unreadable: treated as due",
+             "{not json", ["--if-due"], (1, True, False)),
+            ("no flag: the due check is not asked (a hand-run always runs)",
+             json.dumps(H((now, "schedule"))), [], (1, True, False))]:
+        open(os.path.join(tmp, "history.json"), "w").write(hist)
+        if os.path.exists(os.path.join(tmp, "GATED")):
+            os.remove(os.path.join(tmp, "GATED"))
+        p = subprocess.run(["bash", os.path.join(tmp, "run.sh")] + args, capture_output=True,
+                           text=True, timeout=60)
+        check("run.sh " + label, (p.returncode, os.path.exists(os.path.join(tmp, "GATED")),
+                                  "not due" in p.stdout), want)
+finally:
+    shutil.rmtree(tmp, ignore_errors=True)
+
+# and the template wires it: --if-due in the arguments, RunAtLoad on, Monday 07:00
+# still the calendar slot due.py assumes
+tpl = open(os.path.join(here, "schedule", "org.antigravity.govoss-harvest.plist.template")).read()
+pl = plistlib.loads(tpl.replace("__HOME__", "/h").replace("__REPO__", "/r").encode())
+check("template: run.sh --if-due, RunAtLoad true, Monday 07:00 = due.py's slot",
+      (pl["ProgramArguments"][-2:], pl.get("RunAtLoad"),
+       (pl["StartCalendarInterval"]["Weekday"], pl["StartCalendarInterval"]["Hour"])),
+      (["/r/run.sh", "--if-due"], True, (due.SLOT_WEEKDAY + 1, due.SLOT_HOUR)))
+
 for f in failed:
     print("FAIL  " + f)
 print("\n%d/%d checks passed" % (len(ran) - len(failed), len(ran)))

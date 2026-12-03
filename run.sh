@@ -46,6 +46,8 @@
 # costs one source, not the whole run.
 #
 #   bash run.sh               the weekly run: harvest everything, then the rest
+#   bash run.sh --if-due      the weekly run, but only if the week has not had one
+#                             (schedule/due.py); what the LaunchAgent runs
 #   bash run.sh --no-harvest  REBUILD AND PUBLISH from the checkpoints on disk:
 #       harvest.py --from-cache (no catalogue is contacted, and the per-source
 #       fetched_at stamps do not move, so /catalogs still shows each source's
@@ -60,10 +62,12 @@ set -uo pipefail
 cd "$(dirname "$0")"
 
 NO_HARVEST=0
+IF_DUE=0
 for arg in "$@"; do
   case "$arg" in
     --no-harvest) NO_HARVEST=1 ;;
-    *) echo "usage: bash run.sh [--no-harvest]" >&2; exit 2 ;;
+    --if-due) IF_DUE=1 ;;
+    *) echo "usage: bash run.sh [--no-harvest] [--if-due]" >&2; exit 2 ;;
   esac
 done
 
@@ -88,6 +92,16 @@ if [ -z "$PY" ]; then
   exit 1
 fi
 echo "interpreter: $PY"
+
+# --if-due (the LaunchAgent passes it): run only when no full run has started since
+# the last Monday 07:00 slot (schedule/due.py). The agent also fires at LOAD (login,
+# install.sh), because launchd skips a Monday missed while the Mac was powered off
+# (2026-11-30); this check turns every load but a missed week into a no-op. BEFORE
+# netgate, so a login that is not owed a run does not wait for one.
+if [ "$IF_DUE" = 1 ] && ! "$PY" schedule/due.py; then
+  echo "not due: nothing run."
+  exit 0
+fi
 
 # Wait until the Mac is awake and online (netgate.py), then keep it awake: on
 # battery this Mac idle-sleeps after 1 minute, and the run takes over an hour.

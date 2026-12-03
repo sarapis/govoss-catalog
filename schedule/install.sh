@@ -39,8 +39,12 @@ printf '%s\n' "$rendered" > "$TARGET"
 plutil -lint "$TARGET"
 
 # bootout first: bootstrap on an already-loaded label fails, and a plist edit is
-# not picked up by a running job.
+# not picked up by a running job. RunAtLoad: loading starts run.sh --if-due, which
+# runs the full pipeline NOW if this week has not had a run (schedule/due.py).
 launchctl bootout "gui/$UID/$LABEL" 2>/dev/null || true
+due_note=$(python3 "$REPO/schedule/due.py" 2>&1 || true)
+echo "$due_note"
+case "$due_note" in "due: no"*) ;; *) echo "loading will start the full run now (see the log)." ;; esac
 launchctl bootstrap "gui/$UID" "$TARGET"
 
 echo ""
