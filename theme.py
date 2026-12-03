@@ -499,12 +499,19 @@ p{margin:0;}
   display:flex;align-items:center;}
 .topbar .wrap{display:flex;align-items:center;justify-content:space-between;
   width:100%;gap:24px;}
-.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);}
-.brand .bmark{font-family:var(--font-display);font-weight:700;font-size:26px;
-  letter-spacing:-0.03em;color:var(--primary);}
-.brand .bsub{font-family:var(--font-ui);font-size:9px;font-weight:600;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--ink-600);line-height:1.15;max-width:9em;}
-.brand .bsep{width:1px;height:26px;background:var(--border);margin:0 4px;}
+/* The GovOSS logo (owner, 2026-12): the ring mark (/govoss-mark.svg, the favicon's
+   file) beside "GovOSS" and its subheading in the logo's own fonts and colours, which
+   are vendored tokens. NOT the outlined lockup (assets/logo/govoss-logo.svg): there
+   the subheading is set to the word's width, about 4px tall at header size, and its
+   outlines cannot be translated. Proportions follow the lockup: the word's cap height
+   is about half the ring. */
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);}
+.brand .bring{width:44px;height:44px;flex:none;display:block;}
+.brand .bmark{font-family:var(--font-display);font-weight:700;font-size:28px;
+  line-height:1;letter-spacing:-0.02em;color:var(--db-primary);}
+.brand .bmark .boss{color:var(--wg-un-blue-dark);}
+.brand .bsub{font-family:var(--font-ui);font-size:9px;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--db-navy-500);line-height:1.2;margin-left:4px;}
 .nav{display:flex;align-items:center;gap:26px;}
 .nav a{font-family:var(--font-ui);font-weight:600;font-size:15px;color:var(--ink);
   text-decoration:none;}
@@ -675,19 +682,19 @@ def topbar(active="", lang="en", route="/"):
     `route` is this
     page's English path, so the language switcher can point at its twin.
 
-    The CTFG mark that used to sit right of the wordmark is GONE (2026-08-13):
-    govoss is not presented as a CTFG chapter any more. The lockup is now just
-    the govoss wordmark and its subtitle, set in live type so it matches the
-    page's own Space Grotesk and stays selectable and searchable.
+    The brand is the GovOSS logo (owner, 2026-12): the ring mark as an image, then
+    "GovOSS" and its subheading in live type (see the .brand CSS for why not the
+    outlined lockup). The link's name is "GovOSS" in every language.
     """
     def item(href, label, key):
         cur = ' aria-current="page"' if key == active else ""
         return '<a href="%s"%s>%s</a>' % (href, cur, label)
     return """
 <header class="topbar"><div class="wrap">
-  <a class="brand" href="/"%s>
-    <span class="bmark">govoss</span>
-    <span class="bsub">⟪Government<br>open source⟫</span>
+  <a class="brand" href="/" aria-label="GovOSS"%s>
+    <img class="bring" src="/govoss-mark.svg" alt="" width="44" height="44">
+    <span class="bmark">Gov<span class="boss">OSS</span></span>
+    <span class="bsub">⟪Government open<br>source catalogue⟫</span>
   </a>
   <nav class="nav">%s %s %s %s</nav>
   <div class="t-r">
@@ -879,6 +886,8 @@ def head(title, description, canonical="", lang="en", route=None):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>%s</title>
 <meta name="description" content="%s">
+<link rel="icon" type="image/svg+xml" href="/govoss-mark.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" type="application/json" href="/entries.json" title="All entries as JSON">
 <link rel="alternate" type="application/json" href="/meta.json" title="Catalogue metadata">
 <link rel="alternate" type="application/json" href="/status.json" title="Build status">
