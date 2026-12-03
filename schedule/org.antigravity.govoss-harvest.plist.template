@@ -64,6 +64,7 @@
   <array>
     <string>/bin/bash</string>
     <string>__REPO__/run.sh</string>
+    <string>--if-due</string>
   </array>
 
   <key>WorkingDirectory</key>
@@ -91,11 +92,14 @@
   </dict>
 
   <!--
-    If the Mac is asleep or off at 07:00, launchd runs the job once soon after
-    wake rather than skipping the week — that is StartCalendarInterval's own
-    behaviour for missed occurrences, so no extra key is needed. (An earlier
-    revision of this file claimed StartOnMount did that; it does not — that key
-    is about filesystem mounts and was removed.)
+    If the Mac is ASLEEP at 07:00, launchd runs the job once soon after wake. If it
+    is POWERED OFF, launchd skips the week without a trace: 2026-11-30, off from
+    Sunday 09:01 to Monday 10:07. (This comment used to claim both were covered.)
+    So the job also runs at load - every login, and install.sh - with the if-due flag:
+    run.sh asks schedule/due.py whether a full run has started since the last
+    Monday 07:00 and, if one has, exits 0 having run nothing. A missed Monday is
+    made up at the next login. (StartOnMount does neither; it is about filesystem
+    mounts and was removed long ago.)
   -->
   <key>StandardOutPath</key>
   <string>__HOME__/Library/Logs/govoss-harvest.log</string>
@@ -109,6 +113,6 @@
   <true/>
 
   <key>RunAtLoad</key>
-  <false/>
+  <true/>
 </dict>
 </plist>
