@@ -171,7 +171,9 @@ def ospo_section(index_md):
     m = re.search(r"^## OSPOs\s*$(.*?)(?=^## |\Z)", index_md, re.M | re.S)
     if not m:
         return []
-    return re.findall(r"^\s*-\s*\[[^\]]+\]\(\./([^)]+\.md)\)", m.group(1), re.M)
+    # the link may be wrapped in emphasis: `- [X](./x.md)`, and since 2026-12 every
+    # bullet is `- **[X](./x.md)** - Research institution`
+    return re.findall(r"^\s*[-*][ \t]*[*_]{0,2}\[[^\]]+\]\(\./([^)]+\.md)\)", m.group(1), re.M)
 
 
 def bullet(md, *labels):
@@ -228,7 +230,9 @@ def fetch_amap():
         folder = idx.rsplit("/", 1)[0] + "/"
         paths = ospo_section(index)
         if not paths:
-            raise RuntimeError("%s has no '## OSPOs' list - the page changed shape" % idx)
+            raise RuntimeError("%s: %s - the page changed shape" % (idx,
+                "no link bullet under '## OSPOs' matched" if re.search(r"^## OSPOs\s*$", index, re.M)
+                else "no '## OSPOs' heading"))
         for p in paths:
             md = get(AMAP_RAW + urllib.parse.quote(folder + p), raw=True).decode("utf-8")
             out.append(parse_amap_entry(md, folder + p))

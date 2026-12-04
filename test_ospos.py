@@ -137,6 +137,10 @@ def main():
     # ---- index: the "## OSPOs" section only
     check("only the ## OSPOs section is read", F.ospo_section(INDEX), ["alpha.md", "beta.md"])
     check("an index with no ## OSPOs section reads nothing", F.ospo_section("# X\n## Labs\n- [a](./a.md)\n"), [])
+    # the map's shape since 2026-12: bold bullets, some with a trailing note
+    check("bold bullets are read", F.ospo_section(
+        "## OSPOs\n\n- **[Alpha](./alpha.md)**\n- **[CERN](./cern.md)** - Research institution\n"
+        "- __[Beta](./beta.md)__\n\n## Labs\n- **[g](./g.md)**\n"), ["alpha.md", "cern.md", "beta.md"])
 
     # ---- entries
     a = F.parse_amap_entry(ALPHA, "universities/alpha.md")
