@@ -14994,7 +14994,287 @@
     "liveness_ok": -41,
     "liveness_unknown": 70
    }
+  },
+  {
+   "run_at": "2026-12-04T01:10:19Z",
+   "started_at": "2026-12-03T17:31:57Z",
+   "trigger": "schedule",
+   "duration_s": 27502,
+   "ok": true,
+   "steps": [
+    {
+     "step": "harvest",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 26856
+    },
+    {
+     "step": "ospos fetch",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 2
+    },
+    {
+     "step": "enrich desc",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 2
+    },
+    {
+     "step": "translations",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "taxonomy",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "crosswalk",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 100
+    },
+    {
+     "step": "filters",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "dedupe",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "variants",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "first seen",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "liveness",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 537
+    },
+    {
+     "step": "build page",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "assemble site",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "json export",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 2
+    }
+   ],
+   "failures": {},
+   "entries": {
+    "active": 3322,
+    "filtered_out": 655,
+    "publiccode_tier": 1398,
+    "merged_away": 277,
+    "multi_country": 92
+   },
+   "sources": {
+    "be": {
+     "records": 251,
+     "checkpoint_mtime": "2026-12-04T00:57:27Z",
+     "seconds": 23.3
+    },
+    "bg": {
+     "records": 198,
+     "checkpoint_mtime": "2026-12-04T00:59:02Z",
+     "seconds": 11.3
+    },
+    "ca": {
+     "records": 67,
+     "checkpoint_mtime": "2026-12-04T00:57:51Z",
+     "seconds": 0.3
+    },
+    "ch": {
+     "records": 179,
+     "checkpoint_mtime": "2026-12-04T00:59:08Z",
+     "seconds": 2.4
+    },
+    "de": {
+     "records": 673,
+     "checkpoint_mtime": "2026-12-04T00:30:03Z",
+     "seconds": 25056.9
+    },
+    "digg": {
+     "records": 52,
+     "checkpoint_mtime": "2026-12-04T00:59:12Z",
+     "seconds": 3.8
+    },
+    "dpg": {
+     "records": 259,
+     "checkpoint_mtime": "2026-12-04T00:59:06Z",
+     "seconds": 3.3
+    },
+    "eu": {
+     "records": 31,
+     "checkpoint_mtime": "2026-12-04T00:57:04Z",
+     "seconds": 1620.3
+    },
+    "fi": {
+     "records": 72,
+     "checkpoint_mtime": "2026-12-04T00:57:28Z",
+     "seconds": 0.7
+    },
+    "fr": {
+     "records": 691,
+     "checkpoint_mtime": "2026-12-03T17:32:04Z",
+     "seconds": 6.1
+    },
+    "hbg": {
+     "records": 158,
+     "checkpoint_mtime": "2026-12-04T00:59:33Z",
+     "seconds": 21.0
+    },
+    "ie": {
+     "records": 5,
+     "checkpoint_mtime": "2026-12-04T00:57:58Z",
+     "seconds": 2.2
+    },
+    "it": {
+     "records": 584,
+     "checkpoint_mtime": "2026-12-03T17:32:26Z",
+     "seconds": 22.8
+    },
+    "muc": {
+     "records": 157,
+     "checkpoint_mtime": "2026-12-04T00:58:07Z",
+     "seconds": 2.8
+    },
+    "nl": {
+     "records": 258,
+     "checkpoint_mtime": "2026-12-04T00:57:51Z",
+     "seconds": 22.3
+    },
+    "nlreg": {
+     "records": 0,
+     "checkpoint_mtime": "2026-12-04T00:59:33Z",
+     "seconds": 0.0
+    },
+    "os2": {
+     "records": 299,
+     "checkpoint_mtime": "2026-12-04T00:58:51Z",
+     "seconds": 43.8
+    },
+    "pt": {
+     "records": 94,
+     "checkpoint_mtime": "2026-12-04T00:58:04Z",
+     "seconds": 6.5
+    },
+    "se": {
+     "records": 167,
+     "checkpoint_mtime": "2026-12-04T00:57:28Z",
+     "seconds": 0.5
+    },
+    "tw": {
+     "records": 59,
+     "checkpoint_mtime": "2026-12-04T00:57:56Z",
+     "seconds": 4.9
+    }
+   },
+   "catalogues": {
+    "BG/governmentbg": 185,
+    "IT/developers-italia": 569,
+    "DK/os2": 215,
+    "DE/opensource.muenchen.de": 157,
+    "FR/sill": 652,
+    "PT/arte": 40,
+    "DE/openCode": 578,
+    "GLOBAL/dpg": 252,
+    "NL/code.overheid.nl": 165,
+    "SE/helsingborg": 47,
+    "CH/swiss": 177,
+    "EU/code.europa.eu": 19,
+    "FI/avoinkoodi": 54,
+    "SE/offentligkod": 48,
+    "CA/code.open.canada.ca": 66,
+    "SE/digg": 39,
+    "BE/iMio": 105,
+    "FR/awesome-codegouvfr": 19,
+    "TW/code.gov.tw": 58,
+    "IE/ogcio": 3
+   },
+   "translation": {
+    "described": 3320,
+    "source_english": 1590,
+    "machine_translated": 1730,
+    "coverage_pct": 100.0,
+    "orphan_keys": 33,
+    "translation_keys": 1807
+   },
+   "categorisation": {
+    "classified": 2866,
+    "inferred": 1325,
+    "unclassified": 456
+   },
+   "liveness": {
+    "checked": "2026-12-04T01:01:20Z",
+    "total": 3716,
+    "ok": 3156,
+    "dead": 26,
+    "pending_dead": 1,
+    "unknown": 530,
+    "archived": 44,
+    "newly_dead": [
+     "github.com/investtools/ivttoken"
+    ],
+    "revived": []
+   },
+   "filters": {
+    "no-description": 444,
+    "org-meta": 10,
+    "upstream-fork": 85,
+    "wordpress-plugin": 68,
+    "non-commercial-licence": 8,
+    "closed-licence": 12,
+    "deployment-recipe": 17,
+    "locale-bundle": 5,
+    "ci-plumbing": 6
+   },
+   "deploy_auth": "token-file",
+   "delta": {
+    "entries_active": 74,
+    "per_source": {
+     "be": 2,
+     "ch": 8,
+     "de": 27,
+     "hbg": 2,
+     "it": 8,
+     "muc": 2,
+     "nl": 27,
+     "os2": -1
+    },
+    "translation_orphan_keys": 2,
+    "liveness_dead": -1,
+    "liveness_ok": -333,
+    "liveness_unknown": 405
+   }
   }
  ],
- "updated_at": "2026-11-23T23:21:09Z"
+ "updated_at": "2026-12-04T01:10:19Z"
 }

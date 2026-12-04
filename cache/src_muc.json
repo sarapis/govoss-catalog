@@ -1705,6 +1705,27 @@
  {
   "country": "DE",
   "desc_lang": "en",
+  "entry_url": "https://opensource.muenchen.de/software/mastodon.html",
+  "gov_tier": "municipal",
+  "keywords": [
+   "application",
+   "saas"
+  ],
+  "landing": "https://joinmastodon.org",
+  "license": "AGPL-3.0",
+  "name": "Mastodon",
+  "note": "in-house development by the City of Munich",
+  "recommended_for_gov": false,
+  "repo": "https://github.com/mastodon/mastodon",
+  "repo_key": "github.com/mastodon/mastodon",
+  "repo_owner": "Landeshauptstadt Muenchen",
+  "short_desc": "Mastodon is a decentralized microblogging service designed as a decentralized network that is not limited to a single platform.",
+  "source": "DE/opensource.muenchen.de",
+  "tier": "index"
+ },
+ {
+  "country": "DE",
+  "desc_lang": "en",
   "entry_url": "https://opensource.muenchen.de/software/matomo.html",
   "gov_tier": "municipal",
   "keywords": [
@@ -2113,6 +2134,28 @@
  {
   "country": "DE",
   "desc_lang": "en",
+  "entry_url": "https://opensource.muenchen.de/software/parkhausradar.html",
+  "gov_tier": "municipal",
+  "keywords": [
+   "application",
+   "eigenentwicklung",
+   "start2026",
+   "k8s"
+  ],
+  "license": "MIT",
+  "name": "Parkhausradar",
+  "note": "in-house development by the City of Munich",
+  "recommended_for_gov": false,
+  "repo": "https://github.com/it-at-m/Parkhausradar",
+  "repo_key": "github.com/it-at-m/parkhausradar",
+  "repo_owner": "Landeshauptstadt Muenchen",
+  "short_desc": "Parkhausradar is a mobile-first web app that shows live occupancy for the parking garages in Munich\u2019s city center on an interactive map.",
+  "source": "DE/opensource.muenchen.de",
+  "tier": "index"
+ },
+ {
+  "country": "DE",
+  "desc_lang": "en",
   "entry_url": "https://opensource.muenchen.de/software/pdfsam.html",
   "gov_tier": "municipal",
   "keywords": [
@@ -2390,10 +2433,11 @@
   "landing": "https://www.qgis.org",
   "license": "GPL-2.0",
   "name": "QGIS",
-  "note": "in production use at the City of Munich",
-  "recommended_for_gov": true,
-  "repo": null,
-  "repo_key": null,
+  "note": "in-house development by the City of Munich",
+  "recommended_for_gov": false,
+  "repo": "https://github.com/qgis/QGIS",
+  "repo_key": "github.com/qgis/qgis",
+  "repo_owner": "Landeshauptstadt Muenchen",
   "short_desc": "Quantum GIS (QGIS) is a geographic information system (GIS) manages, analyzes and visualizes databases of geographic information.",
   "source": "DE/opensource.muenchen.de",
   "tier": "index"

@@ -462,6 +462,52 @@
  {
   "active": true,
   "categories": [
+   "application-development",
+   "data-analytics",
+   "predictive-analysis"
+  ],
+  "contacts": [
+   "Email - Segreteria",
+   "Pec - Segreteria"
+  ],
+  "country": "IT",
+  "desc_lang": "it",
+  "desc_src": "Piattaforma tecnologica e applicativa di Intelligenza Artificiale per la PA.",
+  "desc_src_lang": "it",
+  "dev_status": "stable",
+  "fallback_repo": "https://github.com/ProvinciaAutonomaTrento/AIxPA.git",
+  "features": [
+   "Gestione MLOps completa (modelli, dataset, pipeline, deployment)",
+   "Supporto LLM, RAG e chatbot per servizi pubblici",
+   "Piattaforma Decision Making e Gemello Digitale (Digital Twin)",
+   "Elaborazione dati di Telerilevamento (Remote Sensing)",
+   "Architettura Cloud-Native basata su Kubernetes e Helm",
+   "Multi-tenancy e sicurezza con OIDC e AAC"
+  ],
+  "landing": "https://github.com/ProvinciaAutonomaTrento/AIxPA",
+  "license": "AGPL-3.0-or-later",
+  "long_desc": "AIxPA \u00e9 una soluzione sviluppata nell'ambito del PNRR M1C1I1.4 (Progetto Bandiera PNC-A.1.3, CUP C49G22001020001) dalla Provincia Autonoma di Trento, in collaborazione con Fondazione Bruno Kessler (FBK) e Trentino Digitale.\n\nLa piattaforma consente di valorizzare i dati disponibili presso la Pubblica Amministrazione, estrarre conoscenza a supporto dei processi decisionali, supportare analisi e simulazioni basate su gemelli digitali, migliorare l\u2019efficienza dei servizi e ottimizzare i processi interni, accelerando la trasformazione digitale. Tutto avviene nel pieno rispetto dei valori etici e della normativa vigente, garantendo un uso responsabile dei dati e dei diritti dei cittadini.\n\nLa piattaforma consente lo sviluppo e il riuso delle soluzioni di Intelligenza Artificiale attraverso la gestione di tutto il ciclo di vita MLOps, AIOps, e DataOps, in maniera trasparente, tracciabile, e portabile.\n\nLa piattaforna fornisce inoltre funzionalit\u00e1 generali di Intelligenza Artificiale per la Pubblica Amministrazione fra cui applicazioni di dialogo e LLM (RAG), tele-rilevamento (Remote Sensing) e riconoscimento vocale.",
+  "maintenance": "internal",
+  "name": "AIxPA - Piattaforma di Intelligenza Artificiale per la PA",
+  "platforms": [
+   "web"
+  ],
+  "released": "2025-11-18",
+  "repo": "https://github.com/ProvinciaAutonomaTrento/AIxPA",
+  "repo_key": "github.com/provinciaautonomatrento/aixpa",
+  "short_desc": "Piattaforma tecnologica e applicativa di Intelligenza Artificiale per la PA.",
+  "software_type": "standalone/other",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "8fcc90ca-56d1-472e-8192-afdecd2f8a29",
+  "used_by": [
+   "Provincia autonoma di Trento"
+  ],
+  "version": "2.0.0"
+ },
+ {
+  "active": true,
+  "categories": [
    "digital-citizenship"
   ],
   "contacts": [
@@ -936,6 +982,46 @@
   "used_by": [
    "Comune di Firenze"
   ]
+ },
+ {
+  "active": true,
+  "categories": [
+   "document-management",
+   "accounting",
+   "procurement"
+  ],
+  "contacts": [
+   "Comune di Montesilvano \u2014 Innovazione Tecnologica"
+  ],
+  "country": "IT",
+  "desc_lang": "it",
+  "desc_src": "Redazione assistita di atti amministrativi (determine, ordinanze, variazioni di bilancio) su contabilit\u00e0, regolamenti e normativa.",
+  "desc_src_lang": "it",
+  "dev_status": "development",
+  "fallback_repo": "https://github.com/Comune-di-Montesilvano/AttiPA.git",
+  "features": [
+   "Sincronizzazione giornaliera del backup della contabilit\u00e0 Tinn",
+   "Query in sola lettura su capitoli, disponibilit\u00e0 e impegni",
+   "Conversione dei modelli di atto (RTF/DOCX/ODT \u2192 PDF)",
+   "Modello linguistico configurabile, locale per default"
+  ],
+  "landing": "https://github.com/Comune-di-Montesilvano/AttiPA",
+  "license": "EUPL-1.2",
+  "long_desc": "AttiPA aiuta gli uffici di un ente locale a redigere atti amministrativi: determine di affidamento e di impegno, ordinanze, decreti, richieste di variazione di bilancio, atti del personale. Interroga in sola lettura la contabilit\u00e0 dell'ente (Tinn, Firebird) per capitoli, disponibilit\u00e0, impegni e storico dei fornitori, e si appoggia ai regolamenti interni e alla normativa nazionale per proporre testi e controlli.\n\nIl modello linguistico \u00e8 a scelta dell'ente: per default un modello locale tramite endpoint compatibile OpenAI, cos\u00ec i dati contabili e personali non escono dall'infrastruttura dell'ente. L'intero stack gira in Docker, con immagini firmate e filesystem in sola lettura.",
+  "maintenance": "internal",
+  "name": "AttiPA",
+  "platforms": [
+   "web"
+  ],
+  "released": "2026-11-26",
+  "repo": "https://github.com/Comune-di-Montesilvano/AttiPA.git",
+  "repo_key": "github.com/comune-di-montesilvano/attipa",
+  "short_desc": "Redazione assistita di atti amministrativi (determine, ordinanze, variazioni di bilancio) su contabilit\u00e0, regolamenti e normativa.",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "5e5ae4a2-973f-43d9-8abf-72e3807a1cf7",
+  "version": "v0.0.1"
  },
  {
   "active": true,
@@ -2367,7 +2453,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-22",
+  "released": "2026-12-01",
   "repo": "https://github.com/Comune-di-Montesilvano/ComunicaPA.git",
   "repo_key": "github.com/comune-di-montesilvano/comunicapa",
   "short_desc": "HUB open-source per l'invio massivo asincrono di comunicazioni della PA (TARI, avvisi, sanzioni) su PEC, Email, App IO, SEND, Postalizzazione.",
@@ -2375,7 +2461,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "e3bb9350-dc26-4137-a9b2-2af786d9fcf6",
-  "version": "v1.27.5"
+  "version": "v1.30.3"
  },
  {
   "active": true,
@@ -2715,7 +2801,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-09-23",
+  "released": "2026-12-02",
   "repo": "https://github.com/consiglionazionaledellericerche/cool-jconon",
   "repo_key": "github.com/consiglionazionaledellericerche/cool-jconon",
   "short_desc": "The system manages all the phases of a public call, from the publication, to the presentation of the application.",
@@ -2736,7 +2822,7 @@
    "AMA SpA L'Aquila",
    "SED SpA L'Aquila"
   ],
-  "version": "5.10.16"
+  "version": "6.0.6"
  },
  {
   "active": true,
@@ -2940,7 +3026,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-21",
+  "released": "2026-11-26",
   "repo": "https://github.com/Comune-di-Montesilvano/CruscottoPA",
   "repo_key": "github.com/comune-di-montesilvano/cruscottopa",
   "repo_owner": "Comune di Montesilvano",
@@ -2952,7 +3038,7 @@
   "used_by": [
    "Comune di Montesilvano"
   ],
-  "version": "0.21.0"
+  "version": "0.27.1"
  },
  {
   "active": true,
@@ -3934,7 +4020,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-20",
+  "released": "2026-11-26",
   "repo": "https://github.com/ScuolaNormaleSuperiore/design-laboratori-wordpress-theme",
   "repo_key": "github.com/scuolanormalesuperiore/design-laboratori-wordpress-theme",
   "repo_owner": "Scuola Normale Superiore",
@@ -3952,7 +4038,7 @@
    "Bio@SNS - Laboratorio di Biologia - Scuola Normale Superiore - https://laboratoriobiologia.sns.it",
    "Il PNRR alla Normale - Scuola Normale Superiore - https://pnrr.sns.it"
   ],
-  "version": "2.1.0"
+  "version": "2.1.4"
  },
  {
   "active": true,
@@ -4034,7 +4120,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-03-17",
+  "released": "2026-11-23",
   "repo": "https://github.com/italia/design-react-kit",
   "repo_key": "github.com/italia/design-react-kit",
   "short_desc": "Libreria di componenti React per sviluppare interfacce web accessibili e coerenti per i siti e i servizi digitali della PA.",
@@ -4042,7 +4128,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "94d85d44-d052-4208-a4ae-5856a4a9e93c",
-  "version": "v5.10.0"
+  "version": "v5.11.0"
  },
  {
   "active": true,
@@ -5050,6 +5136,46 @@
  {
   "active": true,
   "categories": [
+   "fleet-management"
+  ],
+  "contacts": [
+   "Lucia Mercaldi"
+  ],
+  "country": "IT",
+  "desc_en": "EMMA manages the entire flow involved in the drawing up the \"Sustainable Mobility Plan\", from the accessibility analysis to the complete drafting of the plan\n",
+  "desc_lang": "en",
+  "desc_src": "EMMA gestisce l'intero flusso utile alla redazione di un Piano Spostamenti, dal questionario di accessibilit\u00e0 con le caratteristiche dell'azienda/ente fino alla redazione completa del piano.",
+  "desc_src_lang": "it",
+  "dev_status": "stable",
+  "fallback_repo": "https://github.com/5Tsrl/emma-backend.git",
+  "features": [
+   "Accessibility analysis of the company/school",
+   "Employees' travel survey (customisable)",
+   "Data analysis of mobility questionnaires (with graphs and statistics)",
+   "Calculation of impacts",
+   "Suggestions for sustainable mobility solutions",
+   "Draft and export of the Sustainable Mobility Plan"
+  ],
+  "license": "EUPL-1.2",
+  "long_desc": "EMMA is a web-based application designed and developed by 5T on behalf of Regione Piemonte: it helps the Mobility Manager to draw up the \u201cSustainable Mobility Plan\u201d which aims to reduce the negative impacts of commuting trips.\n5T is an in-house company that designs, develops and manages mobility systems and services in Turin and Piedmont (Italy).\nIt is a web application, composed by a backend (this repository - written in PHP using the CakePHP frameworkd) and a frontend (EMMA-Vue, written in Vue.js 2.0).\nThe backend is a REST API, which provides all the necessary functions to run the application.\nThe frontend is a Single Page Application, which consumes the REST API. \n",
+  "maintenance": "internal",
+  "name": "EMMA",
+  "platforms": [
+   "web"
+  ],
+  "released": "2024-02-01",
+  "repo": "https://github.com/5Tsrl/emma-backend",
+  "repo_key": "github.com/5tsrl/emma-backend",
+  "short_desc": "EMMA manages the entire flow involved in the drawing up the \"Sustainable Mobility Plan\", from the accessibility analysis to the complete drafting of the plan\n",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "6564901a-71e8-4ded-9cc7-8c58cc2cb091",
+  "version": "1.24.02"
+ },
+ {
+  "active": true,
+  "categories": [
    "employee-management",
    "time-management",
    "workflow-management",
@@ -5082,7 +5208,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-11-19",
+  "released": "2026-11-30",
   "repo": "https://github.com/consiglionazionaledellericerche/epas",
   "repo_key": "github.com/consiglionazionaledellericerche/epas",
   "short_desc": "ePAS \u00e8 il nuovo sistema di rilevazione e gestione delle presenze del personale pensato per le specifiche esigenze degli Enti Pubblici di Ricerca.",
@@ -5096,7 +5222,7 @@
    "Consorzio LAMMA",
    "Ministero dei Trasporti"
   ],
-  "version": "2.43.0"
+  "version": "2.44.0"
  },
  {
   "active": true,
@@ -5707,6 +5833,39 @@
  {
   "active": true,
   "categories": [
+   "e-signature"
+  ],
+  "country": "IT",
+  "desc_lang": "it",
+  "desc_src": "Permette di firmare documenti con App IO",
+  "desc_src_lang": "it",
+  "dev_status": "stable",
+  "fallback_repo": "https://github.com/asit-unive/firma_io.git",
+  "features": [
+   "Multiutente",
+   "Creazione Dossier",
+   "Pi\u00f9 firme stesso documento"
+  ],
+  "license": "AGPL-3.0-or-later",
+  "long_desc": "Applicativo che permette di gestire la firma di documenti con App Io. Permette la creazione di dossier multipli e anche la possibilit\u00e0 di poter firmare su pi\u00f9 pagine lo stesso documento",
+  "maintenance": "none",
+  "name": "Firma IO",
+  "platforms": [
+   "web"
+  ],
+  "released": "2026-06-04",
+  "repo": "https://github.com/asit-unive/firma_io",
+  "repo_key": "github.com/asit-unive/firma_io",
+  "short_desc": "Permette di firmare documenti con App IO",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "7bb3440e-6bbb-4887-ad4c-8a3187284d51",
+  "version": "1.0.0"
+ },
+ {
+  "active": true,
+  "categories": [
    "digital-citizenship"
   ],
   "contacts": [
@@ -5878,6 +6037,7 @@
    "sistema operativo client",
    "software didattici per tutte le scuole"
   ],
+  "landing": "https://fuss.bz.it",
   "license": "GPL-3.0-or-later",
   "long_desc": "[**FUSS**](https://fuss.bz.it) ([**Free Upgrade for a digitally Sustainable School**](https://fuss.bz.it)) \u00e8 una distribuzione GNU/Linux basata su [Debian](https://it.wikipedia.org/wiki/Debian) dedicata al mondo della scuola. Viene finanziata dalla [Direzione Istruzione e Formazione Italiana](http://www.provincia.bz.it/formazione-lingue/scuola-italiana/servizi-attivita/tecnologie-informatiche.asp) della [Provincia Autonoma di Bolzano](https://it.wikipedia.org/wiki/Provincia_Autonoma_di_Bolzano \"Provincia Autonoma di Bolzano\") ed \u00e8 frutto del lavoro di numerosi collaboratori (comunit\u00e0 Debian, tecnici informatici, docenti, studenti) anche a titolo volontario. I destinatari sono tutte le scuole primarie e secondarie di primo e secondo grado nonch\u00e9 centri di formazione interessati ad avere una distribuzione completa lato client e server per la gestione della propria rete informatica. \n\nPer informazioni: [https://fuss.bz.it](https://fuss.bz.it) \n",
   "maintenance": "community",
@@ -5886,17 +6046,14 @@
    "linux"
   ],
   "released": "2026-04-20",
-  "repo": "https://gitlab.fuss.bz.it/fuss/fuss-metadata",
-  "repo_key": "gitlab.fuss.bz.it/fuss/fuss-metadata",
-  "repo_owner": "Intendenza Scolastica Italiana, Provincia Autonoma di Bolzano",
+  "repo": "https://gitlab.fuss.bz.it/fuss/",
+  "repo_key": "gitlab.fuss.bz.it/fuss",
   "short_desc": "FUSS \u00e8 una soluzione GNU/Linux completa (server, client e desktop/standalone) basata su Debian per la gestione di una rete didattica.",
   "software_type": "standalone/other",
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "f803b7c5-d436-4fe3-877e-7225cb793fbe",
   "used_by": [
-   "Istituto comprensivo Bassa Atesina (BZ)",
-   "Istituto comprensivo Bolzano I - Centro storico (BZ)",
    "Istituto comprensivo Bassa Atesina (BZ)",
    "Istituto comprensivo Bolzano I - Centro storico (BZ)",
    "Istituto comprensivo Bolzano II - Don Bosco (BZ)",
@@ -5927,7 +6084,8 @@
    "Liceo Statale \"Niccol\u00f2 Rodolico\" di Firenze (FI)",
    "Istituto Professionale \"E. Cornaro\" per i Servizi di Enogastronomia e Ospitalit\u00e0 Alberghiera di Jesolo (VE)",
    "Istituto di istruzione secondaria \"Savoia Benincasa\" di Ancona",
-   "Istituto Comprensivo \"Ilaria Alpi\" di Milano"
+   "Istituto Comprensivo \"Ilaria Alpi\" di Milano",
+   "Quinto Istituto Comprensivo Padova"
   ],
   "version": "13"
  },
@@ -14018,7 +14176,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-19",
+  "released": "2026-11-30",
   "repo": "https://github.com/link-it/govpay",
   "repo_key": "github.com/link-it/govpay",
   "repo_owner": "Link.it s.r.l.",
@@ -14033,7 +14191,7 @@
    "MIC - Ministero della Cultura",
    "MISE - Ministero dello Sviluppo Economico"
   ],
-  "version": "3.9.3.p8"
+  "version": "3.9.3.p9"
  },
  {
   "active": true,
@@ -14050,7 +14208,7 @@
   "dev_status": "stable",
   "fallback_repo": "https://github.com/Comune-di-Montesilvano/GovPay-Interaction-Layer.git",
   "features": [
-   "Backoffice operativo per la gestione completa delle pendenze pagoPA (creazione, lotti, annullamenti, avvisi PDF)",
+   "Backoffice operativo per la gestione completa delle pendenze pagoPA (creazione, lotti, rateizzazioni anche con rata unica a scelta, annullamenti, avvisi PDF)",
    "Motore di Rendicontazione avanzato con smarcamento automatico/manuale e regole per gestionali terzi",
    "Ricevute pagoPA on-demand e tracciamento eventi via pagoPA Biz Events",
    "Frontoffice cittadini e sportello per pagamenti spontanei e da avviso IUV",
@@ -14066,7 +14224,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-22",
+  "released": "2026-11-27",
   "repo": "https://github.com/Comune-di-Montesilvano/GovPay-Interaction-Layer",
   "repo_key": "github.com/comune-di-montesilvano/govpay-interaction-layer",
   "short_desc": "Piattaforma containerizzata per la gestione dei pagamenti PagoPA, rendicontazione, marca da bollo e integrazione GovPay per enti locali.\n",
@@ -14078,7 +14236,7 @@
    "Comune di Montesilvano",
    "Provincia di Pescara"
   ],
-  "version": "1.11.3"
+  "version": "1.16.2"
  },
  {
   "active": true,
@@ -14389,6 +14547,32 @@
   "tier": "publiccode",
   "upstream_id": "10f90748-6c5c-4cac-b5bc-bff07b89ad05",
   "version": "2.9.5"
+ },
+ {
+  "active": true,
+  "country": "IT",
+  "desc_lang": "it",
+  "desc_src": "Applicativo per la gestione delle segnalazioni URP (Ufficio Relazioni con il Pubblico)",
+  "desc_src_lang": "it",
+  "dev_status": "stable",
+  "fallback_repo": "https://github.com/ARPALit/HelpDeskURP.git",
+  "features": [
+   "Applicativo costituito da 3 moduli: invio richieste, segnalazioni o reclami da parte del cittadino, gestionale interno per la lavorazione delle richieste, compilazione questionari customer satisfaction"
+  ],
+  "license": "AGPL-3.0-only",
+  "long_desc": "Applicativo per la gestione delle segnalazioni URP (Ufficio Relazioni con il Pubblico) - Applicativo costituito da 3 moduli: invio richieste, segnalazioni o reclami da parte del cittadino, gestionale interno per la lavorazione delle richieste, compilazione questionari customer satisfaction",
+  "maintenance": "none",
+  "name": "HelpDeskURP",
+  "platforms": [
+   "web"
+  ],
+  "repo": "https://github.com/ARPALit/HelpDeskURP",
+  "repo_key": "github.com/arpalit/helpdeskurp",
+  "short_desc": "Applicativo per la gestione delle segnalazioni URP (Ufficio Relazioni con il Pubblico)",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "120d97e6-7985-4d12-8874-c3cc22fe884a"
  },
  {
   "active": true,
@@ -14947,10 +15131,9 @@
    "mac",
    "linux"
   ],
-  "released": "2024-09-13",
+  "released": "2026-11-24",
   "repo": "https://github.com/INGV/hyp2000",
   "repo_key": "github.com/ingv/hyp2000",
-  "repo_owner": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
   "short_desc": "Docker used to run HYP2000: determines earthquake locations and magnitudes from  seismic network data like first-arrival P and S arrival times.",
   "software_type": "standalone/other",
   "source": "IT/developers-italia",
@@ -14959,7 +15142,7 @@
   "used_by": [
    "INGV"
   ],
-  "version": "v1.2.0"
+  "version": "v1.4.0"
  },
  {
   "active": true,
@@ -15071,10 +15254,9 @@
    "mac",
    "linux"
   ],
-  "released": "2025-04-11",
+  "released": "2026-11-24",
   "repo": "https://github.com/INGV/pyml",
   "repo_key": "github.com/ingv/pyml",
-  "repo_owner": "Istituto Nazionale di Geofisica e Vulcanologia - INGV",
   "short_desc": "Python code to calculate ML with different  methods and attenuation functions using pyamp_amplitude output file or database table.",
   "software_type": "standalone/other",
   "source": "IT/developers-italia",
@@ -15083,7 +15265,7 @@
   "used_by": [
    "INGV"
   ],
-  "version": "v1.6.0"
+  "version": "v1.9.0"
  },
  {
   "active": true,
@@ -15613,7 +15795,7 @@
    "ios",
    "android"
   ],
-  "released": "2026-11-20",
+  "released": "2026-12-02",
   "repo": "https://github.com/pagopa/io-app",
   "repo_key": "github.com/pagopa/io-app",
   "repo_owner": "https://www.pagopa.it/",
@@ -15622,7 +15804,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "af6056fc-b2b2-4d31-9961-c9bd94e32bd4",
-  "version": "3.44.0-rc.5"
+  "version": "3.45.0-rc.3"
  },
  {
   "active": true,
@@ -15733,7 +15915,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-19",
+  "released": "2026-11-26",
   "repo": "https://github.com/italia/design-comuni-plone-theme",
   "repo_key": "github.com/italia/design-comuni-plone-theme",
   "repo_owner": "RedTurtle Technology srl",
@@ -15854,7 +16036,7 @@
    "Unione Val di Bisenzio",
    "Unioncamere Emilia-Romagna"
   ],
-  "version": "12.17.1"
+  "version": "12.18.0"
  },
  {
   "active": true,
@@ -17218,7 +17400,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-02-18",
+  "released": "2026-11-23",
   "repo": "https://github.com/isprambiente/medplan",
   "repo_key": "github.com/isprambiente/medplan",
   "repo_owner": "Istituto Superiore per la Protezione e la Ricerca Ambientale",
@@ -17231,7 +17413,7 @@
    "ISPRA",
    "ISIN"
   ],
-  "version": "2.7.2"
+  "version": "2.10.1"
  },
  {
   "active": true,
@@ -17279,6 +17461,49 @@
    "Regione Puglia"
   ],
   "version": "26"
+ },
+ {
+  "active": true,
+  "categories": [
+   "data-analytics"
+  ],
+  "contacts": [
+   "Manuela Lanzafame"
+  ],
+  "country": "IT",
+  "desc_en": "Image-analysis pipeline for fluorescence images of melanoma-fibroblast co-spheroids: morphometry, radial profiles and core-shell metrics.",
+  "desc_lang": "en",
+  "desc_src": "Pipeline di analisi di immagini di fluorescenza di co-sferoidi di melanoma e fibroblasti: morfometria, profili radiali e metriche core-shell.",
+  "desc_src_lang": "it",
+  "dev_status": "stable",
+  "fallback_repo": "https://github.com/consiglionazionaledellericerche/lanzafame-lab-melanoma-fibroblast-spheroids.git",
+  "features": [
+   "Pairing of the GFP and PKH26 images of each spheroid by filename",
+   "Spheroid segmentation and morphometric descriptors in pixels and micrometres",
+   "Radial intensity profiles of both cell populations over 20 concentric rings",
+   "Core-shell metrics of the relative radial position of the two populations",
+   "Confocal z-stack analysis and lossless conversion of Leica .lif files to OME-TIFF",
+   "Image-quality and segmentation-robustness checks"
+  ],
+  "license": "MIT",
+  "long_desc": "A command-line Python pipeline that turns two-channel fluorescence images of heterotypic melanoma-fibroblast spheroids into quantitative descriptors of spheroid shape and of the spatial arrangement of the two cell populations.\n\nFor each spheroid, the GFP (melanoma) and PKH26 (fibroblast) widefield images are paired by filename and the spheroid is segmented. The pipeline then computes morphometric descriptors, radial intensity profiles of both channels over 20 concentric rings and core-shell metrics of their relative radial position. Further scripts analyse confocal z-stacks, convert Leica .lif files to OME-TIFF and run image-quality and segmentation-robustness checks.\n\nThe code reproduces the processed data of the dataset described in a Scientific Data Data Descriptor and deposited in the BioImage Archive (accession S-BIAD4346, https://doi.org/10.6019/S-BIAD4346). It runs on Linux, macOS and Windows with Python 3 and standard scientific libraries (NumPy, pandas, scikit-image, OpenCV).\n",
+  "maintenance": "internal",
+  "name": "melanoma-fibroblast-spheroids",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "released": "2026-11-11",
+  "repo": "https://github.com/consiglionazionaledellericerche/lanzafame-lab-melanoma-fibroblast-spheroids",
+  "repo_key": "github.com/consiglionazionaledellericerche/lanzafame-lab-melanoma-fibroblast-spheroids",
+  "repo_owner": "Consiglio Nazionale delle Ricerche",
+  "short_desc": "Image-analysis pipeline for fluorescence images of melanoma-fibroblast co-spheroids: morphometry, radial profiles and core-shell metrics.",
+  "software_type": "standalone/other",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "9fdcd24a-321c-4917-a7bf-a1e92d80e2a9",
+  "version": "1.1.0"
  },
  {
   "active": true,
@@ -18911,7 +19136,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-20",
+  "released": "2026-12-02",
   "repo": "https://gitlab.com/opencity-labs/area-personale/core",
   "repo_key": "gitlab.com/opencity-labs/area-personale/core",
   "repo_owner": "OpenCity Labs srl",
@@ -19399,7 +19624,7 @@
    "Comune di Villadossola",
    "Citt\u00e0 Metropolitana di Genova"
   ],
-  "version": "4.21.1"
+  "version": "4.22.0"
  },
  {
   "active": true,
@@ -19500,7 +19725,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-10-26",
+  "released": "2026-12-01",
   "repo": "https://gitlab.com/opencity-labs/sito-istituzionale/opencityitalia-asl",
   "repo_key": "gitlab.com/opencity-labs/sito-istituzionale/opencityitalia-asl",
   "repo_owner": "OpenCity Labs srl",
@@ -19512,7 +19737,7 @@
   "used_by": [
    "ASP Siracusa"
   ],
-  "version": "1.1.10"
+  "version": "1.2.0"
  },
  {
   "active": true,
@@ -19549,7 +19774,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-18",
+  "released": "2026-12-02",
   "repo": "https://gitlab.com/opencity-labs/sito-istituzionale/cms",
   "repo_key": "gitlab.com/opencity-labs/sito-istituzionale/cms",
   "repo_owner": "OpenCity Labs srl",
@@ -19811,7 +20036,7 @@
    "Comune di Ville di Fiemme",
    "Comune di Volano"
   ],
-  "version": "4.3.1"
+  "version": "4.3.3"
  },
  {
   "active": true,
@@ -20196,7 +20421,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-09-28",
+  "released": "2026-11-25",
   "repo": "https://github.com/italia/pa-webinar",
   "repo_key": "github.com/italia/pa-webinar",
   "short_desc": "Open-source platform for the public online events of public administrations, built on Jitsi Meet and the .italia design system.\n",
@@ -20207,7 +20432,7 @@
   "used_by": [
    "Dipartimento per la Trasformazione Digitale"
   ],
-  "version": "0.13.0"
+  "version": "0.14.0"
  },
  {
   "active": true,
@@ -20245,7 +20470,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-11-19",
+  "released": "2026-11-29",
   "repo": "https://github.com/Provincia-di-Pescara/pa-sso-proxy",
   "repo_key": "github.com/provincia-di-pescara/pa-sso-proxy",
   "short_desc": "SPID/CIE/eIDAS SSO proxy for Italian Public Administration.",
@@ -20253,7 +20478,37 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "92192e38-8fae-4d6c-8329-3847a37f5114",
-  "version": "0.13.0"
+  "version": "1.1.2"
+ },
+ {
+  "active": true,
+  "categories": [
+   "compliance-management"
+  ],
+  "country": "IT",
+  "desc_lang": "it",
+  "desc_src": "Applicazione web della Regione Basilicata per la gestione digitale di fascicoli, documenti e relativi allegati",
+  "desc_src_lang": "it",
+  "dev_status": "beta",
+  "fallback_repo": "https://github.com/RegioneBasilicata/PAIAA.git",
+  "landing": "https://github.com/RegioneBasilicata/PAIAA",
+  "license": "EUPL-1.2",
+  "long_desc": "PAIAA \u00e8 un'applicazione web sviluppata per supportare la gestione digitale di fascicoli, documenti e relativi allegati.\nLa soluzione comprende funzionalit\u00e0 per l'organizzazione dei fascicoli, la gestione degli allegati, il controllo delle modifiche e la conservazione delle versioni.\nIl progetto \u00e8 pubblicato dalla Regione Basilicata in versione beta, in quanto ancora sottoposto a validazione tecnica, amministrativa, funzionale, di sicurezza e di accessibilit\u00e0.\nIl repository contiene il codice sorgente, la configurazione Docker, i test automatici, la documentazione tecnica e le indicazioni necessarie per l'installazione e l'esecuzione del software.",
+  "maintenance": "internal",
+  "name": "PAIAA",
+  "platforms": [
+   "web",
+   "linux"
+  ],
+  "repo": "https://github.com/RegioneBasilicata/PAIAA.git",
+  "repo_key": "github.com/regionebasilicata/paiaa",
+  "repo_owner": "Regione Basilicata",
+  "short_desc": "Applicazione web della Regione Basilicata per la gestione digitale di fascicoli, documenti e relativi allegati",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "e80ef28a-beac-4a80-85fc-66d024ac55df",
+  "version": "4.0.0-wip.9"
  },
  {
   "active": true,
@@ -23971,7 +24226,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "0c1127af-c1cc-4c16-89d7-539cbaa3c430",
-  "version": "1.0.17"
+  "version": "1.0.25"
  },
  {
   "active": true,
@@ -25382,7 +25637,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-17",
+  "released": "2026-11-26",
   "repo": "https://github.com/gbetorre/rischi",
   "repo_key": "github.com/gbetorre/rischi",
   "repo_owner": "Giovanroberto Torre",
@@ -25394,7 +25649,7 @@
   "used_by": [
    "Universit\u00e0 degli Studi di Verona"
   ],
-  "version": "2.8.9"
+  "version": "2.9.2"
  },
  {
   "active": true,
@@ -27420,8 +27675,8 @@
   "upstream_id": "7c1da9ab-f552-4f7d-bd27-cae9972bccfd",
   "used_by": [
    "Consiglio Nazionale delle Ricerche - CNR",
-   "Ispettorato Nazionale per la Sicurezza Nucleare e la Radioprotezione - ISIN",
-   "Istituto Superiore di Sanit\u00e0 - ISS"
+   "Istituto Superiore di Sanit\u00e0 - ISS",
+   "Fondo Paritetico Interprofessionale Nazionale - Foncoop"
   ],
   "version": "6.6.29"
  },
@@ -28848,6 +29103,48 @@
  },
  {
   "active": true,
+  "categories": [
+   "data-analytics",
+   "data-visualization"
+  ],
+  "contacts": [
+   "Manuela Lanzafame"
+  ],
+  "country": "IT",
+  "desc_en": "Web tool for core-shell morphometric and radial profiling analysis of two-channel fluorescence images of co-culture spheroids.",
+  "desc_lang": "en",
+  "desc_src": "Strumento web per l'analisi morfometrica core-shell e dei profili radiali di immagini a fluorescenza a due canali di sferoidi in co-coltura.",
+  "desc_src_lang": "it",
+  "dev_status": "beta",
+  "fallback_repo": "https://github.com/consiglionazionaledellericerche/lanzafame-lab-spheroid-core-shell-metrics.git",
+  "features": [
+   "Segmentation of a single spheroid from two-channel fluorescence images",
+   "Quality-control overlay of the segmentation mask",
+   "Morphometric and core-shell enrichment metrics",
+   "Radial intensity profiles for both channels",
+   "CSV download of all results"
+  ],
+  "landing": "https://lanzafame-lab-spheroid-core-shell-metrics.onrender.com/",
+  "license": "MIT",
+  "long_desc": "Spheroid Core-Shell Metrics is a browser-based interface to the image-analysis pipeline of a Scientific Data Data Descriptor on melanoma-fibroblast co-spheroids.\n\nUsers upload a pair of widefield fluorescence images of the same spheroid (one channel per cell population), choose the pixel size and segmentation parameters, and obtain the spheroid mask with a quality-control overlay, morphometric measurements, core-shell enrichment metrics and the radial intensity profile of each channel, all downloadable as CSV files.\n\nThe computation uses the same segmentation and metric functions as the published pipeline (https://github.com/consiglionazionaledellericerche/lanzafame-lab-melanoma-fibroblast-spheroids) and reproduces its processed output. Uploaded images are written to a temporary folder and deleted as soon as the analysis is complete.\n",
+  "maintenance": "internal",
+  "name": "Spheroid Core-Shell Metrics",
+  "platforms": [
+   "web"
+  ],
+  "released": "2026-11-11",
+  "repo": "https://github.com/consiglionazionaledellericerche/lanzafame-lab-spheroid-core-shell-metrics",
+  "repo_key": "github.com/consiglionazionaledellericerche/lanzafame-lab-spheroid-core-shell-metrics",
+  "repo_owner": "Consiglio Nazionale delle Ricerche",
+  "short_desc": "Web tool for core-shell morphometric and radial profiling analysis of two-channel fluorescence images of co-culture spheroids.",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "10942058-9b45-468a-a0db-51826a23334b",
+  "version": "1.0.0"
+ },
+ {
+  "active": true,
   "based_on": [
    "spid-sp-access-button",
    "%20spid-smart-button"
@@ -29969,7 +30266,7 @@
   ],
   "landing": "https://gbetorre.github.io/privacy/",
   "license": "GPL-3.0-or-later",
-  "long_desc": "## Definizione\n\nun **Registro delle Attivit\u00e0 di Trattamento** \u00e8 un archivio documentale, \ndi natura assai specifica, che le organizzazioni di grandi dimensioni, \nche trattano dati personali, sono tenute ad adottare dalla legge.\n\n\n## Introduzione\n\nIn qualit\u00e0 di fruitori di servizi erogati da organizzazioni, siamo ormai \nabituati a sottoscrivere contratti digitali, accettare condizioni, \ne mettere il \u201cvisto\u201d a disclaimer sempre pi\u00f9 numerosi e disparati. \n\nMolti di questi, corrispondono a veri e propri **contratti** \ntra l\u2019utente e l\u2019organizzazione, contratti che sottintendono un trattamento \ndi dati e personali e, in questo senso, sono strettamente normati.\n\n\n## Obiettivo\n\nUno degli adempimenti fondamentali per le organizzazioni \nche trattano dati personali \u00e8 che venga tenuto un **Registro \ndelle Attivit\u00e0 di Trattamento dei dati personali**, ovvero \nun archivio documentale in cui vengono descritte tutte \nle attivit\u00e0 di trattamento dei dati personali effettuate all'interno \ndell'organizzazione stessa. \n\nIl Registro deve contenere informazioni quali la descrizione \ndelle finalit\u00e0 del trattamento, le categorie di dati personali trattati, \nle categorie di soggetti interessati e le misure",
+  "long_desc": "## Definizione\n\nun **Registro delle Attivit\u00e0 di Trattamento** \u00e8 un archivio documentale, \ndi natura assai specifica, che le organizzazioni di grandi dimensioni, \nche trattano dati personali, sono tenute ad adottare dalla legge.\n\n\n## Introduzione\n\nIn qualit\u00e0 di fruitori di servizi erogati da organizzazioni, siamo ormai \nabituati a sottoscrivere contratti digitali, accettare condizioni, \ne mettere il \u201cvisto\u201d a disclaimer sempre pi\u00f9 numerosi e disparati. \n\nMolti di questi, corrispondono a veri e propri **contratti** \ntra l\u2019utente e l\u2019organizzazione, contratti che sottintendono un trattamento \ndi dati e personali e, in questo senso, sono strettamente normati.\n\n\n## Obiettivo\n\nUno degli adempimenti fondamentali per le organizzazioni \nche trattano dati personali \u00e8 che venga tenuto un **Registro \ndelle Attivit\u00e0 di Trattamento dei dati personali**, ovvero \nun archivio documentale in cui vengono descritte tutte \nle attivit\u00e0 di trattamento dei dati personali effettuate all'interno \ndell'organizzazione stessa. \n\nIl **Registro** deve contenere informazioni quali la descrizione \ndelle finalit\u00e0 del trattamento, le categorie di dati personali trattati, \nle categorie di soggetti interessati e le mi",
   "maintenance": "internal",
   "name": "TOL-TR",
   "platforms": [
@@ -31090,7 +31387,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-17",
+  "released": "2026-12-02",
   "repo": "https://github.com/Comune-di-Montesilvano/UtenzePA.git",
   "repo_key": "github.com/comune-di-montesilvano/utenzepa",
   "short_desc": "Gestionale per il patrimonio, le utenze, i fornitori e le fatture del Comune di Montesilvano.",
@@ -31098,7 +31395,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "57151f0b-06a8-416e-95bd-66a200fe6390",
-  "version": "v1.58.6"
+  "version": "v1.70.0"
  },
  {
   "active": true,
