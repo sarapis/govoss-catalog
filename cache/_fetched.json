@@ -1,101 +1,103 @@
 {
  "be": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 251
  },
  "bg": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 198
  },
  "ca": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 67
  },
  "ch": {
+  "error": "RuntimeError: opensource.admin.ch API paginated a page[size]=10000 read; refusing a partial Switzerland - follow links.next",
   "fetched_at": "2026-12-03T17:31:58Z",
-  "ok": true,
+  "last_error_at": "2026-12-07T12:00:05Z",
+  "ok": false,
   "records": 179
  },
  "de": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
-  "records": 673
+  "records": 676
  },
  "digg": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 52
  },
  "dpg": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 259
  },
  "eu": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 31
  },
  "fi": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 72
  },
  "fr": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 691
  },
  "hbg": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 158
  },
  "ie": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 5
  },
  "it": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
-  "records": 584
+  "records": 591
  },
  "muc": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 157
  },
  "nl": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
-  "records": 258
+  "records": 262
  },
  "nlreg": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 0
  },
  "os2": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 299
  },
  "pt": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 94
  },
  "se": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 167
  },
  "tw": {
-  "fetched_at": "2026-12-03T17:31:58Z",
+  "fetched_at": "2026-12-07T12:00:05Z",
   "ok": true,
   "records": 59
  }

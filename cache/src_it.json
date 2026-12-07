@@ -477,16 +477,16 @@
   "dev_status": "stable",
   "fallback_repo": "https://github.com/ProvinciaAutonomaTrento/AIxPA.git",
   "features": [
+   "Architettura Cloud-Native basata su Kubernetes e Helm",
+   "Piattaforma Decision Making e Gemello Digitale (Digital Twin)",
+   "Multi-tenancy e sicurezza con OIDC e AAC",
    "Gestione MLOps completa (modelli, dataset, pipeline, deployment)",
    "Supporto LLM, RAG e chatbot per servizi pubblici",
-   "Piattaforma Decision Making e Gemello Digitale (Digital Twin)",
-   "Elaborazione dati di Telerilevamento (Remote Sensing)",
-   "Architettura Cloud-Native basata su Kubernetes e Helm",
-   "Multi-tenancy e sicurezza con OIDC e AAC"
+   "Elaborazione dati di Telerilevamento (Remote Sensing)"
   ],
   "landing": "https://github.com/ProvinciaAutonomaTrento/AIxPA",
   "license": "AGPL-3.0-or-later",
-  "long_desc": "AIxPA \u00e9 una soluzione sviluppata nell'ambito del PNRR M1C1I1.4 (Progetto Bandiera PNC-A.1.3, CUP C49G22001020001) dalla Provincia Autonoma di Trento, in collaborazione con Fondazione Bruno Kessler (FBK) e Trentino Digitale.\n\nLa piattaforma consente di valorizzare i dati disponibili presso la Pubblica Amministrazione, estrarre conoscenza a supporto dei processi decisionali, supportare analisi e simulazioni basate su gemelli digitali, migliorare l\u2019efficienza dei servizi e ottimizzare i processi interni, accelerando la trasformazione digitale. Tutto avviene nel pieno rispetto dei valori etici e della normativa vigente, garantendo un uso responsabile dei dati e dei diritti dei cittadini.\n\nLa piattaforma consente lo sviluppo e il riuso delle soluzioni di Intelligenza Artificiale attraverso la gestione di tutto il ciclo di vita MLOps, AIOps, e DataOps, in maniera trasparente, tracciabile, e portabile.\n\nLa piattaforna fornisce inoltre funzionalit\u00e1 generali di Intelligenza Artificiale per la Pubblica Amministrazione fra cui applicazioni di dialogo e LLM (RAG), tele-rilevamento (Remote Sensing) e riconoscimento vocale.",
+  "long_desc": "AIxPA \u00e9 una soluzione sviluppata nell'ambito del PNRR M1C1I1.4 (Progetto Bandiera PNC-A.1.3, CUP C49G22001020001) dalla Provincia Autonoma di Trento, in collaborazione con Fondazione Bruno Kessler (FBK) e Trentino Digitale.\n\nLa piattaforma consente di valorizzare i dati disponibili presso la Pubblica Amministrazione, estrarre conoscenza a supporto dei processi decisionali, supportare analisi e simulazioni basate su gemelli digitali, migliorare l\u2019efficienza dei servizi e ottimizzare i processi interni, accelerando la trasformazione digitale. Tutto avviene nel pieno rispetto dei valori etici e della normativa vigente, garantendo un uso responsabile dei dati e dei diritti dei cittadini.\n\nLa piattaforma consente lo sviluppo e il riuso delle soluzioni di Intelligenza Artificiale attraverso la gestione di tutto il ciclo di vita MLOps, AIOps, e DataOps, in maniera trasparente, tracciabile, e portabile.\n\nLa piattaforna fornisce inoltre funzionalit\u00e1 generali di Intelligenza Artificiale per la Pubblica Amministrazione fra cui applicazioni didialogo e LLM (RAG), tele-rilevamento (Remote Sensing) e riconoscimento vocale.",
   "maintenance": "internal",
   "name": "AIxPA - Piattaforma di Intelligenza Artificiale per la PA",
   "platforms": [
@@ -2801,7 +2801,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-12-02",
+  "released": "2026-12-04",
   "repo": "https://github.com/consiglionazionaledellericerche/cool-jconon",
   "repo_key": "github.com/consiglionazionaledellericerche/cool-jconon",
   "short_desc": "The system manages all the phases of a public call, from the publication, to the presentation of the application.",
@@ -2822,7 +2822,7 @@
    "AMA SpA L'Aquila",
    "SED SpA L'Aquila"
   ],
-  "version": "6.0.6"
+  "version": "6.0.9"
  },
  {
   "active": true,
@@ -3809,7 +3809,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-18",
+  "released": "2026-12-01",
   "repo": "https://github.com/italia/design-angular-kit",
   "repo_key": "github.com/italia/design-angular-kit",
   "short_desc": "Libreria di componenti Angular per sviluppare interfacce web accessibili e coerenti per i siti e i servizi digitali della PA.",
@@ -3817,7 +3817,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "5299a59a-27e6-4d79-aae1-bf0cfb76ad8e",
-  "version": "v21.3.0"
+  "version": "v21.3.1"
  },
  {
   "active": true,
@@ -5208,7 +5208,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-11-30",
+  "released": "2026-12-04",
   "repo": "https://github.com/consiglionazionaledellericerche/epas",
   "repo_key": "github.com/consiglionazionaledellericerche/epas",
   "short_desc": "ePAS \u00e8 il nuovo sistema di rilevazione e gestione delle presenze del personale pensato per le specifiche esigenze degli Enti Pubblici di Ricerca.",
@@ -5222,7 +5222,7 @@
    "Consorzio LAMMA",
    "Ministero dei Trasporti"
   ],
-  "version": "2.44.0"
+  "version": "2.45.1"
  },
  {
   "active": true,
@@ -5500,6 +5500,56 @@
  {
   "active": true,
   "categories": [
+   "knowledge-management",
+   "document-management",
+   "data-analytics",
+   "it-development"
+  ],
+  "contacts": [
+   "EuLLM development team"
+  ],
+  "country": "IT",
+  "desc_en": "Large language models on the organisation's own servers: questions, answers and documents never leave the machine, and every answer is logged.",
+  "desc_lang": "en",
+  "desc_src": "Modelli linguistici (LLM) sui server dell'ente: domande, risposte e documenti non escono mai dalla macchina, con registro di ogni risposta.",
+  "desc_src_lang": "it",
+  "dev_status": "beta",
+  "fallback_repo": "https://github.com/eullm/eullm.git",
+  "features": [
+   "Language models on your own servers, no data sent out",
+   "Ollama and OpenAI compatible APIs",
+   "Browser chat with attached documents",
+   "Local audit trail of every answer, without the text",
+   "Many users at once on one GPU",
+   "Access keys, address allowlist, administrator key",
+   "NVIDIA, AMD, Apple, Vulkan GPUs, or CPU only",
+   "Italian law models trained on Leonardo"
+  ],
+  "landing": "https://www.eullm.eu",
+  "license": "AGPL-3.0-or-later",
+  "long_desc": "EuLLM runs large language models (LLMs) on the administration's own\nservers, in its data centre or on the qualified cloud it chooses. No\ndata is sent to outside services: questions, answers and attached\ndocuments stay on the machine, and there is no telemetry.\n\nIt is a single program with nothing else to install, for Linux, Windows\nand macOS, with builds for NVIDIA (CUDA), AMD (ROCm) and Apple (Metal)\nGPUs, for any GPU with Vulkan, and for the CPU alone. It offers the same\nAPIs as Ollama and OpenAI, so programs that already use them (Open\nWebUI, LangChain, n8n, OpenAI clients) work unchanged.\n\nIt includes a chat in the browser for staff, with attached documents\n(PDF, Word, Excel, PowerPoint, LibreOffice), a page to choose and\ndownload models, and a monitor of requests and hardware. Every answer\nis written to a local audit trail (model, tokens, timing, never the\ntext), for the record-keeping the AI Act asks for.\n\nMany people use one server at once (continuous batching), with access\nkeys, an allowlist of addresses, an administrator key for changing the\nmodels and a list of the models allowed.\n\nModels are chosen among open models in the GGUF format, including the\nEuLLM models for Ital",
+  "maintenance": "internal",
+  "name": "EuLLM",
+  "platforms": [
+   "web",
+   "linux",
+   "windows",
+   "mac"
+  ],
+  "released": "2026-12-05",
+  "repo": "https://github.com/eullm/eullm",
+  "repo_key": "github.com/eullm/eullm",
+  "repo_owner": "I3K Technologies Srl",
+  "short_desc": "Large language models on the organisation's own servers: questions, answers and documents never leave the machine, and every answer is logged.",
+  "software_type": "standalone/backend",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "16acf815-4cb2-4b97-aeeb-cca79049b13d",
+  "version": "0.10.40"
+ },
+ {
+  "active": true,
+  "categories": [
    "hr"
   ],
   "contacts": [
@@ -5537,6 +5587,52 @@
    "Come di Genova"
   ],
   "version": "1.0"
+ },
+ {
+  "active": true,
+  "categories": [
+   "hr",
+   "data-collection",
+   "other"
+  ],
+  "contacts": [
+   "paki81"
+  ],
+  "country": "IT",
+  "desc_en": "Smart database matching beneficiaries leaving SAI asylum projects with housing and job opportunities.",
+  "desc_lang": "en",
+  "desc_src": "Banca dati intelligente per matching di beneficiari in uscita da progetti SAI con alloggi e opportunit\u00e0 lavorative.",
+  "desc_src_lang": "it",
+  "dev_status": "stable",
+  "fallback_repo": "https://github.com/paki81/fami-integra.git",
+  "features": [
+   "Housing matching with 0-100 score",
+   "Company matching on skills and territory",
+   "Beneficiary registry with family unit",
+   "Leaflet map geolocation",
+   "Housing photo gallery",
+   "Notes log for beneficiaries, housing and companies",
+   "Welfare consultations with custom PDF",
+   "Real-time statistics dashboard"
+  ],
+  "landing": "https://github.com/paki81/fami-integra",
+  "license": "AGPL-3.0-or-later",
+  "long_desc": "FAMI INTEGRA is a web platform for help desk centres (Centri Sportello): beneficiary registry, automatic matching with available housing and job opportunities, welfare services with PDF generation, and co-design of individual socio-economic integration plans. Developed by paki81 from an idea by Giovanni Campese, former mayor of Monteleone di Puglia.",
+  "maintenance": "internal",
+  "name": "FAMI INTEGRA",
+  "platforms": [
+   "linux",
+   "web"
+  ],
+  "released": "2026-09-05",
+  "repo": "https://github.com/paki81/fami-integra",
+  "repo_key": "github.com/paki81/fami-integra",
+  "short_desc": "Smart database matching beneficiaries leaving SAI asylum projects with housing and job opportunities.",
+  "software_type": "standalone/other",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "263316a2-ea11-410d-b2ce-d7a69ec12f8f",
+  "version": "1.0.0"
  },
  {
   "active": true,
@@ -6046,8 +6142,8 @@
    "linux"
   ],
   "released": "2026-04-20",
-  "repo": "https://gitlab.fuss.bz.it/fuss/",
-  "repo_key": "gitlab.fuss.bz.it/fuss",
+  "repo": "https://gitlab.fuss.bz.it/fuss/fuss-metadata",
+  "repo_key": "gitlab.fuss.bz.it/fuss/fuss-metadata",
   "short_desc": "FUSS \u00e8 una soluzione GNU/Linux completa (server, client e desktop/standalone) basata su Debian per la gestione di una rete didattica.",
   "software_type": "standalone/other",
   "source": "IT/developers-italia",
@@ -14740,6 +14836,42 @@
  {
   "active": true,
   "categories": [
+   "email-management"
+  ],
+  "contacts": [
+   "Rosario Sensale"
+  ],
+  "country": "IT",
+  "desc_en": "Multi-user software for synchronizing IMAP mailboxes and automatically organizing messages into folders using AI-powered classification.",
+  "desc_lang": "en",
+  "desc_src": "Software multiutente per sincronizzare caselle IMAP e organizzare automaticamente i messaggi in cartelle tramite classificazione AI.",
+  "desc_src_lang": "it",
+  "dev_status": "beta",
+  "fallback_repo": "https://github.com/DevForgeIT/imapOrganizer.git",
+  "features": [
+   "Multi-user",
+   "AI-powered email classification"
+  ],
+  "license": "EUPL-1.2",
+  "long_desc": "IMAP Organizer\n\nIMAP Organizer is a multi-user web application designed to manage and organize email accounts accessible via the IMAP protocol. The system connects to one or more mailboxes, synchronizes messages into an application-managed archive, and automatically sorts them into thematic folders, reducing the manual effort required for email organization.\n\nThe architecture separates the user interface from the application logic: a lightweight web client (Next.js) communicates exclusively with a dedicated API (Fastify), which handles authentication, IMAP connections, MongoDB persistence, and message classification. Mailbox credentials are encrypted server-side, and the browser does not store email data or passwords locally.\n\nAfter synchronization, a classification job analyzes the subject, sender, and content of each message, assigning it to existing folders or suggesting new ones. User-defined folders take priority over automatically generated ones. Users can move messages between categories (including via drag and drop), browse them through an email-client-style interface, and permanently delete them from both the application and the IMAP server, provided IMAP write access is e",
+  "maintenance": "community",
+  "name": "IMAP Organizer",
+  "platforms": [
+   "web"
+  ],
+  "released": "2026-11-25",
+  "repo": "https://github.com/DevForgeIT/imapOrganizer/",
+  "repo_key": "github.com/devforgeit/imaporganizer",
+  "short_desc": "Multi-user software for synchronizing IMAP mailboxes and automatically organizing messages into folders using AI-powered classification.",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "986d6415-8b76-483a-9058-71f6864a0fd4",
+  "version": "1.00"
+ },
+ {
+  "active": true,
+  "categories": [
    "data-visualization"
   ],
   "contacts": [
@@ -15795,7 +15927,7 @@
    "ios",
    "android"
   ],
-  "released": "2026-12-02",
+  "released": "2026-12-04",
   "repo": "https://github.com/pagopa/io-app",
   "repo_key": "github.com/pagopa/io-app",
   "repo_owner": "https://www.pagopa.it/",
@@ -15804,7 +15936,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "af6056fc-b2b2-4d31-9961-c9bd94e32bd4",
-  "version": "3.45.0-rc.3"
+  "version": "3.45.0-rc.5"
  },
  {
   "active": true,
@@ -15915,7 +16047,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-26",
+  "released": "2026-12-03",
   "repo": "https://github.com/italia/design-comuni-plone-theme",
   "repo_key": "github.com/italia/design-comuni-plone-theme",
   "repo_owner": "RedTurtle Technology srl",
@@ -16036,7 +16168,7 @@
    "Unione Val di Bisenzio",
    "Unioncamere Emilia-Romagna"
   ],
-  "version": "12.18.0"
+  "version": "12.18.1"
  },
  {
   "active": true,
@@ -20552,6 +20684,44 @@
  },
  {
   "active": true,
+  "contacts": [
+   "Valentino Aglian\u00f2"
+  ],
+  "country": "IT",
+  "desc_en": "Zero-Trust & Zero-Dependency security blueprint for PA field operators (Local Police, Civil Protection, Healthcare, Inspections) with Offline-First PWA, encrypted vault, and Sandbox Viewer.",
+  "desc_lang": "en",
+  "desc_src": "Blueprint di sicurezza Zero-Trust & Zero-Dependency per operatori PA sul campo (Polizia Locale, Protezione Civile, Sanit\u00e0, Controlli) con PWA Offline-First, caveau cifrato e Visore Sandbox.",
+  "desc_src_lang": "it",
+  "dev_status": "development",
+  "fallback_repo": "https://github.com/zero419-web/Panzer-Core-Framework.git",
+  "features": [
+   "Zero-Trust security blueprint for PA field operators (Police, Civil Protection, Healthcare, Inspections).",
+   "Local encrypted vault (AES-GCM 256-bit) with PIN (PBKDF2) or Passkey (WebAuthn PRF) unlocking.",
+   "Offline-first Panzer Core Service Worker (Bunker Mode) with adaptive sync and anti-Lie-Fi.",
+   "Isolated iframe Sandbox Viewer for protected field consultation of PDFs and records.",
+   "Active RAM zeroization, auto-lock, atomic local purge, and forensic binary checks (DNA Check).",
+   "Anti-profiling hardening with error sanitization and timing jitter."
+  ],
+  "landing": "https://zero419-web.github.io/Panzer-Core-Framework/",
+  "license": "EUPL-1.2",
+  "long_desc": "Active-defense architectural blueprint and Proof of Concept (PoC) for a sovereign, Zero-Dependency Progressive Web App (PWA) powered by Panzer Core under a Zero-Trust paradigm, designed to protect Public Administration personnel operating in the field, on shared devices, or in critical scenarios with absent or degraded connectivity.\nTailored for Local Police, Civil Protection, community healthcare, and environmental/technical inspections, the system ensures offline-first operational continuity (Bunker Mode and Lie-Fi resilience), protected access to ordinances, blueprints, clinical protocols, and PA records via an isolated anti-extraction Sandbox Viewer, and alignment with reuse, security, and data protection requirements under CAD, GDPR, and NIS2.\nData security relies on a local encrypted vault (AES-GCM 256-bit via Web Crypto API) supporting PIN (PBKDF2) and Passkey/Biometric (WebAuthn PRF) unlocking, forensic binary payload validation (DNA Check), and local storage integrity protection (IndexedDB / CacheStorage).\nThe infrastructure integrates anti-profiling hardening (error sanitization, temporal noise injection), inactivity auto-lock, emergency total wipe (Tabula Rasa), and acti",
+  "maintenance": "internal",
+  "name": "Panzer-Core-Framework",
+  "platforms": [
+   "web"
+  ],
+  "released": "2026-12-03",
+  "repo": "https://github.com/zero419-web/Panzer-Core-Framework",
+  "repo_key": "github.com/zero419-web/panzer-core-framework",
+  "short_desc": "Zero-Trust & Zero-Dependency security blueprint for PA field operators (Local Police, Civil Protection, Healthcare, Inspections) with Offline-First PWA, encrypted vault, and Sandbox Viewer.",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "97277934-47b7-4310-92fc-e13927026f4e",
+  "version": "7.9.55"
+ },
+ {
+  "active": true,
   "categories": [
    "it-development",
    "application-development"
@@ -23005,6 +23175,54 @@
    "Unione Terre del Tartufo"
   ],
   "version": "1.12.0"
+ },
+ {
+  "active": true,
+  "categories": [
+   "learning-management-system",
+   "event-management",
+   "workflow-management",
+   "data-collection"
+  ],
+  "contacts": [
+   "Invisiblefarm S.r.l."
+  ],
+  "country": "IT",
+  "desc_lang": "it",
+  "desc_src": "Piattaforma nazionale per la formazione di operatori, trasportatori e professionisti degli animali (DM 6 settembre 2023).",
+  "desc_src_lang": "it",
+  "dev_status": "stable",
+  "fallback_repo": "https://github.com/IZSLER-SI/pinfoa.git",
+  "features": [
+   "Registrazione e accreditamento degli enti formatori",
+   "Inserimento dei programmi formativi e delle edizioni",
+   "Validazione dei programmi da parte degli enti validatori regionali",
+   "Validazione automatica alla scadenza dei termini",
+   "Catalogo pubblico dei programmi validati",
+   "Registro dei soggetti formati con import da CSV",
+   "Notifiche email e riepiloghi periodici",
+   "API REST per piattaforme formative esterne"
+  ],
+  "landing": "https://www.izsler.it/pinfoa/",
+  "license": "GPL-3.0-or-later",
+  "long_desc": "PINFOA (Piattaforma Nazionale Formazione Operatori, Trasportatori,\nProfessionisti degli animali) \u00e8 l'applicazione web che gestisce la\nformazione in materia di sanit\u00e0 e benessere animale prevista dal DM\n6 settembre 2023. Consente di trasmettere, raccogliere, validare e\npubblicare i programmi formativi e di tenere il registro dei soggetti\nformati.\n\nGli enti formatori si registrano sulla piattaforma, inseriscono i\nprogrammi formativi (eventi) con docenti, destinatari, gruppi animali e\naree di competenza, e ne gestiscono le edizioni. Le Regioni e Province\nautonome, come enti validatori, esaminano e validano i programmi; i\nprogrammi non esaminati entro i termini sono validati automaticamente da\nun processo schedulato. I programmi validati sono pubblicati in un\ncatalogo consultabile senza autenticazione.\n\nAl termine dei corsi l'ente formatore registra i soggetti formati, anche\ntramite import da file CSV; gli elenchi sono consultabili dagli utenti\nautenticati (referenti ASL, Regioni, Ministero della salute e\nconsultatori). La piattaforma invia notifiche email sui cambi di stato e\nriepiloghi periodici agli enti validatori, ed espone API REST con\nautenticazione JWT per l'integrazione con pi",
+  "maintenance": "internal",
+  "name": "PINFOA",
+  "platforms": [
+   "web"
+  ],
+  "released": "2026-11-24",
+  "repo": "https://github.com/IZSLER-SI/pinfoa",
+  "repo_key": "github.com/izsler-si/pinfoa",
+  "short_desc": "Piattaforma nazionale per la formazione di operatori, trasportatori e professionisti degli animali (DM 6 settembre 2023).",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "15247f5b-84d8-4d51-a8cc-d30a3944c25b",
+  "used_by": [
+   "IZSLER"
+  ],
+  "version": "2.6.3"
  },
  {
   "active": true,
@@ -29124,9 +29342,8 @@
    "Radial intensity profiles for both channels",
    "CSV download of all results"
   ],
-  "landing": "https://lanzafame-lab-spheroid-core-shell-metrics.onrender.com/",
   "license": "MIT",
-  "long_desc": "Spheroid Core-Shell Metrics is a browser-based interface to the image-analysis pipeline of a Scientific Data Data Descriptor on melanoma-fibroblast co-spheroids.\n\nUsers upload a pair of widefield fluorescence images of the same spheroid (one channel per cell population), choose the pixel size and segmentation parameters, and obtain the spheroid mask with a quality-control overlay, morphometric measurements, core-shell enrichment metrics and the radial intensity profile of each channel, all downloadable as CSV files.\n\nThe computation uses the same segmentation and metric functions as the published pipeline (https://github.com/consiglionazionaledellericerche/lanzafame-lab-melanoma-fibroblast-spheroids) and reproduces its processed output. Uploaded images are written to a temporary folder and deleted as soon as the analysis is complete.\n",
+  "long_desc": "Spheroid Core-Shell Metrics is a browser-based interface to the image-analysis pipeline of a Scientific Data Data Descriptor on melanoma-fibroblast co-spheroids. The tool is available at https://lanzafame-lab-spheroid-core-shell-metrics.onrender.com/.\n\nUsers upload a pair of widefield fluorescence images of the same spheroid (one channel per cell population), choose the pixel size and segmentation parameters, and obtain the spheroid mask with a quality-control overlay, morphometric measurements, core-shell enrichment metrics and the radial intensity profile of each channel, all downloadable as CSV files.\n\nThe computation uses the same segmentation and metric functions as the published pipeline (https://github.com/consiglionazionaledellericerche/lanzafame-lab-melanoma-fibroblast-spheroids) and reproduces its processed output. Uploaded images are written to a temporary folder and deleted as soon as the analysis is complete.\n",
   "maintenance": "internal",
   "name": "Spheroid Core-Shell Metrics",
   "platforms": [
@@ -29557,6 +29774,51 @@
    "Comune di Trento"
   ],
   "version": "1.1.1"
+ },
+ {
+  "active": true,
+  "categories": [
+   "hr",
+   "compliance-management",
+   "data-analytics"
+  ],
+  "contacts": [
+   "Giovanni Bonaf\u00e8"
+  ],
+  "country": "IT",
+  "desc_lang": "it",
+  "desc_src": "Strumento web per il monitoraggio e la reportistica dei KPI per UNI/PdR 125:2022 sulla parit\u00e0 di genere nelle organizzazioni pubbliche e private.",
+  "desc_src_lang": "it",
+  "dev_status": "development",
+  "fallback_repo": "https://github.com/jobonaf/uni-pdr-125-kpi.git",
+  "features": [
+   "Compilazione guidata KPI per fascia dimensionale",
+   "Verifica automatica KPI obbligatori",
+   "Calcolo score certificazione (\u226560%)",
+   "Dashboard interattiva",
+   "Confronto storico",
+   "Report PDF",
+   "Import/Export JSON"
+  ],
+  "landing": "https://github.com/jobonaf",
+  "license": "EUPL-1.2",
+  "long_desc": "L'applicazione supporta le organizzazioni pubbliche e private nel percorso di certificazione della parit\u00e0 di genere ai sensi della UNI/PdR 125:2022. \u00c8 installabile ed eseguibile su ambienti Linux e Windows, oltre che fruibile via web. Deploy pubblico disponibile su: https://jobonaf.github.io/uni-pdr-125-kpi/ L'applicazione non archivia dati, non trasmette informazioni a server remoti e non tratta dati personali. Funzionalit\u00e0 principali: - Compilazione guidata dei KPI nelle 6 aree della norma - Calcolo automatico dello score (soglia 60%) - Dashboard interattiva (radar, bar chart) - Confronto storico multi-annualit\u00e0 - Report esportabile (PDF) - Import/export JSON\n",
+  "maintenance": "internal",
+  "name": "Strumento KPI UNI/PdR 125:2022",
+  "platforms": [
+   "web",
+   "linux",
+   "windows"
+  ],
+  "released": "2026-11-30",
+  "repo": "https://github.com/jobonaf/uni-pdr-125-kpi",
+  "repo_key": "github.com/jobonaf/uni-pdr-125-kpi",
+  "short_desc": "Strumento web per il monitoraggio e la reportistica dei KPI per UNI/PdR 125:2022 sulla parit\u00e0 di genere nelle organizzazioni pubbliche e private.",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "10cdbb23-1774-4397-beb2-bc9497fd78d8",
+  "version": "0.3.0"
  },
  {
   "active": true,
@@ -31027,7 +31289,7 @@
    "linux",
    "web"
   ],
-  "released": "2026-10-07",
+  "released": "2026-12-05",
   "repo": "https://github.com/UniversitaDellaCalabria/unicms-template-unical",
   "repo_key": "github.com/universitadellacalabria/unicms-template-unical",
   "short_desc": "Universit\u00e0 della Calabria template for uniCMS",
@@ -31038,7 +31300,7 @@
   "used_by": [
    "Universit\u00e0 della Calabria - https://www.unical.it"
   ],
-  "version": "1.9.4"
+  "version": "1.9.9"
  },
  {
   "active": true,
@@ -31387,7 +31649,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-02",
+  "released": "2026-12-03",
   "repo": "https://github.com/Comune-di-Montesilvano/UtenzePA.git",
   "repo_key": "github.com/comune-di-montesilvano/utenzepa",
   "short_desc": "Gestionale per il patrimonio, le utenze, i fornitori e le fatture del Comune di Montesilvano.",
@@ -31395,7 +31657,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "57151f0b-06a8-416e-95bd-66a200fe6390",
-  "version": "v1.70.0"
+  "version": "v1.71.1"
  },
  {
   "active": true,
@@ -33413,6 +33675,51 @@
   "tier": "publiccode",
   "upstream_id": "e43559c5-f7db-4123-bd3a-31294d9461dd",
   "version": "v4.3.2"
+ },
+ {
+  "active": true,
+  "categories": [
+   "application-development",
+   "crm",
+   "workflow-management"
+  ],
+  "contacts": [
+   "Maurizio Ceccacci"
+  ],
+  "country": "IT",
+  "desc_en": "Self-hosted open-source server for Dataverse-compatible applications, with APIs, .NET plug-ins and solutions.",
+  "desc_lang": "en",
+  "desc_src": "Server open source auto-ospitato per applicazioni compatibili con Dataverse, con API, plug-in .NET e soluzioni.",
+  "desc_src_lang": "it",
+  "dev_status": "beta",
+  "fallback_repo": "https://github.com/pwbit/xrmverse.git",
+  "features": [
+   "Self-hosted deployment with SQL Server or PostgreSQL",
+   "Data and metadata APIs within the documented Dataverse compatibility scope",
+   ".NET plug-in pipeline and solution import and export",
+   "Web administration and model-driven applications",
+   "CLI and MCP server using the user's permissions"
+  ],
+  "landing": "https://xrmverse.com",
+  "license": "Apache-2.0",
+  "long_desc": "xrmverse runs on infrastructure controlled by the operator and provides supported Microsoft Dataverse-compatible interfaces for business applications. Public administrations and their suppliers can evaluate it for applications that need operational control over data and hosting.\nIt includes data and metadata APIs, a .NET plug-in pipeline, solution import and export, web administration and model-driven app interfaces, a CLI and an MCP server. Operators manage installation, security, updates and backups. SQL Server and PostgreSQL are alternative database engines; SQL Server is subject to its own license terms.\nCompatibility is limited to the documented scope and applications must be validated before migration. Microsoft first-party Dynamics 365 solutions are not supported. The Microsoft SDK is not redistributed: users install it separately and accept its terms for features that require it. The current source tree can be ahead of the listed binary release. This is not a replacement for every Power Platform service.\n",
+  "maintenance": "internal",
+  "name": "xrmverse",
+  "platforms": [
+   "web",
+   "linux",
+   "windows",
+   "mac"
+  ],
+  "released": "2026-11-24",
+  "repo": "https://github.com/pwbit/xrmverse",
+  "repo_key": "github.com/pwbit/xrmverse",
+  "short_desc": "Self-hosted open-source server for Dataverse-compatible applications, with APIs, .NET plug-ins and solutions.",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "09a1c1e1-b67d-44aa-911f-96ef95041472",
+  "version": "0.1.11"
  },
  {
   "active": true,

@@ -342,6 +342,22 @@
    "code": [],
    "country": null,
    "created": null,
+   "description": "",
+   "email": null,
+   "id": "amap-eth-zurich",
+   "kind": "university",
+   "name": "ETH Zurich",
+   "ospo_note": "OSS Working Group, in the Tech Transfer Office",
+   "policy": null,
+   "source": "academic-map",
+   "source_url": "https://github.com/sustainers/academic-map/blob/main/universities/eth-zurich.md",
+   "type": "academic",
+   "url": "https://transfer.ethz.ch/researchers/oss.html"
+  },
+  {
+   "code": [],
+   "country": null,
+   "created": null,
    "description": "The primary functions of the OSPO are to foster a culture of networked collaboration, promoting open source software development, open data, and open access in research and education, and to support the university community in adoption of open practices. The office also aims to maximize social impact on a global scale based on GWU’s research, teaching and policy expertise.",
    "email": null,
    "id": "amap-george-washington",
@@ -417,6 +433,22 @@
    "source_url": "https://github.com/sustainers/academic-map/blob/main/universities/penn-state.md",
    "type": "academic",
    "url": "https://opensource.psu.edu/"
+  },
+  {
+   "code": [],
+   "country": null,
+   "created": null,
+   "description": "The Office of Free Knowledge and Culture (OfiLibre) has the function of informing, promoting, coordinating, and facilitating its areas of action, and collaborating with all stakeholders at the URJC University.",
+   "email": null,
+   "id": "amap-rey-juan-carlos-university",
+   "kind": "university",
+   "name": "Rey Juan Carlos University",
+   "ospo_note": "Under the office of knowledge and free culture",
+   "policy": null,
+   "source": "academic-map",
+   "source_url": "https://github.com/sustainers/academic-map/blob/main/universities/rey-juan-carlos-university.md",
+   "type": "academic",
+   "url": "https://ofilibre.gitlab.io/"
   },
   {
    "code": [],
@@ -513,6 +545,22 @@
    "source_url": "https://github.com/sustainers/academic-map/blob/main/universities/trinity-college-dublin.md",
    "type": "academic",
    "url": "https://github.com/sustainers/academic-map/blob/main/universities/trinity-college-dublin.md"
+  },
+  {
+   "code": [],
+   "country": null,
+   "created": null,
+   "description": "UCL's ARC group currently engage with researchers who are producing open source as part of the open science program. Current activities focus on:",
+   "email": null,
+   "id": "amap-university-college-london",
+   "kind": "university",
+   "name": "University College London",
+   "ospo_note": "Advanced Research Computing Centre (ARC)",
+   "policy": null,
+   "source": "academic-map",
+   "source_url": "https://github.com/sustainers/academic-map/blob/main/universities/university-college-london.md",
+   "type": "academic",
+   "url": "https://github-pages.ucl.ac.uk/open-source/"
   },
   {
    "code": [],
@@ -625,6 +673,22 @@
    "source_url": "https://github.com/sustainers/academic-map/blob/main/universities/university-of-california-santa-cruz.md",
    "type": "academic",
    "url": "https://ucsc-ospo.github.io/"
+  },
+  {
+   "code": [],
+   "country": null,
+   "created": null,
+   "description": "MOSS is a pilot iniative launched by the technology transfer office. The long-term goal of MOSS is to promote more sustainable outcomes for open source projects such as open source-specific funding (federal, industry, or foundation), spinouts (both profit and non-profit), hosting by an OS foundation, open source licensing models (ex. open-core) etc. Work focuses on building active communities around open source projects in order to develop pathways to sustainability.",
+   "email": null,
+   "id": "amap-university-of-michigan",
+   "kind": "university",
+   "name": "University of Michigan",
+   "ospo_note": "Michigan Open Source Software (MOSS) is based in the Innovation Partnerships, Technology Transfer Office",
+   "policy": null,
+   "source": "academic-map",
+   "source_url": "https://github.com/sustainers/academic-map/blob/main/universities/university-of-michigan.md",
+   "type": "academic",
+   "url": "https://innovationpartnerships.umich.edu/moss/"
   },
   {
    "code": [],
@@ -784,7 +848,7 @@
    "source": "academic-map",
    "source_url": "https://github.com/sustainers/academic-map/blob/main/research-institutions/cern.md",
    "type": "academic",
-   "url": "https://opensource.web.cern.ch/"
+   "url": "https://home.cern/"
   },
   {
    "code": [],
@@ -2757,24 +2821,22 @@
  ],
  "sources": {
   "academic-map": {
-   "count": 32,
-   "error": "RuntimeError: universities/index.md has no '## OSPOs' list - the page changed shape",
-   "failed_at": "2026-12-04T00:59:34Z",
-   "fetched_at": "2026-11-23T23:00:29Z",
+   "count": 37,
+   "fetched_at": "2026-12-07T21:30:26Z",
    "licence": "MIT (github.com/sustainers/academic-map)",
-   "ok": false,
+   "ok": true,
    "url": "https://sustainoss.org/academic-map/"
   },
   "floss-pso": {
    "count": 18,
-   "fetched_at": "2026-12-04T00:59:34Z",
+   "fetched_at": "2026-12-07T21:30:26Z",
    "licence": "CC0 1.0 (the FLOSS-PSO Network's OSPO list)",
    "ok": true,
    "url": "https://floss-pso.network/public-sector-ospos/"
   },
   "todo-landscape": {
    "count": 120,
-   "fetched_at": "2026-12-04T00:59:34Z",
+   "fetched_at": "2026-12-07T21:30:26Z",
    "licence": "Apache-2.0 (github.com/todogroup/ospolandscape)",
    "ok": true,
    "url": "https://landscape.todogroup.org/"

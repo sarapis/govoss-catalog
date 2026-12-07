@@ -246,7 +246,7 @@
    "Syst\u00e8me",
    "Firewall"
   ],
-  "landing": "https://www.alpinelinux.org/",
+  "landing": "https://www.alpinelinux.org",
   "license": "GNU GPLv2",
   "name": "Alpine Linux",
   "note": "recommended to public agents; not necessarily gov-authored",
@@ -261,7 +261,7 @@
    "AP-HP",
    "CNRS"
   ],
-  "version": "3.24.4",
+  "version": "3.25.0",
   "wikidata": "Q4033826"
  },
  {
@@ -2982,7 +2982,7 @@
   "used_by": [
    "DINUM"
   ],
-  "version": "clojure-1.13.0-alpha11"
+  "version": "clojure-1.13.0-alpha12"
  },
  {
   "country": "FR",
@@ -4736,7 +4736,7 @@
    "knowledge-base",
    "mit"
   ],
-  "landing": "https://docs.la-suite.eu/",
+  "landing": "https://demo.docs.la-suite.eu/docs/6d1b6f7f-db33-4673-9277-4bf47b9881ec/",
   "license": "MIT",
   "name": "Docs",
   "note": "recommended to public agents; not necessarily gov-authored",
@@ -5183,7 +5183,7 @@
    "MESR",
    "PREF"
   ],
-  "version": "v2.4.1.104_canary_2026-11-28"
+  "version": "v2.4.2.0_beta_2026-12-05"
  },
  {
   "categories": [
@@ -6631,8 +6631,8 @@
   "name": "FreeMind",
   "note": "recommended to public agents; not necessarily gov-authored",
   "recommended_for_gov": true,
-  "repo": "git://git.code.sf.net/p/freemind/code",
-  "repo_key": "git://git.code.sf.net/p/freemind/code",
+  "repo": "https://sourceforge.net/projects/freemind/",
+  "repo_key": "sourceforge.net/projects/freemind",
   "short_desc": "logiciel informatique",
   "sill_id": 620,
   "source": "FR/sill",
@@ -8167,6 +8167,7 @@
   "used_by": [
    "AP-HP",
    "ARS",
+   "ASP",
    "CISR",
    "CNAM",
    "MA",
@@ -8378,7 +8379,7 @@
    "amU",
    "other"
   ],
-  "version": "v1.4.547-g6d00b7a1a6"
+  "version": "v1.4.568-gf57c4e4f2c"
  },
  {
   "country": "FR",
@@ -8595,6 +8596,7 @@
   "tier": "index",
   "used_by": [
    "AP-HP",
+   "ASP",
    "CNAM",
    "DGDDI",
    "MASAF : Minist\u00e8re de l'Agriculture et de la Souverainet\u00e9 Alimentaire et de la For\u00eat",
@@ -8950,8 +8952,8 @@
   "name": "Hugin",
   "note": "recommended to public agents; not necessarily gov-authored",
   "recommended_for_gov": true,
-  "repo": "http://hg.code.sf.net/p/hugin/hugin",
-  "repo_key": "hg.code.sf.net/p/hugin/hugin",
+  "repo": "https://sourceforge.net/projects/hugin/",
+  "repo_key": "sourceforge.net/projects/hugin",
   "short_desc": "logiciel de montage de panoramas et d'images en HDRI",
   "sill_id": 599,
   "source": "FR/sill",
@@ -9101,7 +9103,7 @@
   "used_by": [
    "DGFIP"
   ],
-  "version": "v3.4.2"
+  "version": "v4.0.0-rc.0"
  },
  {
   "country": "FR",
@@ -9949,7 +9951,7 @@
    "Universit\u00e9 de Limoges",
    "administration centrale"
   ],
-  "version": "v7.7.0b3"
+  "version": "v7.7.0rc0"
  },
  {
   "country": "FR",
@@ -10021,7 +10023,7 @@
    "MINISTERE INTERIEUR/DGPN/ANDV",
    "Universit\u00e9 de Limoges"
   ],
-  "version": "v4.7.0b3"
+  "version": "v4.7.0rc0"
  },
  {
   "country": "FR",
@@ -10168,7 +10170,7 @@
    "MEN",
    "MI"
   ],
-  "version": "25.12.2"
+  "version": "26.08.0"
  },
  {
   "categories": [
@@ -10462,6 +10464,9 @@
   "sill_id": 433,
   "source": "FR/sill",
   "tier": "index",
+  "used_by": [
+   "ASP"
+  ],
   "version": "v1.18.9"
  },
  {
@@ -11619,7 +11624,7 @@
    "Ville de Marseille",
    "other"
   ],
-  "version": "3.10.0-rc.4"
+  "version": "3.10.0"
  },
  {
   "country": "FR",
@@ -11724,6 +11729,7 @@
   "used_by": [
    "AP-HP",
    "ARS",
+   "ASP",
    "CISR",
    "MC",
    "MESR",
@@ -13902,7 +13908,7 @@
    "Acad\u00e9mie de La R\u00e9union",
    "DDT 77/STAC/PSIT/UACIG"
   ],
-  "version": "3.23.4"
+  "version": "3.23.5"
  },
  {
   "country": "FR",
@@ -14435,7 +14441,7 @@
    "Ville de Paris",
    "academie de Lyon"
   ],
-  "version": "26.04.0"
+  "version": "26.08.0"
  },
  {
   "country": "FR",
@@ -14718,7 +14724,7 @@
    "INSEE",
    "MINEFI-SAFI"
   ],
-  "version": "web-v5.10.1"
+  "version": "web-v5.11.0"
  },
  {
   "country": "FR",
@@ -14998,7 +15004,7 @@
    "Universit\u00e9 de Lorraine",
    "ac-bordeaux.fr"
   ],
-  "version": "v1.7.7"
+  "version": "v1.7.8rc-261127"
  },
  {
   "country": "FR",
@@ -15698,7 +15704,6 @@
    "cybers\u00e9curit\u00e9",
    "IPv4"
   ],
-  "landing": "https://www.openssh.org/",
   "license": "OpenBSD License",
   "name": "OpenSSH",
   "note": "recommended to public agents; not necessarily gov-authored",
@@ -16856,7 +16861,7 @@
   "used_by": [
    "MEN"
   ],
-  "version": "13.4.8"
+  "version": "13.5.1"
  },
  {
   "country": "FR",
@@ -18000,6 +18005,7 @@
    "MESR",
    "MI",
    "MI/SG/DTNUM/SDAIT/BS",
+   "PREF",
    "SGAMI SUD",
    "SGC-SIC82",
    "Sorbonne Universit\u00e9",
@@ -18473,7 +18479,7 @@
    "CNAM",
    "other"
   ],
-  "version": "8.12.0"
+  "version": "8.12.1"
  },
  {
   "categories": [
@@ -18509,7 +18515,7 @@
    "DIRNO",
    "MEN"
   ],
-  "version": "7.0.3",
+  "version": "7.0.4",
   "wikidata": "Q1149365"
  },
  {
@@ -20651,7 +20657,7 @@
   "used_by": [
    "SG/DNUM/UNI/DSP/GASTA/PSTITM"
   ],
-  "version": "v5.5.0-beta19"
+  "version": "v5.5.0-beta21"
  },
  {
   "categories": [
@@ -21071,7 +21077,7 @@
   "used_by": [
    "MI"
   ],
-  "version": "v2.1.7"
+  "version": "v2.2.0-rc.1"
  },
  {
   "categories": [
@@ -21931,7 +21937,7 @@
    "DGFIP",
    "DIE-1A"
   ],
-  "version": "16.8",
+  "version": "17.5",
   "wikidata": "Q3541946"
  },
  {
@@ -23481,7 +23487,7 @@
    "Universit\u00e9 de Limoges",
    "other"
   ],
-  "version": "v13.40"
+  "version": "v13.46"
  },
  {
   "country": "FR",
@@ -24340,7 +24346,7 @@
    "universit\u00e9 caen normandie",
    "zotero"
   ],
-  "version": "10.0.9"
+  "version": "10.0.10"
  },
  {
   "contacts": [
