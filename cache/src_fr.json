@@ -885,7 +885,7 @@
    "Sorbonne Universit\u00e9",
    "other"
   ],
-  "version": "11.0.29",
+  "version": "11.0.30",
   "wikidata": "Q507430"
  },
  {
@@ -1356,6 +1356,7 @@
   "used_by": [
    "Acad\u00e9mie d'Amiens",
    "Acad\u00e9mie de Limoges",
+   "MASAF : Minist\u00e8re de l'Agriculture et de la Souverainet\u00e9 Alimentaire et de la For\u00eat",
    "Universit\u00e9 Claude Bernard Lyon 1"
   ]
  },
@@ -1767,7 +1768,7 @@
    "Centre Hospitalier de L'Isle-sur-la-Sorgue",
    "Universit\u00e9 Grenoble Alpes"
   ],
-  "version": "web-v2026.10.1"
+  "version": "web-v2026.11.3"
  },
  {
   "country": "FR",
@@ -1995,7 +1996,7 @@
    "MEN",
    "ville de claix"
   ],
-  "version": "v26.09.3"
+  "version": "v26.12"
  },
  {
   "categories": [
@@ -2538,7 +2539,7 @@
    "Institut Laue Langevin (ILL)",
    "MESR"
   ],
-  "version": "20.2.0",
+  "version": "21.2.0",
   "wikidata": "Q4035967"
  },
  {
@@ -2839,7 +2840,7 @@
   "used_by": [
    "other"
   ],
-  "version": "v4.3.4"
+  "version": "v4.4.3"
  },
  {
   "country": "FR",
@@ -3013,7 +3014,7 @@
    "Acad\u00e9mie de Nantes",
    "CIVIS EPCI La R\u00e9union"
   ],
-  "version": "3.3.5-3",
+  "version": "3.3.5-7",
   "wikidata": "Q134374442"
  },
  {
@@ -3461,7 +3462,7 @@
    "IGN",
    "MEN"
   ],
-  "version": "2.11.3"
+  "version": "2.11.4"
  },
  {
   "country": "FR",
@@ -5455,7 +5456,7 @@
    "Saint-Nazaire Agglom\u00e9ration (Carene)",
    "Sciences Po"
   ],
-  "version": "9.5.7"
+  "version": "9.6.0"
  },
  {
   "categories": [
@@ -5964,6 +5965,7 @@
    "MESR",
    "MESRI: Minist\u00e8re de l'Enseignement Sup\u00e9rieur, de la Recherche et de l'Innovation",
    "Nantes universit\u00e9 ",
+   "Sciences Po Toulouse",
    "ULHN",
    "UNICAEN",
    "Universit\u00e9 Rennes 2",
@@ -6540,7 +6542,7 @@
    "MEN",
    "MESR"
   ],
-  "version": "weekly-2026.12.02"
+  "version": "weekly-2026.12.09"
  },
  {
   "categories": [
@@ -6615,7 +6617,7 @@
    "Universit\u00e9 Gustave Eiffel",
    "\u00e9ducation"
   ],
-  "version": "14.11"
+  "version": "14.13"
  },
  {
   "country": "FR",
@@ -7983,7 +7985,7 @@
   "used_by": [
    "Acad\u00e9mie de Nantes"
   ],
-  "version": "2.5.24",
+  "version": "2.5.25",
   "wikidata": "Q223204"
  },
  {
@@ -8320,7 +8322,7 @@
    "MESR",
    "Minist\u00e8re des arm\u00e9es"
   ],
-  "version": "core_4.13.9"
+  "version": "probe_ssh_2066311"
  },
  {
   "country": "FR",
@@ -8379,7 +8381,7 @@
    "amU",
    "other"
   ],
-  "version": "v1.4.568-gf57c4e4f2c"
+  "version": "v1.4.573-g4e95caf304"
  },
  {
   "country": "FR",
@@ -8418,10 +8420,12 @@
    "Acad\u00e9mie de Rennes",
    "CCAS Saint-Paul de la R\u00e9union",
    "CLG DE COUTACH",
+   "CNRS",
    "Centre Hospitalier de SAINT-LAURENT-DU-PONT",
    "Conseil d'\u00e9tat",
    "DGAC",
    "DGFiP",
+   "DGFiP - Direction G\u00e9n\u00e9rale des Finances Publiques",
    "DIE",
    "DINUM",
    "DINUM/OPI",
@@ -8998,7 +9002,7 @@
   "used_by": [
    "MESR"
   ],
-  "version": "v2.16.6"
+  "version": "v2.16.7"
  },
  {
   "categories": [
@@ -9103,7 +9107,7 @@
   "used_by": [
    "DGFIP"
   ],
-  "version": "v4.0.0-rc.0"
+  "version": "v4.0.0-rc.1"
  },
  {
   "country": "FR",
@@ -9276,6 +9280,7 @@
    "CGSS R\u00e9union : Caisse G\u00e9n\u00e9rale de S\u00e9curit\u00e9 Sociale",
    "D\u00e9partement de la Vend\u00e9e",
    "Haut-Chablais Interco",
+   "Lyc\u00e9e Xavier Marmier - Pontarlier",
    "Universit\u00e9 Grenoble Alpes",
    "Universit\u00e9 Le Havre Normandie",
    "maire",
@@ -9470,7 +9475,7 @@
    "INRAE",
    "Universit\u00e9 Grenoble Alpes"
   ],
-  "version": "v6.0-beta.1"
+  "version": "v6.0-beta.2"
  },
  {
   "categories": [
@@ -10023,7 +10028,7 @@
    "MINISTERE INTERIEUR/DGPN/ANDV",
    "Universit\u00e9 de Limoges"
   ],
-  "version": "v4.7.0rc0"
+  "version": "v4.7.0rc1"
  },
  {
   "country": "FR",
@@ -10609,7 +10614,7 @@
    "CNRS",
    "INSEE"
   ],
-  "version": "v9.5.7"
+  "version": "v9.6.0"
  },
  {
   "categories": [
@@ -10859,7 +10864,7 @@
    "MS",
    "SG"
   ],
-  "version": "1.37.3"
+  "version": "1.37.4"
  },
  {
   "categories": [
@@ -11053,7 +11058,7 @@
    "CNRS",
    "DGDDI"
   ],
-  "version": "v13.45.0"
+  "version": "v13.46.0"
  },
  {
   "categories": [
@@ -11176,7 +11181,9 @@
   "tier": "index",
   "used_by": [
    "ACADEMIE TOULOUSE",
+   "ANFSI : Agence du num\u00e9rique des forces de s\u00e9curit\u00e9 int\u00e9rieure ",
    "DGAC",
+   "IRD: Institut de Recherche pour le D\u00e9veloppement",
    "MAASA :  : Minist\u00e8re de l'Agriculture, de l'Agro-alimentaire et de la Souverainet\u00e9 Alimentaire",
    "MI",
    "MINISTERE INTERIEUR/SG/SHFD/C2MI",
@@ -11698,7 +11705,7 @@
   "used_by": [
    "INSEE"
   ],
-  "version": "v9.5.7"
+  "version": "v9.6.0"
  },
  {
   "country": "FR",
@@ -12157,7 +12164,7 @@
    "Universit\u00e9 C\u00f4te d'Azur",
    "other"
   ],
-  "version": "v5.0.0-beta.1"
+  "version": "v5.0.1"
  },
  {
   "country": "FR",
@@ -12772,6 +12779,7 @@
    "Universit\u00e9 de Limoges",
    "Universit\u00e9 de Rouen Normandie",
    "academie de Lyon",
+   "acad\u00e9mie de Grenoble",
    "acad\u00e9mie strasbourg",
    "universit\u00e9 lumi\u00e8re lyon 2"
   ],
@@ -12972,7 +12980,7 @@
    "acad\u00e9mie de montpellier",
    "other"
   ],
-  "version": "161.0",
+  "version": "162.0",
   "wikidata": "Q483604"
  },
  {
@@ -13318,7 +13326,7 @@
   "sill_id": 46,
   "source": "FR/sill",
   "tier": "index",
-  "version": "4.5.14"
+  "version": "4.5.15"
  },
  {
   "country": "FR",
@@ -13447,7 +13455,7 @@
    "MEN",
    "MI"
   ],
-  "version": "v0.12.7"
+  "version": "v0.13.0"
  },
  {
   "country": "FR",
@@ -13485,7 +13493,7 @@
    "MTE",
    "Nantes M\u00e9tropole"
   ],
-  "version": "v4.7.6"
+  "version": "v4.7.7"
  },
  {
   "country": "FR",
@@ -13643,6 +13651,7 @@
    "Eurom\u00e9tropole de Strasbourg",
    "GRETA",
    "INRAE",
+   "INRIA",
    "IRD: Institut de Recherche pour le D\u00e9veloppement",
    "Institut Laue Langevin (ILL)",
    "Instituts Nationaux Polytechniques (INP)",
@@ -13673,7 +13682,7 @@
    "m2A",
    "other"
   ],
-  "version": "v35.0.3"
+  "version": "v35.0.4"
  },
  {
   "categories": [
@@ -13871,7 +13880,7 @@
    "MEAE",
    "MS"
   ],
-  "version": "26.14.0"
+  "version": "26.15.0"
  },
  {
   "country": "FR",
@@ -14004,7 +14013,7 @@
    "Eurom\u00e9tropole de Strasbourg",
    "rectorat acad\u00e9mie orl\u00e9ans tours"
   ],
-  "version": "v3.4.12"
+  "version": "v3.4.14"
  },
  {
   "country": "FR",
@@ -14035,7 +14044,7 @@
    "DGFIP",
    "INRAE"
   ],
-  "version": "7.3.7",
+  "version": "7.4-rc6",
   "wikidata": "Q14579"
  },
  {
@@ -14243,7 +14252,7 @@
    "Universit\u00e9 d'Angers",
    "dgfip"
   ],
-  "version": "33.0.3"
+  "version": "33.1.0-beta1"
  },
  {
   "country": "FR",
@@ -14724,7 +14733,7 @@
    "INSEE",
    "MINEFI-SAFI"
   ],
-  "version": "web-v5.11.0"
+  "version": "web-v5.12.0"
  },
  {
   "country": "FR",
@@ -15281,30 +15290,27 @@
  },
  {
   "country": "FR",
-  "desc_lang": "fr",
-  "desc_src": "Service web bas\u00e9 sur un logiciel libre pour utiliser des LLM",
-  "desc_src_lang": "fr",
   "entry_url": "https://code.gouv.fr/sill/detail?name=OpenGateLLM",
   "keywords": [
    "llm",
    "ia",
-   "conversation"
+   "conversation",
+   "api",
+   "self-hosted"
   ],
-  "license": "Mass Tech",
+  "license": "MIT License",
   "name": "OpenGateLLM",
   "note": "recommended to public agents; not necessarily gov-authored",
   "recommended_for_gov": true,
   "repo": "https://github.com/etalab-ia/OpenGateLLM",
   "repo_key": "github.com/etalab-ia/opengatellm",
-  "short_desc": "Service web bas\u00e9 sur un logiciel libre pour utiliser des LLM",
   "sill_id": 681,
   "source": "FR/sill",
   "tier": "index",
   "used_by": [
    "DINUM"
   ],
-  "version": "0.9.5",
-  "wikidata": "Q140290134"
+  "version": "0.9.6"
  },
  {
   "categories": [
@@ -15440,7 +15446,7 @@
    "Acad\u00e9mie de Versailles",
    "MEN"
   ],
-  "version": "v1.28.0-dev"
+  "version": "v2.0.0-dev"
  },
  {
   "country": "FR",
@@ -15514,7 +15520,7 @@
    "Prefecture 974",
    "Universit\u00e9 Grenoble Alpes"
   ],
-  "version": "v18.0.1"
+  "version": "v18.0.2"
  },
  {
   "country": "FR",
@@ -15687,7 +15693,7 @@
    "Universit\u00e9 de Lorraine",
    "centre de "
   ],
-  "version": "v4.1.1"
+  "version": "v4.3.0"
  },
  {
   "country": "FR",
@@ -15704,6 +15710,7 @@
    "cybers\u00e9curit\u00e9",
    "IPv4"
   ],
+  "landing": "https://www.openssh.org/",
   "license": "OpenBSD License",
   "name": "OpenSSH",
   "note": "recommended to public agents; not necessarily gov-authored",
@@ -15798,19 +15805,19 @@
    "virtualisation",
    "management",
    "virtualization",
+   "cluster",
+   "haute disponibilit\u00e9",
+   "r\u00e9plication",
    "clustering",
-   "configuration-management",
-   "containers",
-   "discovery",
-   "docker"
+   "configuration-management"
   ],
   "landing": "https://www.opensvc.com",
-  "license": "GPL-2.0-only",
+  "license": "Apache 2.0",
   "name": "OpenSVC",
   "note": "recommended to public agents; not necessarily gov-authored",
   "recommended_for_gov": true,
-  "repo": "https://github.com/opensvc/opensvc",
-  "repo_key": "github.com/opensvc/opensvc",
+  "repo": "https://github.com/opensvc/om3/",
+  "repo_key": "github.com/opensvc/om3",
   "short_desc": "Logiciel d'orchestration applicative et de clustering haute disponibilit\u00e9",
   "sill_id": 218,
   "source": "FR/sill",
@@ -16559,7 +16566,7 @@
   "used_by": [
    "MI"
   ],
-  "version": "2.19.5",
+  "version": "2.20.0",
   "wikidata": "Q111586053"
  },
  {
@@ -16861,7 +16868,7 @@
   "used_by": [
    "MEN"
   ],
-  "version": "13.5.1"
+  "version": "13.5.2"
  },
  {
   "country": "FR",
@@ -16926,10 +16933,11 @@
    "Acad\u00e9mie de Cr\u00e9teil",
    "Biblioth\u00e8que Sainte-Genevi\u00e8ve",
    "Sciences Po",
+   "Sorbonne Universit\u00e9",
    "Universit\u00e9 Jean Moulin Lyon 3",
    "Universit\u00e9 Versailles St-Quentin-en-Yvelines"
   ],
-  "version": "v26.10.03"
+  "version": "v26.10.05"
  },
  {
   "categories": [
@@ -17621,7 +17629,7 @@
    "SG",
    "Universit\u00e9 de Franche-Comt\u00e9"
   ],
-  "version": "v3.17.0-rc.0"
+  "version": "v3.17.0"
  },
  {
   "country": "FR",
@@ -18082,6 +18090,7 @@
    "MI/DGPN/SNPS",
    "MTE",
    "Mairie Ville de Grenoble",
+   "Nantes M\u00e9tropole",
    "SDIS26",
    "Saint-Nazaire Agglom\u00e9ration (Carene)",
    "Universit\u00e9 de Pau et des Pays de l'Adour",
@@ -18479,7 +18488,7 @@
    "CNAM",
    "other"
   ],
-  "version": "8.12.1"
+  "version": "8.12.2"
  },
  {
   "categories": [
@@ -18864,7 +18873,7 @@
    "MESR",
    "MTE"
   ],
-  "version": "v8.2610.0"
+  "version": "v8.2612.1"
  },
  {
   "categories": [
@@ -18937,7 +18946,7 @@
    "Universit\u00e9 de Lorraine",
    "other"
   ],
-  "version": "v4.16_BETA2"
+  "version": "v4.16"
  },
  {
   "country": "FR",
@@ -18974,7 +18983,7 @@
    "DGDDI",
    "MEN"
   ],
-  "version": "v6.4.0-rc1"
+  "version": "v7.0.0-alpha1"
  },
  {
   "country": "FR",
@@ -19084,7 +19093,7 @@
    "MESR",
    "MJ/DSJ/Cour de cassation"
   ],
-  "version": "4.25.2",
+  "version": "4.25.3",
   "wikidata": "Q1830735"
  },
  {
@@ -19213,7 +19222,7 @@
    "MEN - DNE - ETNA - \u00c9quipe nationale Nuage",
    "Universit\u00e9 Grenoble Alpes"
   ],
-  "version": "1.9.1",
+  "version": "1.10.0",
   "wikidata": "Q1026367"
  },
  {
@@ -19703,7 +19712,7 @@
    "DREAL Pays Loire/SCTE/CSD",
    "Setra_5192"
   ],
-  "version": "v1.15.0"
+  "version": "v1.16.0"
  },
  {
   "country": "FR",
@@ -19964,7 +19973,7 @@
    "Universit\u00e9 Le Havre Normandie",
    "other"
   ],
-  "version": "SOGo-5.12.13"
+  "version": "SOGo-5.12.14"
  },
  {
   "categories": [
@@ -20657,7 +20666,7 @@
   "used_by": [
    "SG/DNUM/UNI/DSP/GASTA/PSTITM"
   ],
-  "version": "v5.5.0-beta21"
+  "version": "v5.5.0-rc4"
  },
  {
   "categories": [
@@ -21077,7 +21086,7 @@
   "used_by": [
    "MI"
   ],
-  "version": "v2.2.0-rc.1"
+  "version": "v2.2.0"
  },
  {
   "categories": [
@@ -21363,7 +21372,7 @@
   "used_by": [
    "Universit\u00e9 de Pau et des Pays de l'Adour"
   ],
-  "version": "v3.6.2"
+  "version": "v4.0"
  },
  {
   "country": "FR",
@@ -21864,7 +21873,7 @@
    "DGDDI",
    "DGFIP"
   ],
-  "version": "25.10.8",
+  "version": "27.0.0",
   "wikidata": "Q1328132"
  },
  {
@@ -22167,6 +22176,7 @@
   "source": "FR/sill",
   "tier": "index",
   "used_by": [
+   "CNRS",
    "Universit\u00e9 de Bordeaux"
   ],
   "version": "Server 23.10.1",
@@ -22247,9 +22257,6 @@
   "wikidata": "Q96758579"
  },
  {
-  "categories": [
-   "Web Applications"
-  ],
   "country": "FR",
   "desc_lang": "fr",
   "desc_src": "Informations g\u00e9ographiques",
@@ -22285,7 +22292,7 @@
    "Fabrique de la donn\u00e9e territoriale de l'IGN",
    "Lyc\u00e9e des m\u00e9tiers entre Meurthe et Sanon"
   ],
-  "version": "4.0.0a0"
+  "version": "4.0.0b4"
  },
  {
   "country": "FR",
@@ -22320,7 +22327,7 @@
    "CIVIS EPCI La R\u00e9union",
    "MINARM"
   ],
-  "version": "v2026.3.6"
+  "version": "v2027.1.0"
  },
  {
   "categories": [
@@ -22796,7 +22803,7 @@
   "used_by": [
    "Arcep"
   ],
-  "version": "1.157.0",
+  "version": "1.158.0",
   "wikidata": "Q122753170"
  },
  {
@@ -23229,6 +23236,7 @@
   "tier": "index",
   "used_by": [
    "ARS Occitanie",
+   "CNRS",
    "DGFIP",
    "Universit\u00e9 Le Havre Normandie"
   ],
@@ -23487,7 +23495,7 @@
    "Universit\u00e9 de Limoges",
    "other"
   ],
-  "version": "v13.46"
+  "version": "v13.56"
  },
  {
   "country": "FR",
@@ -23586,7 +23594,7 @@
    "MD",
    "MI"
   ],
-  "version": "6.7.1"
+  "version": "6.7.2"
  },
  {
   "country": "FR",
@@ -23656,7 +23664,7 @@
    "MJ",
    "MJ/DSJ/Cour de cassation"
   ],
-  "version": "4.6.10"
+  "version": "5.0.0"
  },
  {
   "country": "FR",
@@ -24042,7 +24050,7 @@
   "used_by": [
    "CNFPT"
   ],
-  "version": "v5.0.0-alpha9"
+  "version": "v5.0.0-beta3"
  },
  {
   "categories": [
@@ -24134,7 +24142,7 @@
    "Ville de Rive de Gier",
    "other"
   ],
-  "version": "8.0.0"
+  "version": "8.0.1rc1"
  },
  {
   "categories": [
@@ -24171,7 +24179,7 @@
   "used_by": [
    "MESR"
   ],
-  "version": "7.4.0-alpha"
+  "version": "7.3.1"
  },
  {
   "country": "FR",
