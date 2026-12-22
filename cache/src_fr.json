@@ -628,6 +628,7 @@
   "source": "FR/sill",
   "tier": "index",
   "used_by": [
+   "Laboratoire Central de la Pr\u00e9fecture de police",
    "MEN",
    "MI",
    "MI/SG/DTNUM",
@@ -1689,7 +1690,7 @@
    "other",
    "universit\u00e9 lumi\u00e8re lyon 2"
   ],
-  "version": "v4.0.3"
+  "version": "v4.1.0-alpha.1"
  },
  {
   "country": "FR",
@@ -1733,7 +1734,7 @@
    "acad\u00e9mie de montpellier",
    "other"
   ],
-  "version": "v2026.10.1"
+  "version": "v2026.11.4"
  },
  {
   "country": "FR",
@@ -1768,7 +1769,7 @@
    "Centre Hospitalier de L'Isle-sur-la-Sorgue",
    "Universit\u00e9 Grenoble Alpes"
   ],
-  "version": "web-v2026.11.3"
+  "version": "web-v2026.11.5"
  },
  {
   "country": "FR",
@@ -1996,7 +1997,7 @@
    "MEN",
    "ville de claix"
   ],
-  "version": "v26.12"
+  "version": "v26.12.1"
  },
  {
   "categories": [
@@ -2840,7 +2841,7 @@
   "used_by": [
    "other"
   ],
-  "version": "v4.4.3"
+  "version": "v4.5.0"
  },
  {
   "country": "FR",
@@ -4150,7 +4151,7 @@
    "administration centrale",
    "other"
   ],
-  "version": "26.3.0"
+  "version": "26.3.1"
  },
  {
   "categories": [
@@ -4291,7 +4292,7 @@
   "sill_id": 234,
   "source": "FR/sill",
   "tier": "index",
-  "version": "v0.32.2"
+  "version": "v0.32.3"
  },
  {
   "country": "FR",
@@ -4385,7 +4386,7 @@
   "used_by": [
    "DINUM"
   ],
-  "version": "v2.9.8"
+  "version": "v2.9.9"
  },
  {
   "country": "FR",
@@ -6103,7 +6104,7 @@
    "DINUM",
    "MASAF : Minist\u00e8re de l'Agriculture et de la Souverainet\u00e9 Alimentaire"
   ],
-  "version": "1.1.1",
+  "version": "1.3.0",
   "wikidata": "Q137909707"
  },
  {
@@ -6349,8 +6350,8 @@
   "name": "Forgejo",
   "note": "recommended to public agents; not necessarily gov-authored",
   "recommended_for_gov": true,
-  "repo": "https://codeberg.org/forgejo/forgejo",
-  "repo_key": "codeberg.org/forgejo/forgejo",
+  "repo": "https://codeberg.org/forgejo",
+  "repo_key": "codeberg.org/forgejo",
   "short_desc": "forge et d\u00e9p\u00f4t logiciel libre et open source, auto-h\u00e9bergeable",
   "sill_id": 588,
   "source": "FR/sill",
@@ -6498,7 +6499,7 @@
    "Acad\u00e9mie de Nantes",
    "CentraleSup\u00e9lec"
   ],
-  "version": "15.1",
+  "version": "15.2",
   "wikidata": "Q34236"
  },
  {
@@ -6617,7 +6618,7 @@
    "Universit\u00e9 Gustave Eiffel",
    "\u00e9ducation"
   ],
-  "version": "14.13"
+  "version": "14.14"
  },
  {
   "country": "FR",
@@ -7917,7 +7918,7 @@
    "D\u00e9partement de la Vend\u00e9e",
    "MD"
   ],
-  "version": "9.3",
+  "version": "9.4",
   "wikidata": "Q306101"
  },
  {
@@ -8381,7 +8382,7 @@
    "amU",
    "other"
   ],
-  "version": "v1.4.573-g4e95caf304"
+  "version": "v1.4.577-gc51715c05e"
  },
  {
   "country": "FR",
@@ -8549,7 +8550,7 @@
   "used_by": [
    "MD"
   ],
-  "version": "version-2.5.252"
+  "version": "version-2.6.260"
  },
  {
   "country": "FR",
@@ -8574,6 +8575,7 @@
   "used_by": [
    "ARS Occitanie",
    "CNRS",
+   "DREAL Occitanie",
    "UFR STAPS"
   ]
  },
@@ -8744,7 +8746,7 @@
   "used_by": [
    "DGDDI"
   ],
-  "version": "v12.22"
+  "version": "v12.23"
  },
  {
   "country": "FR",
@@ -9475,7 +9477,7 @@
    "INRAE",
    "Universit\u00e9 Grenoble Alpes"
   ],
-  "version": "v6.0-beta.2"
+  "version": "v6.0"
  },
  {
   "categories": [
@@ -9988,7 +9990,7 @@
    "DGFIP",
    "Universit\u00e9 de Limoges"
   ],
-  "version": "6.2.0"
+  "version": "6.3.0"
  },
  {
   "country": "FR",
@@ -10028,7 +10030,7 @@
    "MINISTERE INTERIEUR/DGPN/ANDV",
    "Universit\u00e9 de Limoges"
   ],
-  "version": "v4.7.0rc1"
+  "version": "v4.7.0"
  },
  {
   "country": "FR",
@@ -10284,7 +10286,7 @@
    "35",
    "MESRI: Minist\u00e8re de l'Enseignement Sup\u00e9rieur, de la Recherche et de l'Innovation"
   ],
-  "version": "4.1.4"
+  "version": "4.3.1"
  },
  {
   "country": "FR",
@@ -10503,7 +10505,7 @@
    "Institut Laue Langevin (ILL)",
    "MS"
   ],
-  "version": "26.8.2"
+  "version": "26.8.3"
  },
  {
   "categories": [
@@ -10864,7 +10866,7 @@
    "MS",
    "SG"
   ],
-  "version": "1.37.4"
+  "version": "1.38.0"
  },
  {
   "categories": [
@@ -10928,7 +10930,7 @@
   "sill_id": 601,
   "source": "FR/sill",
   "tier": "index",
-  "version": "v1.2.0"
+  "version": "v1.3.0"
  },
  {
   "country": "FR",
@@ -11028,7 +11030,7 @@
   "used_by": [
    "CNRS"
   ],
-  "version": "2.12.1"
+  "version": "3.0.80"
  },
  {
   "country": "FR",
@@ -11058,7 +11060,7 @@
    "CNRS",
    "DGDDI"
   ],
-  "version": "v13.46.0"
+  "version": "v13.48.0"
  },
  {
   "categories": [
@@ -11361,7 +11363,7 @@
    "pr\u00e9fecture 81",
    "universit\u00e9 lumi\u00e8re lyon 2"
   ],
-  "version": "27.2 Alpha1"
+  "version": "27.2 Beta1"
  },
  {
   "categories": [
@@ -11554,7 +11556,7 @@
    "academie de Lyon",
    "communaut\u00e9 de communes Forez-Est"
   ],
-  "version": "22.3",
+  "version": "27",
   "wikidata": "Q2027"
  },
  {
@@ -11631,7 +11633,7 @@
    "Ville de Marseille",
    "other"
   ],
-  "version": "3.10.0"
+  "version": "3.10.1"
  },
  {
   "country": "FR",
@@ -12125,7 +12127,7 @@
    "Universit\u00e9 Le Havre Normandie",
    "other"
   ],
-  "version": "13.1.2"
+  "version": "13.2.1"
  },
  {
   "categories": [
@@ -12164,7 +12166,7 @@
    "Universit\u00e9 C\u00f4te d'Azur",
    "other"
   ],
-  "version": "v5.0.1"
+  "version": "v5.0.4"
  },
  {
   "country": "FR",
@@ -12243,7 +12245,7 @@
    "Saint-Nazaire Agglom\u00e9ration (Carene)",
    "Universit\u00e9 de Pau et des Pays de l'Adour"
   ],
-  "version": "6.0.0"
+  "version": "6.0.1"
  },
  {
   "country": "FR",
@@ -12326,7 +12328,7 @@
    "MESR",
    "Saint-Nazaire Agglom\u00e9ration (Carene)"
   ],
-  "version": "1.47.0",
+  "version": "1.47.1",
   "wikidata": "Q83"
  },
  {
@@ -13880,7 +13882,7 @@
    "MEAE",
    "MS"
   ],
-  "version": "26.15.0"
+  "version": "26.15.1"
  },
  {
   "country": "FR",
@@ -14013,7 +14015,7 @@
    "Eurom\u00e9tropole de Strasbourg",
    "rectorat acad\u00e9mie orl\u00e9ans tours"
   ],
-  "version": "v3.4.14"
+  "version": "v3.4.15"
  },
  {
   "country": "FR",
@@ -14044,7 +14046,7 @@
    "DGFIP",
    "INRAE"
   ],
-  "version": "7.4-rc6",
+  "version": "7.4",
   "wikidata": "Q14579"
  },
  {
@@ -15310,7 +15312,7 @@
   "used_by": [
    "DINUM"
   ],
-  "version": "0.9.6"
+  "version": "0.9.8"
  },
  {
   "categories": [
@@ -15763,7 +15765,7 @@
    "MESR",
    "MJ/DSJ/Cour de cassation"
   ],
-  "version": "2026.1 Gazpacho"
+  "version": "2026.2 Hibiscus"
  },
  {
   "country": "FR",
@@ -16498,7 +16500,7 @@
    "R\u00e9seau Canop\u00e9",
    "Setra_5192"
   ],
-  "version": "v9.0.0"
+  "version": "v9.0.1"
  },
  {
   "country": "FR",
@@ -16638,7 +16640,7 @@
    "Acad\u00e9mie de Nantes",
    "DGFIP"
   ],
-  "version": "v5.45.5"
+  "version": "v5.45.6"
  },
  {
   "country": "FR",
@@ -16868,7 +16870,7 @@
   "used_by": [
    "MEN"
   ],
-  "version": "13.5.2"
+  "version": "13.5.4"
  },
  {
   "country": "FR",
@@ -16937,7 +16939,7 @@
    "Universit\u00e9 Jean Moulin Lyon 3",
    "Universit\u00e9 Versailles St-Quentin-en-Yvelines"
   ],
-  "version": "v26.10.05"
+  "version": "v26.10.07"
  },
  {
   "categories": [
@@ -18023,7 +18025,7 @@
    "other",
    "universit\u00e9 lumi\u00e8re lyon 2"
   ],
-  "version": "v3.16.0a2"
+  "version": "v3.16.0a3"
  },
  {
   "country": "FR",
@@ -18709,7 +18711,7 @@
    "javascript",
    "meteor"
   ],
-  "landing": "https://rocket.chat/",
+  "landing": "https://rocketchat.com",
   "license": "MIT",
   "name": "Rocketchat",
   "note": "recommended to public agents; not necessarily gov-authored",
@@ -18728,7 +18730,7 @@
    "Universit\u00e9 de Lille",
    "academie de Lyon"
   ],
-  "version": "9.0.0-rc.8"
+  "version": "9.1.1"
  },
  {
   "country": "FR",
@@ -18822,6 +18824,7 @@
   "source": "FR/sill",
   "tier": "index",
   "used_by": [
+   "ARS Mayotte",
    "CNPF: Centre National de la Propri\u00e9t\u00e9 Foresti\u00e8re",
    "DDPP du Bas-Rhin",
    "DDTM 30",
@@ -18834,11 +18837,12 @@
    "MTE",
    "Prefecture 21",
    "SCL67",
+   "SGC-SIC82",
    "SGCD 01",
    "SGCD 51",
    "Setra_5192"
   ],
-  "version": "v2026.11.1+204"
+  "version": "v2026.12.0+298"
  },
  {
   "country": "FR",
@@ -18983,7 +18987,7 @@
    "DGDDI",
    "MEN"
   ],
-  "version": "v7.0.0-alpha1"
+  "version": "v7.0.0-rc1"
  },
  {
   "country": "FR",
@@ -19093,7 +19097,7 @@
    "MESR",
    "MJ/DSJ/Cour de cassation"
   ],
-  "version": "4.25.3",
+  "version": "4.25.4",
   "wikidata": "Q1830735"
  },
  {
@@ -19574,7 +19578,8 @@
    "CNRS",
    "DGAC/DTA/STAC/ASID/APGI",
    "DGFIP",
-   "D\u00e9partement de la Vend\u00e9e"
+   "D\u00e9partement de la Vend\u00e9e",
+   "MDPH Doubs"
   ],
   "version": "v4.1.0-beta.3"
  },
@@ -19845,7 +19850,7 @@
   "used_by": [
    "CNRS"
   ],
-  "version": "1.4.5"
+  "version": "1.4.6"
  },
  {
   "country": "FR",
@@ -20180,7 +20185,7 @@
    "Sorbonne Universit\u00e9",
    "Universit\u00e9 Le Havre Normandie"
   ],
-  "version": "4.4.33"
+  "version": "4.4.34"
  },
  {
   "categories": [
@@ -20666,7 +20671,7 @@
   "used_by": [
    "SG/DNUM/UNI/DSP/GASTA/PSTITM"
   ],
-  "version": "v5.5.0-rc4"
+  "version": "v5.5.0"
  },
  {
   "categories": [
@@ -21057,7 +21062,7 @@
   "used_by": [
    "Mairie de Saint-Joseph (La R\u00e9union)"
   ],
-  "version": "v2.6.3"
+  "version": "v2.7.1"
  },
  {
   "country": "FR",
@@ -21086,7 +21091,7 @@
   "used_by": [
    "MI"
   ],
-  "version": "v2.2.0"
+  "version": "v2.2.1-rc.1"
  },
  {
   "categories": [
@@ -21736,7 +21741,7 @@
    "Universit\u00e9 de Limoges",
    "other"
   ],
-  "version": "v3.8.0-rc.3"
+  "version": "v3.8.3"
  },
  {
   "country": "FR",
@@ -22231,7 +22236,7 @@
   "used_by": [
    "DINUM"
   ],
-  "version": "v17.23.0"
+  "version": "v17.34.0"
  },
  {
   "country": "FR",
@@ -22891,7 +22896,7 @@
    "DGFIP",
    "MEN - DNE - ETNA - \u00c9quipe nationale Nuage"
   ],
-  "version": "7.2.22",
+  "version": "7.2.24",
   "wikidata": "Q11393"
  },
  {
@@ -22926,7 +22931,7 @@
   "used_by": [
    "DINUM"
   ],
-  "version": "v3.5"
+  "version": "v3.5.1"
  },
  {
   "country": "FR",
@@ -23495,7 +23500,7 @@
    "Universit\u00e9 de Limoges",
    "other"
   ],
-  "version": "v13.56"
+  "version": "v13.75"
  },
  {
   "country": "FR",
@@ -23664,7 +23669,7 @@
    "MJ",
    "MJ/DSJ/Cour de cassation"
   ],
-  "version": "5.0.0"
+  "version": "5.0.1"
  },
  {
   "country": "FR",
@@ -24142,7 +24147,7 @@
    "Ville de Rive de Gier",
    "other"
   ],
-  "version": "8.0.1rc1"
+  "version": "8.0.1rc2"
  },
  {
   "categories": [

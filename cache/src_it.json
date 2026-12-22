@@ -1279,7 +1279,7 @@
    "Classificazione e fascicolazione tramite Intelligenza Artificiale",
    "Scrivania: Visualizzazione notifiche di processo"
   ],
-  "landing": "https://babel.nextsw.it",
+  "landing": "https://nextsw.it/babel",
   "license": "EUPL-1.2",
   "long_desc": "BABEL \u00e8 la piattaforma open source a riuso per la gestione documentale e il protocollo informatico della pubblica amministrazione, progettata e realizzata dall'Azienda USL di Bologna. \u00c8 in uso in aziende sanitarie, aziende ospedaliere ed enti pubblici di diverse regioni ed \u00e8 adottabile senza oneri di licenza. Protocollo, classificazione, fascicolazione, firma e versamento in conservazione seguono le Linee guida AgID sulla formazione, gestione e conservazione dei documenti informatici.\nBABEL \u00e8 un insieme di soluzioni integrate e nel contempo aperte alla collaborazione applicativa con sistemi di terze parti. Garantisce uno strato condiviso di servizi e di gestione dei flussi documentali: scrivania virtuale dell'utente, fascicoli e archivio digitale, firma digitale, convertitore di documenti, messaggistica istantanea, gateway PEC, rubriche federate, motore di workflow (BPMS) e accesso unico (Single Sign On).\nSu questo strato comune di servizi si innestano, come moduli verticali, le soluzioni per i singoli procedimenti amministrativi: protocollo informatico, determinazioni e deliberazioni. Tutte le applicazioni hanno interfacce pensate e collaudate per essere semplici e piacevoli da ut",
   "maintenance": "contract",
@@ -2540,7 +2540,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-14",
+  "released": "2026-12-20",
   "repo": "https://github.com/Comune-di-Montesilvano/ComunicaPA.git",
   "repo_key": "github.com/comune-di-montesilvano/comunicapa",
   "short_desc": "HUB open-source per l'invio massivo asincrono di comunicazioni della PA (TARI, avvisi, sanzioni) su PEC, Email, App IO, SEND, Postalizzazione.",
@@ -2548,7 +2548,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "e3bb9350-dc26-4137-a9b2-2af786d9fcf6",
-  "version": "v1.32.4"
+  "version": "v1.40.3"
  },
  {
   "active": true,
@@ -2888,7 +2888,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-12-09",
+  "released": "2026-12-17",
   "repo": "https://github.com/consiglionazionaledellericerche/cool-jconon",
   "repo_key": "github.com/consiglionazionaledellericerche/cool-jconon",
   "short_desc": "The system manages all the phases of a public call, from the publication, to the presentation of the application.",
@@ -2909,7 +2909,7 @@
    "AMA SpA L'Aquila",
    "SED SpA L'Aquila"
   ],
-  "version": "6.0.10"
+  "version": "6.0.13"
  },
  {
   "active": true,
@@ -5482,7 +5482,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-12-09",
+  "released": "2026-12-17",
   "repo": "https://github.com/consiglionazionaledellericerche/epas",
   "repo_key": "github.com/consiglionazionaledellericerche/epas",
   "short_desc": "ePAS \u00e8 il nuovo sistema di rilevazione e gestione delle presenze del personale pensato per le specifiche esigenze degli Enti Pubblici di Ricerca.",
@@ -5496,7 +5496,7 @@
    "Consorzio LAMMA",
    "Ministero dei Trasporti"
   ],
-  "version": "2.46.0"
+  "version": "2.48.0"
  },
  {
   "active": true,
@@ -6779,7 +6779,7 @@
    "android",
    "mac"
   ],
-  "released": "2026-09-23",
+  "released": "2027-02-18",
   "repo": "https://invent.kde.org/education/gcompris.git",
   "repo_key": "invent.kde.org/education/gcompris",
   "short_desc": "GCompris is a high quality educational software suite, including a large\nnumber of activities for children aged 2 to 10.",
@@ -6787,7 +6787,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "a2ea59b0-87cd-4419-b93f-00bed8a7b859",
-  "version": "26.2"
+  "version": "27.0"
  },
  {
   "active": true,
@@ -7399,6 +7399,52 @@
    "Consiglio regionale della Lombardia"
   ],
   "version": "1.1"
+ },
+ {
+  "active": true,
+  "categories": [
+   "document-management",
+   "workflow-management",
+   "data-collection",
+   "e-signature"
+  ],
+  "country": "IT",
+  "desc_en": "Web platform where residential care homes, social services, prosecutors and the juvenile court follow together the minors placed in residential care.",
+  "desc_lang": "en",
+  "desc_src": "Piattaforma web con cui comunit\u00e0 di accoglienza, servizi sociali, procure e Tribunale per i minorenni seguono insieme i minori accolti in comunit\u00e0.",
+  "desc_src_lang": "it",
+  "dev_status": "stable",
+  "fallback_repo": "https://gitlab.com/regione-sardegna/gestione-minori.git",
+  "features": [
+   "Digital file of the minor, with school and health data",
+   "Journal, reports and critical events",
+   "Care home placement projects and requests for quotes",
+   "Taking a minor in charge and assignment of the magistrate",
+   "Register of care homes, authorisations and available places",
+   "Inspections, minutes and transmission of critical issues",
+   "Six-monthly reports of the care homes",
+   "Online accreditation of organisations and operators"
+  ],
+  "license": "EUPL-1.2",
+  "long_desc": "**Gestione Minori** (literally \"management of minors\") connects residential care homes,\nsocial services and the other bodies a minor is entrusted to, the Public Prosecutor's Offices\nat the juvenile court, the court itself, the regional Ombudsperson for Children and\nAdolescents and the regional administration. The Autonomous Region of Sardinia, Italy, has\nbeen using it since 2020.\n\n\nFor each minor the system keeps a **digital file**: personal details, school and health\ninformation, family contacts, attachments, journal, reports and critical events. The body\nthe minor is entrusted to defines the **placement project** in a care home, requests quotes\nand follows the taking in charge; the prosecutor's office assigns the magistrate and\nreceives reports and documents.\n\n\nThe system also manages the register of **care homes** (authorisations, types, capacity,\norganisation chart, charter of services), **inspections** with their minutes and the\ntransmission of the **critical issues** found, and the **six-monthly reports** that care\nhomes send to the prosecutor's office.\n\n\nOperators request **accreditation** online: the system prepares the forms (accreditation\nform, memorandum of understanding",
+  "maintenance": "contract",
+  "name": "Gestione Minori",
+  "platforms": [
+   "web",
+   "linux"
+  ],
+  "released": "2026-10-20",
+  "repo": "https://gitlab.com/regione-sardegna/gestione-minori.git",
+  "repo_key": "gitlab.com/regione-sardegna/gestione-minori",
+  "short_desc": "Web platform where residential care homes, social services, prosecutors and the juvenile court follow together the minors placed in residential care.",
+  "software_type": "standalone/web",
+  "source": "IT/developers-italia",
+  "tier": "publiccode",
+  "upstream_id": "7cecc98a-482e-4f15-a4ef-2d4f257461f5",
+  "used_by": [
+   "Regione Autonoma della Sardegna"
+  ],
+  "version": "2026.10.20"
  },
  {
   "active": true,
@@ -14730,7 +14776,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-30",
+  "released": "2026-12-23",
   "repo": "https://github.com/link-it/govpay",
   "repo_key": "github.com/link-it/govpay",
   "repo_owner": "Link.it s.r.l.",
@@ -14745,7 +14791,7 @@
    "MIC - Ministero della Cultura",
    "MISE - Ministero dello Sviluppo Economico"
   ],
-  "version": "3.9.3.p9"
+  "version": "3.10.0"
  },
  {
   "active": true,
@@ -14768,7 +14814,7 @@
    "Frontoffice cittadini e sportello per pagamenti spontanei e da avviso IUV",
    "Autenticazione OIDC con supporto SPID/CIE e SPID persona giuridica per le imprese (integrabile tramite Login Proxy / SATOSA)",
    "Integrazione avanzata con App IO per avvisi di pagamento e notifiche di avvenuta regolarizzazione",
-   "Marca da Bollo Telematica (@e.bollo SANP 3.12.0) con acquisto integrato backoffice e frontoffice",
+   "Marca da Bollo Telematica con @e.bollo 2.0 (pagopa-mbd-service v2, posizione creata da pagoPA, ricevuta in area personale) o pendenza GovPay (SANP 3.12.0)",
    "Scanner TEFA per la gestione e ripartizione del tributo ambientale"
   ],
   "license": "EUPL-1.2",
@@ -14778,7 +14824,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-08",
+  "released": "2026-12-17",
   "repo": "https://github.com/Comune-di-Montesilvano/GovPay-Interaction-Layer",
   "repo_key": "github.com/comune-di-montesilvano/govpay-interaction-layer",
   "short_desc": "Piattaforma containerizzata per la gestione dei pagamenti PagoPA, rendicontazione, marca da bollo e integrazione GovPay per enti locali.\n",
@@ -14790,7 +14836,7 @@
    "Comune di Montesilvano",
    "Provincia di Pescara"
   ],
-  "version": "1.16.4"
+  "version": "1.18.1"
  },
  {
   "active": true,
@@ -14865,7 +14911,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-14",
+  "released": "2026-12-18",
   "repo": "https://github.com/italia/graph-italia",
   "repo_key": "github.com/italia/graph-italia",
   "short_desc": "Un tool per creare grafici",
@@ -14873,7 +14919,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "f84b1639-68fa-48a0-b7c6-3bc9c700bc0d",
-  "version": "1.11.1"
+  "version": "1.12.4"
  },
  {
   "active": true,
@@ -16477,7 +16523,7 @@
    "ios",
    "android"
   ],
-  "released": "2026-12-11",
+  "released": "2026-12-18",
   "repo": "https://github.com/pagopa/io-app",
   "repo_key": "github.com/pagopa/io-app",
   "repo_owner": "https://www.pagopa.it/",
@@ -16486,7 +16532,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "af6056fc-b2b2-4d31-9961-c9bd94e32bd4",
-  "version": "3.46.0-rc.1"
+  "version": "3.46.0-rc.5"
  },
  {
   "active": true,
@@ -16597,7 +16643,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-11",
+  "released": "2026-12-14",
   "repo": "https://github.com/italia/design-comuni-plone-theme",
   "repo_key": "github.com/italia/design-comuni-plone-theme",
   "repo_owner": "RedTurtle Technology srl",
@@ -16718,7 +16764,7 @@
    "Unione Val di Bisenzio",
    "Unioncamere Emilia-Romagna"
   ],
-  "version": "12.19.2"
+  "version": "12.19.3"
  },
  {
   "active": true,
@@ -19703,7 +19749,7 @@
    "web",
    "windows"
   ],
-  "released": "2025-09-30",
+  "released": "2026-06-30",
   "repo": "https://github.com/ARPA-VdA/OPAS",
   "repo_key": "github.com/arpa-vda/opas",
   "short_desc": "Il sistema OPAS \u00e8 un'infrastruttura atta alla gestione di molteplici reti di monitoraggio dati sia chimici che meteo",
@@ -20038,7 +20084,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-14",
+  "released": "2026-12-17",
   "repo": "https://gitlab.com/opencity-labs/area-personale/core",
   "repo_key": "gitlab.com/opencity-labs/area-personale/core",
   "repo_owner": "OpenCity Labs srl",
@@ -20526,7 +20572,7 @@
    "Comune di Villadossola",
    "Citt\u00e0 Metropolitana di Genova"
   ],
-  "version": "4.23.0-rc.3"
+  "version": "4.23.0"
  },
  {
   "active": true,
@@ -20676,7 +20722,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-02",
+  "released": "2026-12-18",
   "repo": "https://gitlab.com/opencity-labs/sito-istituzionale/cms",
   "repo_key": "gitlab.com/opencity-labs/sito-istituzionale/cms",
   "repo_owner": "OpenCity Labs srl",
@@ -20938,7 +20984,7 @@
    "Comune di Ville di Fiemme",
    "Comune di Volano"
   ],
-  "version": "4.3.3"
+  "version": "4.3.5"
  },
  {
   "active": true,
@@ -21372,7 +21418,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-11-29",
+  "released": "2026-12-18",
   "repo": "https://github.com/Provincia-di-Pescara/pa-sso-proxy",
   "repo_key": "github.com/provincia-di-pescara/pa-sso-proxy",
   "short_desc": "SPID/CIE/eIDAS SSO proxy for Italian Public Administration.",
@@ -21380,7 +21426,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "92192e38-8fae-4d6c-8329-3847a37f5114",
-  "version": "1.1.2"
+  "version": "1.2.0"
  },
  {
   "active": true,
@@ -21487,7 +21533,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-11",
+  "released": "2026-12-20",
   "repo": "https://github.com/zero419-web/Panzer-Core-Framework",
   "repo_key": "github.com/zero419-web/panzer-core-framework",
   "short_desc": "Zero-Trust & Zero-Dependency security blueprint for PA field operators with Offline-First PWA, encrypted vault, and isolated Sandbox Viewer.",
@@ -21495,7 +21541,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "97277934-47b7-4310-92fc-e13927026f4e",
-  "version": "7.9.65"
+  "version": "7.9.66"
  },
  {
   "active": true,
@@ -25221,7 +25267,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "0c1127af-c1cc-4c16-89d7-539cbaa3c430",
-  "version": "1.0.25"
+  "version": "1.0.32"
  },
  {
   "active": true,
@@ -25976,7 +26022,7 @@
    "mac",
    "windows"
   ],
-  "released": "2026-12-05",
+  "released": "2026-12-16",
   "repo": "https://github.com/agent-engineering-studio/rainfall-thresholds.git",
   "repo_key": "github.com/agent-engineering-studio/rainfall-thresholds",
   "short_desc": "The rainfall thresholds that trigger landslides, in Python and on a page to calibrate them",
@@ -25984,7 +26030,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "84415bff-83d0-4ffb-8129-600436a9ffbb",
-  "version": "0.7.1"
+  "version": "0.8.0"
  },
  {
   "active": true,
@@ -26765,7 +26811,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-09",
+  "released": "2026-12-16",
   "repo": "https://github.com/gbetorre/rischi",
   "repo_key": "github.com/gbetorre/rischi",
   "repo_owner": "Giovanroberto Torre",
@@ -26777,7 +26823,7 @@
   "used_by": [
    "Universit\u00e0 degli Studi di Verona"
   ],
-  "version": "2.9.3"
+  "version": "2.9.4"
  },
  {
   "active": true,
@@ -28953,7 +28999,8 @@
    "Comune di Milano",
    "Azienda Zero (TO)",
    "Comune di Alcamo (TP)",
-   "Comune di Bernalda (MT)"
+   "Comune di Bernalda (MT)",
+   "Comune di Cologno Monzese (MI)"
   ]
  },
  {
@@ -30744,38 +30791,36 @@
   ],
   "country": "IT",
   "desc_lang": "it",
-  "desc_src": "Strumento web per il monitoraggio e la reportistica dei KPI per UNI/PdR 125:2022 sulla parit\u00e0 di genere nelle organizzazioni pubbliche e private.",
+  "desc_src": "Strumento web di autovalutazione sugli indicatori della UNI/PdR 125:2022 sulla parit\u00e0 di genere nelle organizzazioni pubbliche e private.",
   "desc_src_lang": "it",
   "dev_status": "development",
   "fallback_repo": "https://github.com/jobonaf/uni-pdr-125-kpi.git",
   "features": [
-   "Compilazione guidata KPI per fascia dimensionale",
-   "Verifica automatica KPI obbligatori",
-   "Calcolo score certificazione (\u226560%)",
-   "Dashboard interattiva",
-   "Confronto storico",
-   "Report PDF",
-   "Import/Export JSON"
+   "Compilazione guidata degli indicatori per fascia dimensionale",
+   "Verifica automatica degli indicatori da rendicontare",
+   "Calcolo del punteggio per la certificazione (\u226560%)",
+   "Grafici del punteggio",
+   "Confronto tra anni",
+   "Rapporto stampabile (PDF dal browser)",
+   "Salvataggio e ripresa dei dati in JSON"
   ],
-  "landing": "https://github.com/jobonaf",
+  "landing": "https://jobonaf.github.io/uni-pdr-125-kpi/",
   "license": "EUPL-1.2",
-  "long_desc": "L'applicazione supporta le organizzazioni pubbliche e private nel percorso di certificazione della parit\u00e0 di genere ai sensi della UNI/PdR 125:2022. \u00c8 installabile ed eseguibile su ambienti Linux e Windows, oltre che fruibile via web. Deploy pubblico disponibile su: https://jobonaf.github.io/uni-pdr-125-kpi/ L'applicazione non archivia dati, non trasmette informazioni a server remoti e non tratta dati personali. Funzionalit\u00e0 principali: - Compilazione guidata dei KPI nelle 6 aree della norma - Calcolo automatico dello score (soglia 60%) - Dashboard interattiva (radar, bar chart) - Confronto storico multi-annualit\u00e0 - Report esportabile (PDF) - Import/export JSON\n",
+  "long_desc": "L'applicazione supporta le organizzazioni pubbliche e private nel percorso di certificazione della parit\u00e0 di genere ai sensi della UNI/PdR 125:2022. \u00c8 un sito statico che funziona nel browser, senza server n\u00e9 installazione. Pubblicazione: https://jobonaf.github.io/uni-pdr-125-kpi/ I dati inseriti restano nel browser dell'utente e non sono trasmessi a server remoti. Funzionalit\u00e0 principali: - Compilazione guidata degli indicatori (KPI) nelle 6 aree della norma - Calcolo automatico del punteggio (soglia 60%) - Grafici del punteggio (radar e barre) - Confronto tra anni - Rapporto stampabile, salvabile in PDF dal browser - Salvataggio e ripresa dei dati in un file JSON\n",
   "maintenance": "internal",
-  "name": "Strumento KPI UNI/PdR 125:2022",
+  "name": "Strumento di autovalutazione UNI/PdR 125:2022",
   "platforms": [
-   "web",
-   "linux",
-   "windows"
+   "web"
   ],
-  "released": "2026-11-30",
+  "released": "2026-12-15",
   "repo": "https://github.com/jobonaf/uni-pdr-125-kpi",
   "repo_key": "github.com/jobonaf/uni-pdr-125-kpi",
-  "short_desc": "Strumento web per il monitoraggio e la reportistica dei KPI per UNI/PdR 125:2022 sulla parit\u00e0 di genere nelle organizzazioni pubbliche e private.",
+  "short_desc": "Strumento web di autovalutazione sugli indicatori della UNI/PdR 125:2022 sulla parit\u00e0 di genere nelle organizzazioni pubbliche e private.",
   "software_type": "standalone/web",
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "10cdbb23-1774-4397-beb2-bc9497fd78d8",
-  "version": "0.3.0"
+  "version": "0.4.0"
  },
  {
   "active": true,
@@ -32606,7 +32651,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-11",
+  "released": "2026-12-17",
   "repo": "https://github.com/Comune-di-Montesilvano/UtenzePA.git",
   "repo_key": "github.com/comune-di-montesilvano/utenzepa",
   "short_desc": "Gestionale per il patrimonio, le utenze, i fornitori e le fatture del Comune di Montesilvano.",
@@ -32614,7 +32659,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "57151f0b-06a8-416e-95bd-66a200fe6390",
-  "version": "v1.71.6"
+  "version": "v1.75.2"
  },
  {
   "active": true,
@@ -32683,7 +32728,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-10",
+  "released": "2026-12-15",
   "repo": "https://github.com/Comune-di-Montesilvano/valori-venali",
   "repo_key": "github.com/comune-di-montesilvano/valori-venali",
   "short_desc": "Applicativo web per il calcolo dei valori venali delle aree fabbricabili basato sui dati OMI dell'Agenzia delle Entrate.\n",
@@ -32694,7 +32739,7 @@
   "used_by": [
    "Comune di Montesilvano"
   ],
-  "version": "3.4.0"
+  "version": "3.4.1"
  },
  {
   "active": true,
@@ -32774,7 +32819,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-14",
+  "released": "2026-12-15",
   "repo": "https://github.com/Comune-di-Montesilvano/VarcoPA.git",
   "repo_key": "github.com/comune-di-montesilvano/varcopa",
   "short_desc": "Gateway API e hub dati dell'ente: raccoglie una volta i dati (es. anagrafe scuole MIUR) e li distribuisce a sito, moduli form.io e applicativi.",
@@ -32782,7 +32827,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "02aa5b18-6511-4c23-ae2b-58b89b9d7211",
-  "version": "v0.1.4"
+  "version": "v0.1.6"
  },
  {
   "active": true,

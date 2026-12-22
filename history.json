@@ -15825,7 +15825,289 @@
     "translation_orphan_keys": 2,
     "liveness_ok": 23
    }
+  },
+  {
+   "run_at": "2026-12-22T00:13:05Z",
+   "started_at": "2026-12-21T12:00:06Z",
+   "trigger": "schedule",
+   "duration_s": 43979,
+   "ok": true,
+   "steps": [
+    {
+     "step": "harvest",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 43286
+    },
+    {
+     "step": "ospos fetch",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 7
+    },
+    {
+     "step": "enrich desc",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 3
+    },
+    {
+     "step": "translations",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "taxonomy",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "crosswalk",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 62
+    },
+    {
+     "step": "filters",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "dedupe",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "variants",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "first seen",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 0
+    },
+    {
+     "step": "liveness",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 614
+    },
+    {
+     "step": "build page",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "assemble site",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 1
+    },
+    {
+     "step": "json export",
+     "ok": true,
+     "exit": 0,
+     "duration_s": 3
+    }
+   ],
+   "failures": {},
+   "entries": {
+    "active": 3375,
+    "filtered_out": 657,
+    "publiccode_tier": 1450,
+    "merged_away": 277,
+    "multi_country": 91
+   },
+   "sources": {
+    "be": {
+     "records": 254,
+     "checkpoint_mtime": "2026-12-21T23:59:23Z",
+     "seconds": 21.2
+    },
+    "bg": {
+     "records": 200,
+     "checkpoint_mtime": "2026-12-22T00:01:02Z",
+     "seconds": 11.4
+    },
+    "ca": {
+     "records": 67,
+     "checkpoint_mtime": "2026-12-21T23:59:49Z",
+     "seconds": 0.3
+    },
+    "ch": {
+     "records": 179,
+     "checkpoint_mtime": "2026-12-04T00:59:08Z",
+     "seconds": 1.8
+    },
+    "de": {
+     "records": 695,
+     "checkpoint_mtime": "2026-12-21T23:30:07Z",
+     "seconds": 41375.8
+    },
+    "digg": {
+     "records": 50,
+     "checkpoint_mtime": "2026-12-22T00:01:12Z",
+     "seconds": 4.1
+    },
+    "dpg": {
+     "records": 259,
+     "checkpoint_mtime": "2026-12-22T00:01:06Z",
+     "seconds": 4.9
+    },
+    "eu": {
+     "records": 32,
+     "checkpoint_mtime": "2026-12-21T23:59:02Z",
+     "seconds": 1734.7
+    },
+    "fi": {
+     "records": 72,
+     "checkpoint_mtime": "2026-12-21T23:59:24Z",
+     "seconds": 1.0
+    },
+    "fr": {
+     "records": 691,
+     "checkpoint_mtime": "2026-12-21T12:00:09Z",
+     "seconds": 2.6
+    },
+    "hbg": {
+     "records": 153,
+     "checkpoint_mtime": "2026-12-22T00:01:31Z",
+     "seconds": 18.9
+    },
+    "ie": {
+     "records": 4,
+     "checkpoint_mtime": "2026-12-21T23:59:55Z",
+     "seconds": 1.4
+    },
+    "it": {
+     "records": 614,
+     "checkpoint_mtime": "2026-12-21T12:00:31Z",
+     "seconds": 22.6
+    },
+    "muc": {
+     "records": 157,
+     "checkpoint_mtime": "2026-12-22T00:00:04Z",
+     "seconds": 2.9
+    },
+    "nl": {
+     "records": 265,
+     "checkpoint_mtime": "2026-12-21T23:59:49Z",
+     "seconds": 24.1
+    },
+    "nlreg": {
+     "records": 0,
+     "checkpoint_mtime": "2026-12-22T00:01:31Z",
+     "seconds": 0.0
+    },
+    "os2": {
+     "records": 296,
+     "checkpoint_mtime": "2026-12-22T00:00:50Z",
+     "seconds": 46.5
+    },
+    "pt": {
+     "records": 94,
+     "checkpoint_mtime": "2026-12-22T00:00:01Z",
+     "seconds": 5.4
+    },
+    "se": {
+     "records": 167,
+     "checkpoint_mtime": "2026-12-21T23:59:25Z",
+     "seconds": 0.6
+    },
+    "tw": {
+     "records": 60,
+     "checkpoint_mtime": "2026-12-21T23:59:54Z",
+     "seconds": 5.1
+    }
+   },
+   "catalogues": {
+    "BG/governmentbg": 187,
+    "IT/developers-italia": 599,
+    "DK/os2": 211,
+    "DE/opensource.muenchen.de": 157,
+    "FR/sill": 652,
+    "PT/arte": 40,
+    "DE/openCode": 601,
+    "GLOBAL/dpg": 252,
+    "NL/code.overheid.nl": 170,
+    "SE/helsingborg": 45,
+    "CH/swiss": 177,
+    "EU/code.europa.eu": 19,
+    "FI/avoinkoodi": 54,
+    "SE/offentligkod": 48,
+    "CA/code.open.canada.ca": 66,
+    "SE/digg": 36,
+    "BE/iMio": 106,
+    "FR/awesome-codegouvfr": 19,
+    "TW/code.gov.tw": 59,
+    "IE/ogcio": 3
+   },
+   "translation": {
+    "described": 3373,
+    "source_english": 1647,
+    "machine_translated": 1726,
+    "coverage_pct": 100.0,
+    "orphan_keys": 37,
+    "translation_keys": 1807
+   },
+   "categorisation": {
+    "classified": 2919,
+    "inferred": 1328,
+    "unclassified": 456
+   },
+   "liveness": {
+    "checked": "2026-12-22T00:02:46Z",
+    "total": 3771,
+    "ok": 3676,
+    "dead": 30,
+    "pending_dead": 1,
+    "unknown": 61,
+    "archived": 46,
+    "newly_dead": [
+     "github.com/socialgouv/archifiltre-docs",
+     "github.com/socialgouv/dashlord",
+     "github.com/pagopa/oneidentity"
+    ],
+    "revived": []
+   },
+   "filters": {
+    "no-description": 444,
+    "org-meta": 10,
+    "upstream-fork": 88,
+    "wordpress-plugin": 67,
+    "non-commercial-licence": 8,
+    "closed-licence": 12,
+    "deployment-recipe": 17,
+    "locale-bundle": 5,
+    "ci-plumbing": 6
+   },
+   "deploy_auth": "token-file",
+   "delta": {
+    "entries_active": 17,
+    "per_source": {
+     "be": 3,
+     "de": 19,
+     "digg": -1,
+     "eu": 1,
+     "hbg": -6,
+     "it": 1,
+     "nl": 2,
+     "os2": -4
+    },
+    "translation_orphan_keys": 1,
+    "liveness_dead": 3,
+    "liveness_ok": 10,
+    "liveness_unknown": 3
+   }
   }
  ],
- "updated_at": "2026-12-14T14:51:19Z"
+ "updated_at": "2026-12-22T00:13:05Z"
 }
