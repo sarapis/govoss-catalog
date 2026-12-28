@@ -2836,21 +2836,21 @@
  "sources": {
   "academic-map": {
    "count": 37,
-   "fetched_at": "2026-12-22T00:01:32Z",
+   "fetched_at": "2026-12-28T16:27:55Z",
    "licence": "MIT (github.com/sustainers/academic-map)",
    "ok": true,
    "url": "https://sustainoss.org/academic-map/"
   },
   "floss-pso": {
    "count": 19,
-   "fetched_at": "2026-12-22T00:01:32Z",
+   "fetched_at": "2026-12-28T16:27:55Z",
    "licence": "CC0 1.0 (the FLOSS-PSO Network's OSPO list)",
    "ok": true,
    "url": "https://floss-pso.network/public-sector-ospos/"
   },
   "todo-landscape": {
    "count": 120,
-   "fetched_at": "2026-12-22T00:01:32Z",
+   "fetched_at": "2026-12-28T16:27:55Z",
    "licence": "Apache-2.0 (github.com/todogroup/ospolandscape)",
    "ok": true,
    "url": "https://landscape.todogroup.org/"

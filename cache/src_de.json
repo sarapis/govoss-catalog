@@ -748,7 +748,7 @@
   ],
   "forge_path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/aTrain",
   "landing": "https://business-analytics.uni-graz.at/en/research/atrain/",
-  "last_activity": "2026-12-19T01:07:35.274Z",
+  "last_activity": "2026-12-22T01:10:29.686Z",
   "license": "AGPL-3.0-or-later",
   "long_desc": "aTrain automatically transcribes speech recordings using state-of-the-art machine-learning models, without uploading any data. It was developed by researchers at the Center for Data Science in Business and Society at the University of Graz and tested by researchers at the Know-Center Graz.\n\nAll processing runs completely offline on the user's own device. No recording or transcription is ever sent to the internet, which helps researchers meet data-privacy requirements from ethical guidelines and comply with legal requirements such as the GDPR.\n\naTrain provides a user-friendly interface to the faster-whisper implementation of OpenAI's Whisper model, delivering high transcription quality across 99 languages. An optional speaker-detection mode based on pyannote.audio assigns each text segment to a speaker. Transcripts export directly into the common tools for qualitative analysis, ATLAS.ti, MAXQDA and NVivo, letting researchers play the audio for a text segment by clicking its timestamp.\n\naTrain runs on the CPU or, for a significant speed-up, on a CUDA-enabled NVIDIA GPU. It is distributed through Flathub for Linux and the Microsoft Store for Windows, and is also installable as a headl",
   "maintenance": "community",
@@ -784,7 +784,7 @@
    "Web UI"
   ],
   "forge_path": "bpa/audiominer/audiominer",
-  "last_activity": "2026-12-09T13:54:41.226Z",
+  "last_activity": "2026-12-23T03:52:28.874Z",
   "license": "MIT",
   "long_desc": "Die Anwendung besteht aus mehreren lose gekoppelten Diensten, die gemeinsam eine skalierbare und flexible Transkriptionsl\u00f6sung f\u00fcr Audio- und Videodateien bereitstellen. Der ASR Service \u00fcbernimmt die automatische Spracherkennung. Er nimmt Transkriptionsanfragen entgegen, erkennt selbstst\u00e4ndig die verwendete Sprache und transkribiert die Inhalte mithilfe des Whisper-Modells. Zus\u00e4tzlich wird eine Sprecherdiarisierung durchgef\u00fchrt, sodass unterschiedliche Sprecher im Transkript eindeutig getrennt werden k\u00f6nnen. F\u00fcr eine performante Verarbeitung, insbesondere bei gr\u00f6\u00dferen Dateien oder hoher Auslastung, wird der Einsatz von GPU-beschleunigter Hardware empfohlen.\n\nDer FS Watcher dient der Anbindung an bestehende Dateisysteme. Er \u00fcberwacht ein konfigurierbares, geteiltes Verzeichnis und erkennt neu hinzugef\u00fcgte Audio- oder Videodateien automatisch. Sobald eine neue Datei erkannt wird, st\u00f6\u00dft der Dienst die Verarbeitung an und stellt sicher, dass das fertige Transkript nach Abschluss wieder am urspr\u00fcnglichen Speicherort abgelegt wird. Dadurch ist eine nahtlose Integration in bestehende Arbeitsabl\u00e4ufe ohne manuelle Uploads m\u00f6glich.\n\nDer Web Service stellt die zentrale Benutzeroberfl\u00e4che bere",
   "maintenance": "internal",
@@ -1209,7 +1209,7 @@
   ],
   "forge_path": "open-code/badgebackend/badge-api",
   "landing": "https://badges.opencode.de/de/",
-  "last_activity": "2026-12-18T12:15:56.082Z",
+  "last_activity": "2026-12-28T11:19:25.766Z",
   "license": "MIT",
   "long_desc": "Das Badge Programm pr\u00fcft openCode Repositories und vergibt Badges, die im [openCode Softwareverzeichnis](https://opencode.de/de/software) angezeigt werden und den Status der Repositories in Bezug auf **Wartung**, **Wiederverwendung** und **Sicherheit** anzeigen.\n\nMit der Badge-API k\u00f6nnen Sie interagieren, indem Sie eine Repository-URL \u00fcbermitteln. Basierend auf den erf\u00fcllten Kriterien des Repositorys erhalten Sie entsprechende Badges. Zudem stellt die API eine detaillierte Erkl\u00e4rung des Ergebnisses bereit. In der [Dokumentation](https://badges.opencode.de/de/?repositoryUrl=https%3A%2F%2Fgitlab.opencode.de%2Fopen-code%2Fbadgebackend%2Fbadge-api) k\u00f6nnen Sie es sofort ausprobieren.\n",
   "maintenance": "contract",
@@ -1262,7 +1262,7 @@
   ],
   "forge_path": "smart-city-bamberg/bamberg-app-und-bamboard",
   "landing": "https://smartcity.bamberg.de/",
-  "last_activity": "2026-12-16T23:51:16.276Z",
+  "last_activity": "2026-12-28T10:35:59.867Z",
   "license": "EUPL-1.2",
   "long_desc": "The Bamberg-App bundles the information and services of the Stadt Bamberg in one place: city news, events, the waste calendar, construction sites, parking, places on the map, NINA emergency alerts and citizen services. It runs on iOS, Android and in the browser. The BamBoards show the same content on public screens across the city. The city's editors maintain both through one content management system.\n\nThe software builds on Urbo, an open source platform for municipal apps. Urbo provides the feature modules; this repository holds the complete Bamberg solution: the three frontends, the backend, the configuration, the city's corporate design and everything needed to run it. The README describes where each part lives and how to set up an instance of your own, so other municipalities can reuse it with their own configuration and design.\n\nFunded by the Federal Ministry for Housing, Urban Development and Building (BMWSB) and KfW within the programme Modellprojekte Smart Cities.\n",
   "maintenance": "internal",
@@ -2701,7 +2701,7 @@
    "Sprachnachrichten"
   ],
   "forge_path": "bwi/bundesmessenger/backend/helm-chart",
-  "last_activity": "2026-12-21T13:31:27.119Z",
+  "last_activity": "2026-12-22T12:54:58.416Z",
   "license": "Apache-2.0",
   "long_desc": "Das BundesMessenger Backend ist Bestandteil einer Sammlung von\nRepositories zum BundesMessenger. Allgemeine Informationen zum Projekt\nbefinden sich im \u00fcbergeordneten [BundesMessenger\nRepository](https://gitlab.opencode.de/bwi/bundesmessenger/info).\n\n\nDieses Repository stellt ein [Helm Chart](https://helm.sh/) zur\nautomatisierten Bereitstellung eines Backends bzw. Infrastruktur f\u00fcr die\nNutzung mit dem BundesMessenger Client zur Verf\u00fcgung. Hauptbestandteil ist\nder [Synapse Server](https://github.com/element-hq/synapse), Dieser ist\neine Matrix homeserver Implementierung in Python auf Basis des [Matrix\nProtokolls](https://matrix.org/).\n",
   "maintenance": "internal",
@@ -2709,7 +2709,7 @@
   "platforms": [
    "linux"
   ],
-  "released": "2026-12-21",
+  "released": "2026-12-22",
   "repo": "https://gitlab.opencode.de/bwi/bundesmessenger/backend/helm-chart",
   "repo_key": "gitlab.opencode.de/bwi/bundesmessenger/backend/helm-chart",
   "short_desc": "BundesMessenger Backend Helm Chart",
@@ -2717,7 +2717,7 @@
   "source": "DE/openCode",
   "tier": "publiccode",
   "upstream_id": 560,
-  "version": "2.6.3"
+  "version": "2.7.0"
  },
  {
   "categories": [
@@ -2859,7 +2859,7 @@
    "Schemas"
   ],
   "forge_path": "bwi/bundesmessenger/backend/schema",
-  "last_activity": "2026-12-21T13:32:05.910Z",
+  "last_activity": "2026-12-22T12:55:32.919Z",
   "license": "Apache-2.0",
   "long_desc": "JSON-Schema-Dateien f\u00fcr den BundesMessenger. Diese werden auf\nhttps://schema.bundesmessenger.dev bereitgestellt und dienen als\n\u00f6ffentlich zug\u00e4ngliche Referenz zu JSON-Schema-IDs unter dieser Domain.\n",
   "maintenance": "internal",
@@ -3926,7 +3926,7 @@
   ],
   "forge_path": "regierung-von-oberbayern/cibseven",
   "landing": "https://cibseven.org",
-  "last_activity": "2026-12-19T01:36:33.502Z",
+  "last_activity": "2026-12-24T01:37:54.151Z",
   "license": "Apache-2.0",
   "long_desc": " \n\n**CIB seven** is a powerful process engine developed in Java that enables companies and public authorities to model, execute, and monitor business processes. It was created as a fork of the globally widespread **Camunda Platform 7** and positions itself as its long-term open-source alternative.\n\nSince manufacturer support for the Camunda 7 Community Edition has been discontinued, CIB seven fills a critical gap for public administration: It offers **guaranteed further development** and maintenance of the proven architecture beyond 2025. This makes it the ideal solution for institutions that rely on the stability of Camunda 7 technology but want to avoid migration efforts to proprietary cloud solutions or complete architecture changes (e.g., Camunda 8).\n\nThe platform includes not only the core engine for **BPMN** (Business Process Model and Notation), **DMN** (Decision Model and Notation), and **CMMN** (Case Management Model and Notation), but also modernized web applications for administration, task management (Tasklist), and operational monitoring (Cockpit).\n\n### **Why CIB seven for Public Administration?**\n\n- **Investment Protection:** Existing Camunda 7 applications can contin",
   "maintenance": "internal",
@@ -3974,7 +3974,7 @@
    "CIVITAS/CORE integration"
   ],
   "forge_path": "regensburg_next/cividash",
-  "last_activity": "2026-12-17T14:39:09.243Z",
+  "last_activity": "2026-12-22T15:45:17.129Z",
   "license": "EUPL-1.2+",
   "long_desc": "CiviDash is an open-source sustainability dashboard for municipalities, built on Laravel (backend/admin via Filament) and Vue 3 (frontend). It supports multi-tenancy (multiple dashboards/tenants) and multilingual content (German/English). The related CIVITAS/CORE add-on is maintained separately at https://github.com/jandaroscher/cividash-addon.\n",
   "maintenance": "internal",
@@ -4067,7 +4067,7 @@
    "Datenvisualisierung"
   ],
   "forge_path": "civitas-connect/civitas-core",
-  "last_activity": "2026-11-07T20:03:27.374Z",
+  "last_activity": "2026-12-23T20:03:31.715Z",
   "license": "EUPL-1.2",
   "long_desc": "CIVITAS/CORE ist so konzipiert, dass es sich an die spezifischen Bed\u00fcrfnisse einer Stadt oder Region anpassen und erweitern l\u00e4sst. CIVITAS/CORE ist die Grundlage - in unseren Worten: der \"CORE\" -, der alles bietet, was f\u00fcr die Verwaltung von Daten in st\u00e4dtischen Umgebungen erforderlich ist, und dann zu einer umfassenden st\u00e4dtischen Datenplattform erweitert werden kann, um auf eine bestimmte Stadt oder Region zugeschnitten zu werden. CIVITAS/CORE ist eine Open-Source-Software ohne Betreiberabh\u00e4ngigkeit - jede \u00f6ffentliche oder private Einrichtung kann die Software selbst betreiben. Die CIVITAS/CORE-Gemeinschaft entwickelt ein \u00d6kosystem von Plattformbetreibern, Dienstleistern f\u00fcr die Integration von CIVITAS/CORE in st\u00e4dtische Infrastrukturen und f\u00fcr Schulungs- und Beratungsdienste sowie f\u00fcr Anwendungsf\u00e4lle, Datenmodelle und Konnektoren. \"Einmal gebaut - vielfach genutzt\" erm\u00f6glicht die Wiederverwendung von einmal erstellten konzeptionellen oder technischen Bausteinen.\n",
   "maintenance": "internal",
@@ -4133,7 +4133,7 @@
   "fallback_repo": "https://gitlab.opencode.de/civora/civora-applications/civora-ui.git",
   "forge_path": "civora/civora-applications/civora-ui",
   "landing": "https://demo.civora.org",
-  "last_activity": "2026-12-17T09:25:11.172Z",
+  "last_activity": "2026-12-25T10:55:15.316Z",
   "license": "AGPL-3.0-only",
   "long_desc": "The CIVORA Data Hub is a control centre for working with urban data. It  includes an urban data catalogue, dashboards and analysis tools,  including the potential to create and operate digital city twins. These  modules allow you to customize your hub and also connect data from  different sources. The hub is equipped with a systematic role-based  access control system that reflects the formal working methods of  municipal authorities. It enables efficient data management and a wide  range of smart city applications, from traffic control to energy data  management.  CIVORA is a registered trademark of DKSR GmbH. The CIVORA codebase is published under the terms of the AGPL v3.0, but this license does not grant any rights to use the CIVORA name or logo. Any public use of the name or branding in derivative works or services requires prior written permission from DKSR GmbH.\n",
   "maintenance": "internal",
@@ -5046,7 +5046,7 @@
    "invitation-management"
   ],
   "forge_path": "it.nrw/nrw.desk/conference-frontend",
-  "last_activity": "2026-12-21T10:44:56.982Z",
+  "last_activity": "2026-12-23T12:27:50.589Z",
   "license": "BSD-3-Clause",
   "long_desc": "conference-frontend is a conference management system for Jitsi Meet, part of the NRW.desk digital workspace suite developed by the State of North Rhine-Westphalia, Germany. It provides a comprehensive web-based interface for creating, editing, and deleting video conferences and virtual rooms, with full control over scheduling, permissions, and access settings. Users can configure participant roles (moderators, attendees), manage invitations, delegate responsibilities to assigned deputies, and set up recurring conferences using RRule-based recurrence patterns. The application supports guest access, telephone dial-in integration, and integrates with an address book for contact suggestions and saved contact lists. As an access hub, it provides seamless entry into Jitsi Meet video conferences and offers integrated navigation to other NRW.desk services such as email, chat, calendar, and document management through a unified dashboard. The frontend is built with Angular, uses OpenID Connect for authentication, and is designed with a responsive three-column layout that separates actions, content, and information areas for an efficient user experience. Accessibility and WCAG-conform desig",
   "maintenance": "contract",
@@ -5245,7 +5245,7 @@
    "Communication"
   ],
   "forge_path": "wechange-eg/cosinnus",
-  "last_activity": "2026-12-18T12:34:55.371Z",
+  "last_activity": "2026-12-23T14:24:47.890Z",
   "license": "AGPL-3.0-or-later",
   "long_desc": "Main codebase for the WECHANGE suite. Contains the core functionality and models: user account management, groups/projects, ideas, user-dashboard, map, search, and all base templates, forms, and stylesheets. Cosinnus is the heart of the collaboration software to implement many of the best Free and Open Source Software to work together. It include chat, file sharing, project management, video conferencing and much more with focus real privacy. There a no cookies or something else thats connect to Google or etc. All services can be self hosted.",
   "maintenance": "contract",
@@ -5296,7 +5296,7 @@
    "Support for dataset-service coupling"
   ],
   "forge_path": "sh/zit/opendata/csw2dcat",
-  "last_activity": "2026-12-21T13:59:35.512Z",
+  "last_activity": "2026-12-23T07:46:20.542Z",
   "license": "EUPL",
   "long_desc": "The CSW2DCAT-bridge is a server application that translates the results of a CSW (Catalogue Service for the Web) into the DCAT-AP.de format. \nThe program provides a DCAT-AP.de compliant catalog endpoint. It triggers a CSW search, maps relevant information following the GDI-DE mapping \n(with some enhancements), and returns the results as DCAT-AP.de metadata. Format annotations are correctly mapped to the EU Publication Office vocabulary, \nand syntactically invalid URIs are filtered out to ensure data quality. The program also supports linking datasets with their corresponding services.\n",
   "maintenance": "internal",
@@ -6247,7 +6247,7 @@
   ],
   "forge_path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/daz-pilot",
   "landing": "https://daz-pilot.de",
-  "last_activity": "2026-12-16T03:38:12.131Z",
+  "last_activity": "2026-12-24T09:57:40.428Z",
   "license": "EUPL-1.2",
   "long_desc": "In vocational school classes with German as a second or foreign language (DaZ/DaF), technical-language barriers regularly disrupt the flow of teaching. At levels A2\u2013B1 there is a lack of low-threshold, subject-specific learning offerings that are integrated directly into everyday school life.\n\nDaZ-Pilot is a digital language copilot for inclusive vocational education. Students point their device camera at a tool or classroom object and instantly receive an image, the technical term, its article, and its singular and plural forms. The pronunciation is played back through the device's own text-to-speech engine \u2013 offline and without any external services.\n\nAssignments from Moodle are automatically scanned for technical terms; a QR code in the document links the assignment directly to the matching vocabulary training, with no additional effort for teachers. A review mode with quizzes, points and badges motivates learners to practise regularly.\n\nThrough a web dashboard, teachers manage assignments and the central technical vocabulary database and review class overviews as well as difficulty analyses. Login uses existing school accounts via OpenID Connect \u2013 without any separate registrat",
   "maintenance": "contract",
@@ -6293,7 +6293,7 @@
    "Performs specific checks for various formats"
   ],
   "forge_path": "sh/zit/opendata/dcat-catalog-check",
-  "last_activity": "2026-12-09T05:56:42.095Z",
+  "last_activity": "2026-12-22T07:39:17.696Z",
   "license": "EUPL",
   "long_desc": "The DCAT Catalog Check is designed to monitor and validate links in a DCAT catalog. \nIt ensures that resource URLs are active, files are properly formatted, and MIME types match the metadata. \nThe tool supports various specialized format checks such as GeoJSON, XML, and PDF, logging the results for user review.\nThe validation of Frictionless Data Packages and Frictionless Data Resources is also supported.\n",
   "maintenance": "internal",
@@ -6543,7 +6543,7 @@
   ],
   "forge_path": "open-code/devguard/devguard-api-server",
   "landing": "https://devguard.org",
-  "last_activity": "2026-12-21T11:50:43.618Z",
+  "last_activity": "2026-12-28T10:51:47.473Z",
   "license": "AGPL-3.0-or-later",
   "long_desc": "DevGuard is an open-source platform for vulnerability and supply chain security that integrates security checks into the existing development workflow. Results appear right where developers work anyway: in merge requests, the CI/CD pipeline, and the issue tracker\u2014rather than in separate tools or Excel spreadsheets.\nOn openCode, DevGuard forms the technical core of the platform\u2019s security suite and is available to all users ([devguard.opencode.de](https://devguard.opencode.de/)) free of charge . Through the integration directly built into openCode, DevGuard performs automated security analyses and is used for projects requiring professional software security. This includes [openDesk](https://opencode.de/de/software/open-desk-1317), the office and collaboration suite for public administration, whose software supply chain is secured and documented using DevGuard.\n\nInstead of treating each finding based solely on its CVSS score, DevGuard weights findings multidimensionally: based on exploitability (EPSS), the depth of the affected dependency in the dependency tree, and the risk assessment for the respective project. This allows the truly relevant risks to be addressed first and reduces",
   "maintenance": "internal",
@@ -6636,7 +6636,7 @@
    "Export der geladenen Karten und Luftbilder als QGIS-Layerdefinition (.qlr)"
   ],
   "forge_path": "kreis-viersen/geschichte-eines-grundstuecks",
-  "last_activity": "2026-12-13T06:52:13.691Z",
+  "last_activity": "2026-12-23T19:50:42.060Z",
   "license": "EUPL-1.2",
   "long_desc": "**Webanwendung:** [https://kreis-viersen.usercontent.opencode.de/geschichte-eines-grundstuecks/](https://kreis-viersen.usercontent.opencode.de/geschichte-eines-grundstuecks/)\n\nDie Geschichte eines Grundst\u00fccks ist eine browserbasierte Kartenanwendung,\nmit der historische und aktuelle Karten, Luftbilder und Katasterinformationen\nf\u00fcr einen ausgew\u00e4hlten Punkt in Nordrhein-Westfalen recherchiert und\nmiteinander verglichen werden k\u00f6nnen.\n\nNach der Auswahl eines Punktes auf der Karte ermittelt die Anwendung die\ndort verf\u00fcgbaren Inhalte. Dazu geh\u00f6ren historische und aktuelle\nOrthophotos sowie verschiedene historische und amtliche Kartenwerke.\nIm einfachen Modus kann daraus automatisch eine mehrseitige PDF im Format\nA4 quer erstellt werden. Im erweiterten Modus lassen sich die verf\u00fcgbaren\nInhalte gezielt ausw\u00e4hlen und in ihrer Reihenfolge ver\u00e4ndern.\n\nF\u00fcr die Orientierung stehen eine Adresssuche sowie eine NRW-weite\nFlurst\u00fcckssuche zur Verf\u00fcgung. Flurst\u00fccke k\u00f6nnen \u00fcber Katasteramt,\nGemarkung, Flur und Flurst\u00fcck oder direkt \u00fcber Gemarkungs- oder\nFlurst\u00fcckskennzeichen oder eine ALKIS-ID gesucht werden.\n\nDie erzeugte PDF enth\u00e4lt neben den ausgew\u00e4hlten Karten und Luftbildern\neine \u00dcbersichtskarte",
   "maintenance": "internal",
@@ -6681,7 +6681,7 @@
    "Multilingual support"
   ],
   "forge_path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/digeko/digeko-app",
-  "last_activity": "2026-12-21T11:13:39.495Z",
+  "last_activity": "2026-12-22T19:04:30.789Z",
   "license": "MIT",
   "long_desc": "\"Digeko\" is an accessible open-source web application that provides health information in easy-to-understand language using audiovisual methods.\nThe aim is to give everyone \u2013 particularly those with low literacy levels, limited language skills or cognitive impairments \u2013 easy access to important health topics.\nThe app is responsive and designed to be accessible. All text is read aloud, and images and symbols further aid comprehension.\n",
   "maintenance": "contract",
@@ -7295,7 +7295,7 @@
   ],
   "forge_path": "fitko/docs/efa-parametrisierung",
   "landing": "https://gitlab.opencode.de/fitko/docs/efa-parametrisierung",
-  "last_activity": "2026-12-19T04:55:09.229Z",
+  "last_activity": "2026-12-28T05:44:24.358Z",
   "license": "Apache-2.0",
   "long_desc": "Die Parametrisierung von \u201eEiner-f\u00fcr-Alle\u201c(EfA) -Onlinediensten dient dazu, eine bundesweite Nachnutzung der Dienste zu erm\u00f6glichen trotz landes- und satzungsrechtlicher Unterschiede. Die Flexibilit\u00e4t von EfA-Onlinediensten soll durch die  Verwendung von Variablen (Parametern) sichergestellt werden. Dies soll standardisiert und gleichartig f\u00fcr m\u00f6glichst viele Dienste der \u00f6ffentlichen Verwaltung erfolgen.\nEin Onlinedienst der \u00f6ffentlichen Verwaltung, der dem Konzept EfA folgen soll, zeichnet sich dadurch aus, dass er bundesweit allen Gebietsk\u00f6rperschaften zur Mitnutzung zur Verf\u00fcgung steht. Es besteht also die Herausforderung, dass ein technisch einheitlicher fachlicher EfA-Onlinedienst f\u00fcr mehrere, unterschiedliche landes- und satzungsrechtliche Grundlagen zur Verf\u00fcgung gestellt wird.\n\nDie Dokumentation zur EfA-Parametrisierung gibt Hinweise, wie die Parametrisierung von Diensten erfolgen soll, wie die Parameter definiert, gepflegt und abgerufen werden sollen und welche Parameter verwendet werden sollen. Es werden Parameter f\u00fcr variable Werte des Onlinedienstes, Kommunikationsparameter f\u00fcr das Antragsrouting, Parameter f\u00fcr die Adressierung von Bezahldiensten sowie Parameter zur Steu",
   "name": "Dokumentation zur EfA-Parametrisierung",
@@ -7602,7 +7602,7 @@
    "Feedback submitted directly as repository issues"
   ],
   "forge_path": "open-code/document-writing-tools/markdown-webbook",
-  "last_activity": "2026-12-21T12:04:54.656Z",
+  "last_activity": "2026-12-24T12:13:49.899Z",
   "license": "MIT",
   "long_desc": "## Convert Markdown files into static websites and interactive WebBooks\n\neasyWebsite \u2013 Markdown WebBook is part of the Document Writing Tools on openCode. It allows you to transform Markdown files into a static website.\n\nSupported themes: KERN-UX, Bund, openCode, openDesk \u2014 for federal, state, municipal and other public organisations.\n\nBuilt on Next.js, React, and TypeScript. Contributions are welcome.\n",
   "maintenance": "community",
@@ -7697,7 +7697,7 @@
   ],
   "forge_path": "zki.de/ak-sec/test-goat-anwendungen/edumfa-1",
   "landing": "https://gitlab.opencode.de/zki.de/ak-sec/test-goat-anwendungen/edumfa-1",
-  "last_activity": "2026-12-17T04:08:53.529Z",
+  "last_activity": "2026-12-22T04:08:27.077Z",
   "license": "EUPL-1.2",
   "long_desc": "\ud83d\udee0\ufe0f\ud83d\udea7\u2753Security-Advice: Die Inhalte dieses Repositorys sind Ergebnisse und Gegenstand von Tests und Ver\u00e4nderungen. Sie k\u00f6nnen deshalb nur in diesem Sinne verwendet werden.\n\nTexte zwischen den Bot-Markern \ud83e\udd16\u25b6\ufe0f und \ud83e\udd16\u25c0\ufe0f k\u00f6nnen KI-generierte Bestandteile enthalten.\n\n\ud83e\udd16\u25b6\ufe0f\n\nMehrfaktor-Anmeldung als Demonstrationsfall: eduMFA von DAASI International, gebaut aus dem Dockerfile von edumfa-baseimage und hier auf openCode gescannt, signiert und attestiert. Davor steht das geh\u00e4rtete nginx aus dem Verzeichnis der \u00f6ffentlichen Verwaltung (container.gov.de), dahinter PostgreSQL aus einer signierten Kette.\n\nAbweichungen vom Upstream stehen begr\u00fcndet im Kopf des Dockerfile, die Upstream-Dateien liegen unver\u00e4ndert daneben. Alle Geheimnisse, auch Schl\u00fcsseldatei und Audit-Schl\u00fcssel, entstehen nur auf dem Zielsystem. Ein Probelauf nach jedem Abgleich pr\u00fcft die Anmeldung mit einem erfundenen Benutzer und einem TOTP-Token.\n\nTeil der Tech-Experimente zur Nutzung von IT-Grundschutz++, Container.gov et al. im ZKI-Arbeitskreis Informationssicherheit. Einf\u00fchrung: [Tech-Experimente](https://gitlab.opencode.de/zki.de/ak-sec/it-grundschutz/test/wissensbasis-1/-/blob/main/methode/einfuehrung.md)\n\n\ud83e\udd16\u25c0\ufe0f",
   "maintenance": "community",
@@ -7943,7 +7943,7 @@
    "Nachkontrolle der Einsatzprotokolle"
   ],
   "forge_path": "afuest-amt-hohe-elbgeest/feuerwehr/einsatzprotokoll",
-  "last_activity": "2026-12-17T08:02:01.720Z",
+  "last_activity": "2026-12-23T11:41:52.974Z",
   "license": "MIT",
   "long_desc": "Einsatzprotokoll ist eine digitale L\u00f6sung zum gemeinsamen Ausf\u00fcllen von Einsatzprotokollen an allen am Einsatz beteiligten Fahrzeugtablets. Es bietet eine Verbindung zu Divera 24/7, eine einfache Administration und eine M\u00f6glichkeit zur Einsatzprotokollnachkontrolle.",
   "maintenance": "internal",
@@ -8151,7 +8151,7 @@
   ],
   "forge_path": "digitalservicebund/digitaler-sozialstaat/elterngeldrechner/elterngeldrechner",
   "landing": "https://gitlab.opencode.de/digitalservicebund/digitaler-sozialstaat/elterngeldrechner/elterngeldrechner",
-  "last_activity": "2026-12-21T13:07:29.150Z",
+  "last_activity": "2026-12-28T03:08:31.195Z",
   "license": "EUPL-1.2",
   "long_desc": "Elterngeldrechner und Planer zur unverbindlichen Berechnung und Planung des Elterngeldbezugs. JavaScript-Widget, eingebunden in das Familienportal des BMFSFJ.",
   "maintenance": "contract",
@@ -9396,7 +9396,7 @@
   "entry_url": "https://gitlab.opencode.de/fitko/fim/portal",
   "fallback_repo": "https://gitlab.opencode.de/fitko/fim/portal.git",
   "forge_path": "fitko/fim/portal",
-  "last_activity": "2026-12-21T12:40:30.991Z",
+  "last_activity": "2026-12-28T07:42:37.316Z",
   "license": "EUPL-v1.2",
   "maintenance": "internal",
   "name": "FIM Datenfelder-Sammelrepository",
@@ -9930,7 +9930,7 @@
    "Communication"
   ],
   "forge_path": "fitko/matrix-g2x/fit-neo-web",
-  "last_activity": "2026-12-21T05:58:43.348Z",
+  "last_activity": "2026-12-28T05:58:22.062Z",
   "license": "EUPL-1.2",
   "long_desc": "A Web Client for the Communication between Citizen and Government relying on the backend design of the FITKO Matrix G2C Pilot Project which itself is building upon the Matrix Protocol",
   "maintenance": "contract",
@@ -10155,7 +10155,7 @@
   ],
   "forge_path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/foodsoft",
   "landing": "https://foodcoops.net",
-  "last_activity": "2026-12-21T01:15:44.241Z",
+  "last_activity": "2026-12-28T01:13:09.711Z",
   "license": "AGPL-3.0-or-later",
   "long_desc": "Foodsoft is a web-based software designed to help food cooperatives manage their operations more effectively. It provides tools for small regional producers to distribute their products directly to consumers. With Foodsoft, cooperatives can handle orders, keep track of inventory, and communicate with their members easily. The platform allows producers to list their products, making it simple for consumers to find and purchase fresh, local food. By connecting producers and consumers, Foodsoft supports local businesses and encourages the use of locally sourced ingredients.\n",
   "maintenance": "community",
@@ -10550,7 +10550,7 @@
   "entry_url": "https://gitlab.opencode.de/it.nrw/nrw.desk/frontend-shared",
   "fallback_repo": "https://gitlab.opencode.de/it.nrw/nrw.desk/frontend-shared.git",
   "forge_path": "it.nrw/nrw.desk/frontend-shared",
-  "last_activity": "2026-12-21T11:29:32.251Z",
+  "last_activity": "2026-12-23T12:27:36.743Z",
   "license": "BSD-3-Clause",
   "long_desc": "frontend-shared is a reusable Angular component library that provides shared UI components, services, and TypeScript interfaces for the NRW.Desk platform.\nThe library is consumed as a git-submodule by two consumer applications: portal-frontend, which serves as the central digital workplace for public sector employees, and conference-frontend, a video conferencing management application.\nKey features include a configurable shared header with navigation tiles for integrated services such as email, video conferencing, chat, calendar, documents, files, diagrams, and web applications; a comprehensive feedback system with category-based rating forms for each integrated service; a dashboard with GridStack.js-based draggable and resizable widgets for upcoming conferences and system notifications; an administration area for managing system notifications and handling ID-to-email migrations with real-time status updates via Server-Sent Events; and OIDC-based authentication integration using angular-auth-oidc-client.\nAll components, menus, tiles, and feature flags are configurable through environment variables, enabling each consumer application to customize the shared library to its specific ",
   "maintenance": "contract",
@@ -10680,7 +10680,7 @@
   ],
   "forge_path": "fitko/docs/portal",
   "landing": "https://docs.fitko.de",
-  "last_activity": "2026-12-21T13:52:45.185Z",
+  "last_activity": "2026-12-28T10:09:11.589Z",
   "license": "EUPL-1.2",
   "long_desc": "The Federal Development Portal (FEP) consolidates technical information for the development and integration of digital administrative services in Germany. It provides documentation, standards, API descriptions, help texts, background information, and additional development resources inin a single web portal. The target audience of the development portal includes:\n- Software developers\n- IT architects\n- Project and program managers\n- Product teams\n- Open-source enthusiasts\n\nThe development portal facilitates access to relevant materials, reduces search effort and supports more consistent use of federal IT buildin blocks. Content can be maintained in a structured way, published in multiple languages, and organised for different subject areas such as FIT standards, resource directories, and project-specific documentation. The software therefore acts as a central knowledge and publishing platform for development-facing information in the public sector.\n\nThe Federal Development Portal is a product of the German IT Planning Council and is managed by the FITKO product management team.\n",
   "maintenance": "internal",
@@ -11056,7 +11056,7 @@
    "Modular codedesign"
   ],
   "forge_path": "OC000024389631/GeospatialAnalyzer",
-  "last_activity": "2026-12-21T02:13:44.804Z",
+  "last_activity": "2026-12-28T02:13:50.847Z",
   "license": "GPL-3.0-only",
   "long_desc": "This is an Open-Source-Project from Landesamt f\u00fcr Geobasisinformation Sachsen (GeoSN) with development support from con terra GmbH.\n\nGeospatialAnalyzer is a Node.js based HTTP-API using NestJS, TypeORM, fastify, OpenAPI, Swagger and more.\n\nThe API can be integrated into different data processing and information systems, such as applications and specialised procedures.\n\nIt enables the transfer of geo-objects in the form of coordinates to check them against certain data topics using spatial tests. The response contains attributes of the objects found and optionally their geometry. In this way its possible to automatically determine, for example, in which district or on which parcel a transferred object is located.\n\nFor more information have a look in the documentation.\n",
   "maintenance": "community",
@@ -11183,7 +11183,7 @@
    "Address books: LDAP, CardDAV, Evolution Data Server, CSV, Microsoft 365 (Windows)"
   ],
   "forge_path": "gonicus/gonnect",
-  "last_activity": "2026-12-16T02:05:29.092Z",
+  "last_activity": "2026-12-23T02:05:28.949Z",
   "license": "GPL-2.0-or-later",
   "long_desc": "GOnnect is a unified communications client for the workplace. It combines\nSIP telephony, video conferencing with Jitsi Meet and chat in one\napplication and integrates seamlessly into modern desktop environments on\nLinux and Windows.\n\nAn ongoing phone call can be upgraded to a video conference with one\nclick. Conferences from the calendar can be joined directly, and a\ncentral search finds contacts, call history and conference rooms.\nContacts come from LDAP, CardDAV or the desktop address book, appointments\nfrom CalDAV or the desktop calendar. Chat is connected via plugins, for\nexample Matrix.\n\nGOnnect works with almost any SIP PBX and supports the buttons and LEDs\nof common USB headsets as well as busylights.\n\nGOnnect is designed for central provisioning. It is configured through\nconfiguration files distributed by IT, and passwords are stored in the\nsystem keychain. On Linux, GOnnect is distributed as a Flatpak, on\nWindows via an installer.\n",
   "maintenance": "internal",
@@ -11311,7 +11311,7 @@
    "automatische Bildverarbeitung"
   ],
   "forge_path": "bmi/government-site-builder-11/gsb11",
-  "last_activity": "2026-12-20T19:15:47.084Z",
+  "last_activity": "2026-12-27T19:15:50.254Z",
   "license": "GPL-3.0-or-later",
   "long_desc": "Der Government Site Builder 11 (GSB 11) ist eine Content-Management-L\u00f6sung zur Erstellung,\nQualit\u00e4tssicherung, Freigabe und Ver\u00f6ffentlichung von Inhalten im Internet, Intranet und Extranet.\nMit dem GSB 11 steht ein Produkt f\u00fcr die effiziente Erstellung von responsiven Webauftritten zur Verf\u00fcgung.\n\nIm Rahmen der IT-Dienstekonsolidierung Bund soll mit der IT-L\u00f6sung GSB 11\neine Vereinheitlichung der Dienstelandschaft in der Bundesverwaltung\nerm\u00f6glicht werden. Der GSB ab der Version 11 basiert auf dem\nOpen-Source-Produkt TYPO3 (Version 13 LTS) und bietet \u201eout-of-the-box\u201c\nflexible, vorkonfigurierte Module f\u00fcr beh\u00f6rdentypische Anforderungen an\nein modernes (Web-)Content-Management-System (CMS). In Abh\u00e4ngigkeit von den\nindividuellen Anforderungen k\u00f6nnen einzelne Bausteine aus der\nStandard-Distribution des GSB 11 genutzt und spezifisch konfiguriert werden.\n\nDer GSB 11 ber\u00fccksichtigt die technischen Vorgaben der BITV und unterst\u00fctzt\nRedaktionen bei der Erstellung von barrierefreien Webinhalten.\n\nDie GSB 11 Extensions finden Sie unter:\n[https://gitlab.opencode.de/bmi/government-site-builder-11/extensions](https://gitlab.opencode.de/bmi/government-site-builder-11/extensions)\n\nF\u00fcr Mitwirkung /",
   "maintenance": "internal",
@@ -11349,7 +11349,7 @@
    "automatic import of the standard user groups and permissions"
   ],
   "forge_path": "bmi/government-site-builder-11/extensions/gsb_permissions",
-  "last_activity": "2026-12-20T19:19:39.433Z",
+  "last_activity": "2026-12-27T19:20:52.385Z",
   "license": "GPL-3.0-or-later",
   "long_desc": "## Please note!\n**This project reflects the current state of development of the gsb 11 extension. It contains functions and features that have not been tested by an acceptance test. Please use the version that was published with the quarterly release or a security update.**\n**To obtain the current approved release version of the GSB11, which will be subject to quarterly acceptance tests in the future, please contact gsb11-entwicklung@itzbund.de.**\n\n## Government Site Builder 11 - Extension: gsb-permission\nThe extension gsb-permission provides the gsb11 standard permissions.\n",
   "maintenance": "contract",
@@ -11387,7 +11387,7 @@
    "Import Site-Configuration"
   ],
   "forge_path": "bmi/government-site-builder-11/extensions/siteconfig_impexp",
-  "last_activity": "2026-12-20T19:17:02.623Z",
+  "last_activity": "2026-12-27T19:16:30.675Z",
   "license": "GPL-3.0-or-later",
   "long_desc": "## Please note!\n**This project reflects the current state of development of the gsb 11 extension. It contains functions and features that have not been tested by an acceptance test. Please use the version that was published with the quarterly release or a security update.**\n**To obtain the current approved release version of the GSB11, which will be subject to quarterly acceptance tests in the future, please contact gsb11-entwicklung@itzbund.de.**\n\n## Government Site Builder 11 - Extension: siteconfig\\_impexp\nThe extension siteconfig\\_impexp provides a backend module to import and export your site configuration.\n",
   "maintenance": "contract",
@@ -11523,7 +11523,7 @@
   ],
   "forge_path": "green-ecolution/green-ecolution",
   "landing": "https://green-ecolution.de",
-  "last_activity": "2026-12-18T14:24:23.794Z",
+  "last_activity": "2026-12-22T14:24:02.590Z",
   "license": "AGPL-3.0-only",
   "long_desc": "Urban green spaces need water, but how much, and when? City maintenance teams often drive fixed routes, watering trees on a schedule rather than based on actual need. This wastes water, fuel, and staff time.\n\nGreen Ecolution changes that: soil moisture sensors (LoRaWAN) report real-time data to the platform, which derives the watering needs of individual trees and tree clusters and calculates optimized watering routes. Teams see exactly which trees need attention, plan efficient routes, and manage their fleet, all in one place.\n\nThe software covers the management of trees and tree clusters including their watering status, sensor integration via LoRaWAN/MQTT, the calculation of efficient watering routes using the Valhalla routing engine, the management of vehicles and watering plans, and analytics on water consumption and completed watering runs.\n\nGreen Ecolution was initially developed as a research project within the Applied Computer Science master's program at the Flensburg University of Applied Sciences, in collaboration with the local green space management authority (TBZ Flensburg). While tailored to the specific needs of Flensburg, the system is designed to be adaptable to ot",
   "maintenance": "internal",
@@ -11564,7 +11564,7 @@
    "Frontend Styles"
   ],
   "forge_path": "bmi/government-site-builder-11/extensions/gsb_public_frontend",
-  "last_activity": "2026-12-21T11:18:22.365Z",
+  "last_activity": "2026-12-28T08:44:34.611Z",
   "license": "GPL-3.0-or-later",
   "long_desc": "## Please note!\n**This project reflects the current state of development of the gsb 11 extension. It contains functions and features that have not been tested by an acceptance test. Please use the version that was published with the quarterly release or a security update.**\n\n## Extension: gsb\\_public\\_frontend\nThe extension gsb\\_public\\_frontend contains the standard frontend of the GSB 11, without the federal style guide.\n",
   "maintenance": "contract",
@@ -12234,7 +12234,7 @@
   ],
   "forge_path": "cern/indico",
   "landing": "https://getindico.io",
-  "last_activity": "2026-12-21T03:17:20.250Z",
+  "last_activity": "2026-12-23T03:16:36.389Z",
   "license": "MIT",
   "long_desc": "Indico is a general-purpose, fully web-based event management system originally developed at CERN, the European Organization for Nuclear Research. It supports the full lifecycle of conferences, meetings and lectures, from the initial call for abstracts through registration, scheduling, paper reviewing and archival of materials.\n\nKey capabilities include a hierarchical content management system for organizing events of any size, from single meetings to multi-week international conferences; a call for abstracts and abstract reviewing workflow; flexible, configurable registration forms with integration for external payment systems; a paper reviewing workflow for peer-reviewed contributions; a drag-and-drop timetable management interface for scheduling sessions and contributions; a badge and ticket editor for printing participant badges; a powerful room booking system for managing shared meeting spaces; and integration with common video conferencing solutions.\n\nIndico is released under the MIT license and is developed as a community project, with contributions from more than 100 developers, translators and usability specialists worldwide. It is extensible through a plugin system, allow",
   "maintenance": "internal",
@@ -12242,7 +12242,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-10-13",
+  "released": "2026-12-22",
   "repo": "https://github.com/indico/indico",
   "repo_key": "github.com/indico/indico",
   "short_desc": "Indico is a general-purpose, web-based event management tool for conferences, meetings and lectures, built and used at CERN.",
@@ -12257,7 +12257,7 @@
    "World Intellectual Property Organization (WIPO)",
    "Deutsches Elektronen-Synchrotron (DESY)"
   ],
-  "version": "3.3.14"
+  "version": "3.3.15"
  },
  {
   "categories": [
@@ -12290,7 +12290,7 @@
   ],
   "forge_path": "informationgrid/ingrid-oss.eu",
   "landing": "https://ingrid-oss.eu",
-  "last_activity": "2026-12-17T17:13:40.223Z",
+  "last_activity": "2026-12-27T17:13:57.260Z",
   "license": "EUPL-1.2",
   "long_desc": "InGrid ist eine leistungsstarke und flexible Softwarel\u00f6sung f\u00fcr die Erfassung, Verwaltung und Bereitstellung von Daten und Metadaten. Der Name vereint \"Information\" und \"Grid\" und steht f\u00fcr die strukturierte, effiziente Organisation und Vernetzung komplexer Datenbest\u00e4nde. Entwickelt f\u00fcr Geo- und Umweltportale, Open Data-Plattformen und Verwaltungsanwendungen, erm\u00f6glicht InGrid den Aufbau von skalierbaren Infrastrukturen, die sich nahtlos in bestehende Systeme integrieren.\nPflege und Weiterentwicklung erfolgen kontinuierlich und bedarfsorientiert innerhalb einer Bund-L\u00e4nder-Verwaltungskooperation und ber\u00fccksichtigen individuelle Anforderungen der Kooperationspartner.\n\nWeiterf\u00fchrende Links:\n- [Dokumentation](https://ingrid-oss.eu/latest/)\n- [Infos zum Projekt](https://ingrid-oss.eu/latest/contributing/organisation/)\n- [Projektpartner](https://ingrid-oss.eu/latest/contributing/partner/)\n",
   "maintenance": "contract",
@@ -12468,7 +12468,7 @@
   ],
   "forge_path": "informationgrid/ingrid-harvester",
   "landing": "https://ingrid-oss.eu/8.5.0/components/harvester/",
-  "last_activity": "2026-12-17T00:43:38.183Z",
+  "last_activity": "2026-12-22T00:43:44.345Z",
   "license": "EUPL-1.2",
   "long_desc": "Der InGrid Harvester ist eine eigenst\u00e4ndige Komponente der [InGrid-Softwarefamilie](https://opencode.de/de/software/in-grid-10691), einer leistungsf\u00e4higen und flexiblen Softwarel\u00f6sung f\u00fcr die Erfassung, Verwaltung und Bereitstellung von Daten und Metadaten, entwickelt und permanent gepflegt im Rahmen einer Bund-L\u00e4nder-Verwaltungskooperation.\n\nDer Harvester kann je nach Konfiguration Daten aus unterschiedlichen Quellen abrufen. Dazu z\u00e4hlen unter anderem CSW- und WFS-Dienste, OAI-PMH- Schnittstellen, CKAN- und DCAT-AP-Kataloge sowie JSON- und SPARQL-Endpunkte. Die Daten k\u00f6nnen gefiltert und \u00fcber profilspezifische Transformationen angepasst werden. Anschlie\u00dfend lassen sie sich in konfigurierten Elasticsearch-Indizes, CSW-Servern oder Piveau-Katalogen bereitstellen. Harvesting-L\u00e4ufe k\u00f6nnen geplant, \u00fcber die Weboberfl\u00e4che verwaltet und \u00fcberwacht werden. Auch eine Deduplizierung \u00fcber verschiedene Quellen hinweg wird unterst\u00fctzt.\n\nWeiterf\u00fchrende Links:\n- [Dokumentation](https://ingrid-oss.eu/latest/components/harvester/)\n- [Infos zum Projekt](https://ingrid-oss.eu/latest/contributing/organisation/)\n- [Projektpartner](https://ingrid-oss.eu/latest/contributing/partner/)\n",
   "maintenance": "contract",
@@ -12595,7 +12595,7 @@
   ],
   "forge_path": "cern/invenioils",
   "landing": "https://invenioils.docs.cern.ch/",
-  "last_activity": "2026-12-21T03:13:32.968Z",
+  "last_activity": "2026-12-28T03:13:51.283Z",
   "license": "MIT",
   "long_desc": "invenio-app-ils is the Integrated Library System flavour of Invenio, the digital repository framework developed at CERN. It provides libraries with the tools to catalogue, circulate and make discoverable their physical and digital collections.\n\nBuilt on the Invenio framework, invenio-app-ils reuses its indexing, search and access-control building blocks to offer cataloguing of bibliographic records, series and multipart monographs; management of physical items and their locations; circulation workflows for loans, requests and returns; acquisition order tracking; and a public discovery interface for patrons to search and browse the collection.\n\nThe software is developed as part of the Invenio ecosystem, with contributions from CERN and partner institutions, and is released under the MIT license.\n",
   "maintenance": "internal",
@@ -12640,7 +12640,7 @@
   ],
   "forge_path": "cern/inveniordm",
   "landing": "https://inveniordm.docs.cern.ch",
-  "last_activity": "2026-12-21T03:13:31.394Z",
+  "last_activity": "2026-12-28T03:13:48.158Z",
   "license": "MIT",
   "long_desc": "InvenioRDM is a turn-key research data management (RDM) platform built on the Invenio framework, developed at CERN. It allows research institutions, universities and libraries to run their own open-access repository for research data, publications and other digital outputs.\n\nInvenioRDM provides rich, community-curated metadata based on the DataCite schema, persistent identifier minting (DOIs) via DataCite, integration with ORCID, ROR and funder registries, versioning and access control for records, and community-based curation and review workflows. It is the software behind CERN's Zenodo repository and is used by a growing number of institutions worldwide as their institutional research data repository.\n\nThe software is developed as part of the Invenio ecosystem, with contributions from CERN and a wide network of partner institutions, and is released under the MIT license.\n",
   "maintenance": "internal",
@@ -14149,12 +14149,12 @@
   ],
   "forge_path": "innowest/ki-chatbot-perplexity",
   "landing": "https://gitlab.opencode.de/innowest/ki-chatbot-perplexity",
-  "last_activity": "2026-12-15T12:31:33.978Z",
+  "last_activity": "2026-12-22T14:05:58.228Z",
   "license": "EUPL-1.2",
   "long_desc": "A multi-tenant AI chatbot for municipalities and public institutions: chat UI in 11 languages, an embeddable widget without dependencies and two browser-based configurators. The backend runs on the Python standard library alone (\u2265 3.11) and acts as a privacy-preserving proxy to the Perplexity API: no chat logging, history stays in the browser, proof-of-work and consent gate, rate limiting and prompt-injection filter. The only server-side data store is voluntary feedback (CSV). Interactive API reference at /api-docs. Documentation is in German.",
   "maintenance": "community",
   "name": "ki-chatbot-perplexity",
-  "released": "2026-09-08",
+  "released": "2026-12-22",
   "repo": "https://gitlab.opencode.de/innowest/ki-chatbot-perplexity",
   "repo_key": "gitlab.opencode.de/innowest/ki-chatbot-perplexity",
   "repo_owner": "InNoWestTV4",
@@ -14163,7 +14163,7 @@
   "source": "DE/openCode",
   "tier": "publiccode",
   "upstream_id": 12989,
-  "version": "1.2.0"
+  "version": "1.3.0"
  },
  {
   "categories": [
@@ -15217,7 +15217,7 @@
   ],
   "forge_path": "zki.de/ak-sec/test-goat-anwendungen/kubernetes-minimal-on-a-vm-1",
   "landing": "https://gitlab.opencode.de/zki.de/ak-sec/test-goat-anwendungen/kubernetes-minimal-on-a-vm-1",
-  "last_activity": "2026-12-21T13:38:06.112Z",
+  "last_activity": "2026-12-22T21:07:11.514Z",
   "license": "EUPL-1.2",
   "long_desc": "\ud83d\udee0\ufe0f\ud83d\udea7\u2753Security-Advice: Die Inhalte dieses Repositorys sind Ergebnisse und Gegenstand von Tests und Ver\u00e4nderungen. Sie k\u00f6nnen deshalb nur in diesem Sinne verwendet werden.\n\nTexte zwischen den Bot-Markern \ud83e\udd16\u25b6\ufe0f und \ud83e\udd16\u25c0\ufe0f k\u00f6nnen KI-generierte Bestandteile enthalten.\n\n\ud83e\udd16\u25b6\ufe0f\n\nEntstanden im ZKI-Arbeitskreis Informationssicherheit als Erprobungsfall daf\u00fcr, wie sich Aussagen nach BSI Grundschutz++ an einem laufenden System nachpr\u00fcfbar machen lassen.\n\nDrei Skripte und ein paar Manifeste, die aus einer leeren virtuellen Maschine einen einzelnen Kubernetes-Knoten machen: geh\u00e4rtetes Betriebssystem, k3s mit verschl\u00fcsselten Secrets, cert-manager mit Let's Encrypt, ArgoCD f\u00fcr GitOps, Kyverno mit den Richtlinien der Interessengemeinschaft Betrieb von Containern, auf Wunsch Velero f\u00fcr Sicherungen.\n\nDer Unterschied zu anderen Bauk\u00e4sten liegt nicht im Umfang, sondern in der Nachpr\u00fcfbarkeit. Zu jedem Aufbau geh\u00f6ren zwei Proben: eine liest die Einstellungen, die andere versucht jeweils das, was nicht gehen soll \u2014 ein Image mit Tag statt Digest starten, aus einem fremden Namensraum an die Datenbank, den Inhalt eines Secrets im Klartext in der Datenbank finden. Bestanden ist, was scheitert. Der Unterschied zwisc",
   "maintenance": "community",
@@ -15683,7 +15683,7 @@
   ],
   "forge_path": "zki.de/ak-sec/test-goat-anwendungen/limesurvey-1",
   "landing": "https://gitlab.opencode.de/zki.de/ak-sec/test-goat-anwendungen/limesurvey-1",
-  "last_activity": "2026-12-08T18:17:40.272Z",
+  "last_activity": "2026-12-26T18:07:14.717Z",
   "license": "EUPL-1.2",
   "long_desc": "\ud83d\udee0\ufe0f\ud83d\udea7\u2753Security-Advice: Die Inhalte dieses Repositorys sind Ergebnisse und Gegenstand von Tests und Ver\u00e4nderungen. Sie k\u00f6nnen deshalb nur in diesem Sinne verwendet werden.\n\nTexte zwischen den Bot-Markern \ud83e\udd16\u25b6\ufe0f und \ud83e\udd16\u25c0\ufe0f k\u00f6nnen KI-generierte Bestandteile enthalten.\n\n\ud83e\udd16\u25b6\ufe0f\n\nEntstanden im ZKI-Arbeitskreis Informationssicherheit als Erprobungsfall daf\u00fcr, wie sich Aussagen nach BSI Grundschutz++ an einem laufenden System nachpr\u00fcfbar machen lassen.\n\nUmfragen als Demonstrationsfall: eine gew\u00f6hnliche PHP-Anwendung mit Datenbank und Dateiablage, aber mit einer Lieferkette, die man pr\u00fcfen kann. Das Image leitet sich vom gepflegten Community-Image ab und wird auf openCode gebaut, gescannt, signiert und attestiert. Davor steht das geh\u00e4rtete nginx aus dem Verzeichnis der \u00f6ffentlichen Verwaltung (container.gov.de), dahinter ein eigenes PostgreSQL-Image aus derselben Kette.\n\nDer Proxy ist ein eigener Pod und kein Sidecar: Er soll stehen bleiben, wenn die Anwendung neu startet, und er ist das St\u00fcck, das bezogen und nicht selbst gebaut wird. Er setzt Sicherheitskopfzeilen, begrenzt Gr\u00f6\u00dfe und Rate, und der Administrationsbereich ist eine eigene Stelle in der Konfiguration \u2014 wer ihn auf bestimmte Netze begren",
   "maintenance": "community",
@@ -15729,7 +15729,7 @@
   ],
   "forge_path": "govstack/kitsoft/liquio",
   "landing": "https://www.liquio.tech/",
-  "last_activity": "2026-12-21T12:37:14.161Z",
+  "last_activity": "2026-12-28T12:25:30.388Z",
   "license": "AGPL-3.0-only",
   "long_desc": "# What is Liquio?\n**Liquio** is a low-code platform for the digital transformation of public services and rapid  development of software solutions for the public sector with minimal manual coding. It is oriented  toward government and local authorities, as well as teams that develop and deploy electronic services  for citizens and businesses.\n## More about Liquio capabilities\nThe platform provides a unified technological foundation for designing, developing, launching,  and maintaining digital services. Thanks to its low-code approach, Liquio significantly reduces  the time required to create services and minimizes reliance on complex development, allowing focus  on business process logic. This is further enhanced by automation tools powered by artificial  intelligence, which assist in designing and configuring processes, increase team productivity,  and simplify development.\nLiquio is designed with the specific needs of the public sector in mind, where security, stability,  and scalability are critical. The platform supports the creation of services capable of handling high  workloads and processing sensitive data in compliance with information security requirements. Liquio's  arc",
   "maintenance": "internal",
@@ -16504,28 +16504,27 @@
    "Teffen Ellis"
   ],
   "country": "DE",
-  "desc_en": "Sovereign, self-hosted infrastructure for multilingual postal address parsing, offline geocoding, matching, and data SBOMs without cloud APIs.",
+  "desc_en": "Sovereign offline address intelligence for multilingual parsing, geocoding, record matching, and register QA with zero cloud APIs.",
   "desc_lang": "en",
-  "desc_src": "Souver\u00e4ne Open-Source-Infrastruktur f\u00fcr mehrsprachiges Adressparsing, Offline-Geokodierung, Abgleich und Daten-SBOMs ohne Cloud-Abh\u00e4ngigkeit.",
+  "desc_src": "Souver\u00e4ne Offline-Adressintelligenz f\u00fcr mehrsprachiges Parsing, Geokodierung, Datensatzabgleich und Register-QS \u2013 ohne Cloud-APIs.",
   "desc_src_lang": "de",
   "dev_status": "stable",
   "entry_url": "https://gitlab.opencode.de/sister-software/mailwoman",
   "fallback_repo": "https://gitlab.opencode.de/sister-software/mailwoman.git",
   "features": [
-   "Multilingual address parsing (22 MB model, 215+ regions, Latin & CJK)",
-   "Fully offline and air-gap ready (--network none, zero cloud egress)",
-   "Unified OGC API (Common, Features, Search, DGGS) plus drop-in HTTP compatibility for Nominatim, Photon, and libpostal clients",
-   "Runs in Node.js, containers (< 1 GB RAM), or browsers (WebAssembly SIMD)",
-   "CycloneDX 1.5 data SBOMs and automatic ODbL/license obligation guardrails",
-   "Isolated private address registers via BYOD read-only SQLite layers",
-   "Record deduplication, normalization, formatting, and ISO 19160-3 audits",
-   "Formal Lean 4 release verification on unseen held-out addresses"
+   "Unified ~22 MiB global neural parser covering 215+ regions in Latin and CJK scripts",
+   "Air-gap ready with zero cloud egress and permanent local coordinate storage",
+   "Unified OGC API (Common, Features, Search, DGGS) plus drop-in HTTP adapters for Nominatim, Photon, and libpostal",
+   "Runs in Node.js, lightweight containers (< 1 GB RAM), or web browsers (WebAssembly SIMD)",
+   "CycloneDX 1.5 data Bills of Materials and automatic data-licensing policy controls",
+   "Isolated private address registers mounted alongside open geographic data layers",
+   "Unit-preserving deduplication, postal formatting, UN/LOCODE annotations, and ISO 19160-3 register audits"
   ],
   "forge_path": "sister-software/mailwoman",
   "landing": "https://mailwoman.post",
-  "last_activity": "2026-12-21T12:40:52.800Z",
+  "last_activity": "2026-12-28T09:47:51.551Z",
   "license": "AGPL-3.0-only",
-  "long_desc": "**Live demo:** [mailwoman.post/demo](https://mailwoman.post/demo) \u00b7 **Map client (Mailwoman Earth):** [earth.mailwoman.post](https://earth.mailwoman.post) \u00b7 **Documentation:** [mailwoman.post/start](https://mailwoman.post/start)\n\n## Sovereign address infrastructure without third-party APIs\n\nPostal addresses in public services, registries, logistics, telecom, and emergency response are personal data under GDPR and national residency laws. Hosted geocoding APIs transmit those strings to external subprocessors, bill per lookup, and frequently forbid permanent coordinate storage. Mailwoman runs address parsing, geocoding, and record matching entirely inside your own boundary\u2014in air-gapped containers (`--network none`), on-premises servers, or inside the user's browser tab via WebAssembly SIMD.\n\n## Core capabilities\n\n- **Unified 22 MB global neural parser:** Extracts streets, house numbers, units, venues, PO boxes, and intersections across 215+ regions in Latin and CJK scripts\u2014no generative LLM and 92.75% non-address abstention.\n- **Lightweight offline geocoding:** Forward, reverse, and autocomplete over read-only SQLite files in under 1 GB RAM\u2014without 128 GB PostgreSQL or Elasticsearch",
+  "long_desc": "**Live demo:** [mailwoman.post/demo](https://mailwoman.post/demo) \u00b7 **Map client (Mailwoman Earth):** [earth.mailwoman.post](https://earth.mailwoman.post) \u00b7 **Documentation:** [mailwoman.post/start](https://mailwoman.post/start)\n\n## Offline address intelligence without third-party APIs\n\nMailwoman is an offline address intelligence platform for multilingual parsing, geocoding, record matching, and address-register quality assurance. Postal addresses in public services, national registers, logistics operations, telecom networks, and emergency response are personal data under GDPR and national residency laws. Hosted geocoding APIs transmit those records to external subprocessors, bill per lookup, and restrict permanent coordinate storage. Mailwoman runs inside your own servers, private cloud, air-gapped enclave, or web browser.\n\n## Value by stakeholder\n\n- **Public service providers:** Audit municipal and national registers offline against ISO 19160-3 quality rules, publish incremental GeoJSON change feeds, serve standards-compliant OGC API endpoints inside isolated networks, and document dataset licensing automatically for procurement.\n- **Logistics and operations managers:** Pull bus",
   "maintenance": "internal",
   "name": "Mailwoman",
   "platforms": [
@@ -16534,15 +16533,64 @@
    "mac",
    "windows"
   ],
-  "released": "2026-12-19",
+  "released": "2026-12-28",
   "repo": "https://github.com/sister-software/mailwoman/",
   "repo_key": "github.com/sister-software/mailwoman",
-  "short_desc": "Sovereign, self-hosted infrastructure for multilingual postal address parsing, offline geocoding, matching, and data SBOMs without cloud APIs.",
+  "short_desc": "Sovereign offline address intelligence for multilingual parsing, geocoding, record matching, and register QA with zero cloud APIs.",
   "software_type": "standalone/backend",
   "source": "DE/openCode",
   "tier": "publiccode",
   "upstream_id": 14523,
-  "version": "13.1.0"
+  "version": "14.0.1"
+ },
+ {
+  "categories": [
+   "digital-citizenship",
+   "document-management",
+   "workflow-management",
+   "collaboration",
+   "knowledge-management"
+  ],
+  "contacts": [
+   "mandari"
+  ],
+  "country": "DE",
+  "desc_en": "Open council information system: citizen portal, workspace for council groups and meeting management in one application, with OParl API.",
+  "desc_lang": "en",
+  "desc_src": "Offenes Ratsinformationssystem: B\u00fcrgerportal, Fraktions-Arbeitsbereich und Sitzungsdienst der Verwaltung in einer Anwendung, mit OParl-Schnittstelle.",
+  "desc_src_lang": "de",
+  "dev_status": "beta",
+  "entry_url": "https://gitlab.opencode.de/mandari/mandari",
+  "fallback_repo": "https://gitlab.opencode.de/mandari/mandari.git",
+  "features": [
+   "Citizen portal with search across meetings, papers and decisions",
+   "Topic subscriptions and notifications about decisions",
+   "Workspace for council groups with meeting preparation and motions",
+   "Collaborative editing of motions and tasks",
+   "Meeting management for administrations with agenda, votes and minutes",
+   "Attendance fees and audit log",
+   "Import from existing council information systems via OParl",
+   "Open data as an OParl 1.1 API per municipality"
+  ],
+  "forge_path": "mandari/mandari",
+  "landing": "https://mandari.de",
+  "last_activity": "2026-12-27T08:43:57.926Z",
+  "license": "AGPL-3.0-or-later",
+  "long_desc": "[mandari](https://mandari.de) makes council information from German municipalities accessible and covers the entire work of councils and committees. It reads meetings, papers and decisions via the [OParl](https://oparl.org) standard from existing council information systems and offers three portals in one application:\n\n**Insight** for citizens: search meetings, papers and decisions, subscribe to topics and follow decisions.\n\n**Work** for council groups: meeting preparation, motions with collaborative editing, tasks and internal group meetings with minutes.\n\n**Session** for municipal administrations: a complete council information system with meetings, papers, agendas, votes, minutes, attendance fees and audit log. Every municipality republishes its public data as an OParl API.\n\nmandari is licensed under AGPL-3.0-or-later, can be self-hosted with Docker Compose or Kubernetes and supports multiple tenants. Confidential content is encrypted with AES-256-GCM and a key per tenant. New versions are released regularly; security vulnerabilities are fixed within fixed deadlines.\n\n**Information and contact:** features and offers are described on [mandari.de](https://mandari.de) (German), que",
+  "maintenance": "internal",
+  "name": "mandari",
+  "platforms": [
+   "web"
+  ],
+  "released": "2026-12-27",
+  "repo": "https://github.com/mandariOSS/mandari",
+  "repo_key": "github.com/mandarioss/mandari",
+  "short_desc": "Open council information system: citizen portal, workspace for council groups and meeting management in one application, with OParl API.",
+  "software_type": "standalone/web",
+  "source": "DE/openCode",
+  "tier": "publiccode",
+  "upstream_id": 14127,
+  "version": "0.15.8"
  },
  {
   "categories": [
@@ -16736,7 +16784,7 @@
   ],
   "forge_path": "lgvhh/urban-data-solutions/masterportal",
   "landing": "https://www.masterportal.org",
-  "last_activity": "2026-12-21T12:27:03.583Z",
+  "last_activity": "2026-12-28T11:15:20.904Z",
   "license": "MIT",
   "long_desc": "## Konfigurierbares Geoportal mit starker Community\n\nDas Masterportal ist ein flexibler Baukasten f\u00fcr Geoportale im Web. In Hamburg kommt das Masterportal immer dann zum Einsatz,\nwenn webbasierte Kartenanwendungen ben\u00f6tigt werden \u2013 als eigenst\u00e4ndige Anwendung oder als Teil einer E-Government-L\u00f6sung.\nAuch in anderen St\u00e4dten und Kreisen wird das Masterportal eingesetzt und in einer Kooperation in Form einer\n[Implementierungspartnerschaft](https://www.masterportal.org/) von mehr als 50 Partnern aus der Verwaltung weiterentwickelt.\n\n## Funktionen\n\n- **Karten und Daten:** Darstellung von 2D- und 3D-Karten sowie Einbindung von OGC-Diensten (u. a. WMS, WMTS, WFS, OAF) und weiteren Datenquellen\n- **Themenbaum:** \u00dcbersichtliche Verwaltung und Auswahl von Kartenebenen\n- **Werkzeuge:** Suche, Objektinformationen, Zeichnen, Messen, Filtern und Drucken\n- **Konfigurierbarkeit:** Anpassung per JSON-Konfigurationsdateien ohne Programmierkenntnisse\n- **Erweiterbarkeit:** Modularer Aufbau mit Addons f\u00fcr fachspezifische Anwendungen\n- **Mehrsprachigkeit:** Oberfl\u00e4che in mehreren Sprachen verf\u00fcgbar\n\n## Open Source und offene Standards\n\nDas Masterportal ist Open-Source-Software und setzt auf offene Stan",
   "maintenance": "community",
@@ -16866,7 +16914,7 @@
   ],
   "forge_path": "lgvhh/urban-data-solutions/addons",
   "landing": "https://www.masterportal.org",
-  "last_activity": "2026-12-21T12:26:54.200Z",
+  "last_activity": "2026-12-28T10:09:36.996Z",
   "license": "MIT",
   "long_desc": " Die Masterportal Addons beinhalten spezielle Anwendungen, die individuell in die Open Source Software Masterportal per Konfiguration integriert werden k\u00f6nnen. Das Masterportal ist ein flexibler Baukasten f\u00fcr Geoportale im Web. In Hamburg kommt das Masterportal immer dann zum Einsatz, wenn webbasierte Kartenanwendungen ben\u00f6tigt werden \u2013 als eigenst\u00e4ndige Anwendung oder als Teil einer E-Government-L\u00f6sung. Auch in anderen St\u00e4dten und Kreisen wird das Masterportal eingesetzt und in einer Kooperation von mehr als 30 Partnern aus der Verwaltung weiterentwickelt. Die Masterportal Addons sind Open-Source-Software. Es ist unter der MIT-Lizenz ver\u00f6ffentlicht.\n",
   "maintenance": "community",
@@ -16903,7 +16951,7 @@
   ],
   "forge_path": "sh/digitalhub-sh/interne-projekte/matchingportal/matchingportal-cms",
   "landing": "https://portal.digitalhub.sh/",
-  "last_activity": "2026-12-17T22:25:46.688Z",
+  "last_activity": "2026-12-27T22:26:15.253Z",
   "license": "MIT",
   "long_desc": "Das Matchingportal \n",
   "maintenance": "community",
@@ -16945,7 +16993,7 @@
   ],
   "forge_path": "sh/digitalhub-sh/interne-projekte/matchingportal/matchingportal-frontend",
   "landing": "https://portal.digitalhub.sh",
-  "last_activity": "2026-12-21T04:05:30.517Z",
+  "last_activity": "2026-12-24T04:05:59.353Z",
   "license": "EUPL-1.2",
   "long_desc": "Eine sehr lange Beschreibung dieser Software, auch auf mehrere Zeilen aufgeteilt. Sie sollten beschreiben, worum es bei der Software geht und warum man sie ben\u00f6tigt. Hier k\u00f6nnten potenziell sehr viele Zeichen Text enthalten sein. Sie muss zwischen 500 und 10000 Zeichen lang sein.\n",
   "maintenance": "community",
@@ -17333,7 +17381,7 @@
    "Nachrichten \u00fcber Meshtastic lesen und schreiben"
   ],
   "forge_path": "afuest-amt-hohe-elbgeest/meshtastic/meshchat",
-  "last_activity": "2026-12-17T07:29:58.918Z",
+  "last_activity": "2026-12-23T11:17:01.789Z",
   "license": "MIT",
   "long_desc": "MeshChat ist eine Progressive Web App (PWA), die es erm\u00f6glicht, \u00fcber einen angeschlossenen Meshtastic-Knoten zu chatten. Sie ist gedacht f\u00fcr den Einsatz in Krisensituationen, in denen herk\u00f6mmliche Kommunikationsmittel ausfallen. Die Nodes sollten \u00fcber MeshOps konfiguriert werden, um die Kommunikation mit der vorgegebenen Struktur zu erm\u00f6glichen. Der Einsatz ist gedacht in Feuerwehrger\u00e4teh\u00e4usern und Notfallinfopunkten (Leuchtt\u00fcrmen).",
   "maintenance": "internal",
@@ -17373,7 +17421,7 @@
    "Pro Node werden auf der Karte und in der Liste folgende Informationen angezeigt: Langname, Kurzname und Akku-Stand"
   ],
   "forge_path": "afuest-amt-hohe-elbgeest/meshtastic/meshmap",
-  "last_activity": "2026-12-17T11:33:41.606Z",
+  "last_activity": "2026-12-23T12:28:49.527Z",
   "license": "MIT",
   "long_desc": "MeshMap ist ein Dashboard mit Karte f\u00fcr die Meshtastic-Infrastruktur, das auch auf einem Kiosk-Monitor angezeigt werden kann. Es werden die Favoriten auf einer OpenStreetMap-Karte an der ausgelesenen Position angezeigt. Mittels Traceroute k\u00f6nnen die Netzwerkpfade visualisiert werden.",
   "maintenance": "internal",
@@ -17744,7 +17792,7 @@
    "Member self-service and online application"
   ],
   "forge_path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/mitgliederverwaltung",
-  "last_activity": "2026-12-21T01:07:35.516Z",
+  "last_activity": "2026-12-23T01:08:15.732Z",
   "license": "AGPL-3.0-only",
   "long_desc": "**Mila** is a free and open-source membership management tool designed for the real needs of clubs and associations. Instead of feature overload or expensive licences, Mila focuses on usability, accessibility and GDPR compliance. Clubs manage their member data, keep track of membership fees and payment status, and adapt the collected data fields, roles and permissions to their own structure. The application is self-hosting friendly, multilingual (German and English) and supports single sign-on via OIDC as well as member self-service and online membership applications.\n",
   "maintenance": "internal",
@@ -18192,7 +18240,7 @@
   ],
   "forge_path": "landeshauptstadt-muenchen/mucgpt",
   "landing": "https://it-at-m.github.io/mucgpt/",
-  "last_activity": "2026-12-18T22:53:55.784Z",
+  "last_activity": "2026-12-27T22:56:01.345Z",
   "license": "MIT",
   "long_desc": "# MUCGPT 2.0 - Assistants first\n\nMUCGPT is an assistant platform for public administration. The core product object is the assistant: a reusable, workflow-specific chat setup with its own instructions, behavior, optional tools, and sharing scope. Chat is the execution surface; assistants provide structure so recurring work becomes faster and more reliable.\n\nThe chat supports system instructions and adjustable temperature. History is stored locally in the browser (IndexedDB). Output formats include Markdown, HTML, embedded Mermaid diagrams, and LaTeX (`$$ ... $$`).\n\nUsers can create assistants for their own work and share them with teams or departments when useful beyond a private workflow. Ownership, scope, and configuration are transparent to support trust and control.\n\nTools are extensible. Examples include summarizing long texts, brainstorming as mind maps, and an easy-language mode for simpler text. These are illustrative\u2014the platform is designed for extension.",
   "maintenance": "internal",
@@ -18398,7 +18446,7 @@
   ],
   "forge_path": "nebu/nebu-server",
   "landing": "https://nebuchat.eu",
-  "last_activity": "2026-12-16T08:01:45.468Z",
+  "last_activity": "2026-12-25T20:28:13.510Z",
   "license": "Apache-2.0",
   "long_desc": "Nebu (named after the Nebuchadnezzar, the ship of the free from The Matrix) is an enterprise chat server that implements the Matrix Client-Server API. Standard Matrix clients (Element, Cinny, FluffyChat and others) work out of the box without any modifications.\n\nNebu is built for organizations that require full data sovereignty: on-premise deployment, no vendor lock-in, no telemetry, and no federation overhead.\n\n**Architecture:** Two runtime components - a single Elixir/OTP application (Matrix API, media gateway and Admin UI as the module namespaces Nebu.Matrix/Media/Admin; Room GenServers via Horde, Session Manager via ETS, Presence, Event Dispatcher) and PostgreSQL as an append-only event log. No Go, no Redis, no NATS, no Kafka.\n\n**Security and Compliance:** Authentication exclusively through the organisation's own OIDC provider (Keycloak, Azure AD, Google Workspace, Dex), no password management of its own, Ed25519 message signatures for authenticity and non-repudiation, audit logging, legal export, and four-eyes principle for privileged access.\n\n**OAuth 2.0 (Matrix v1.15):** Optionally Nebu acts as an OAuth 2.0 authorization server (broker model) in front of the OIDC provider. C",
   "maintenance": "internal",
@@ -18512,7 +18560,7 @@
    "Semantic Release"
   ],
   "forge_path": "fitko/matrix-g2x/neo-rust-sdk",
-  "last_activity": "2026-12-21T06:02:41.994Z",
+  "last_activity": "2026-12-28T06:08:38.451Z",
   "license": "EUPL-1.2",
   "long_desc": "A template for software artifacts repositories that are part of the Matrix-based G2X communication infrastructure pilot \"Neo\".\nIt includes platform agnostic tooling, CI/CD workflows and documentation for managing software assets and deliverable artifacts.\n",
   "maintenance": "contract",
@@ -18709,7 +18757,7 @@
    "Integration with Indico for meeting creation"
   ],
   "forge_path": "cern/newdle",
-  "last_activity": "2026-12-21T03:13:29.666Z",
+  "last_activity": "2026-12-28T03:13:50.374Z",
   "license": "MIT",
   "long_desc": "newdle is a web-based tool that streamlines the process of finding the best date and time for a meeting or event, replacing the back and forth of emails and private messages that scheduling usually involves.\n\nOrganizers propose a set of candidate slots and share a link with participants, who mark the times that work for them. newdle can fetch free-busy information directly from Exchange servers, helping both organizers and participants see availability at a glance, with support for further calendar providers planned. Once a final slot is chosen, newdle is designed to let organizers create the corresponding event directly in Indico.\n\nnewdle is developed by the same team behind Indico at CERN, as part of the MALT project, and is released under the MIT license.\n",
   "maintenance": "internal",
@@ -18756,7 +18804,7 @@
   ],
   "forge_path": "oc000175963762/news",
   "landing": "https://www.wi.fit.fraunhofer.de/de/projekte/industrieprojekte/NEWS-Natural-digital-Ecosystem-for-Water-Savings.html",
-  "last_activity": "2026-11-13T13:55:20.071Z",
+  "last_activity": "2026-12-23T05:23:27.785Z",
   "license": "AGPL-3.0-only",
   "long_desc": "NEWS FLOW helps municipalities irrigate urban trees and green spaces according to actual demand while saving water and making operational decisions transparent. Connected soil-moisture sensors at around 200 locations combine with environmental, weather and plant data to provide an up-to-date picture of water availability. The web application analyses these data, generates irrigation recommendations and supports both planning and digitally assisted execution of irrigation operations. Artificial-intelligence and machine-learning methods are planned to add predictive forecasts. Fraunhofer FIT has been developing NEWS FLOW since early 2025 on behalf of the City of Frankfurt am Main, together with its Parks Department and Palmengarten.\n",
   "maintenance": "internal",
@@ -19410,6 +19458,45 @@
  },
  {
   "categories": [
+   "data-visualization",
+   "open-data",
+   "content-management"
+  ],
+  "country": "DE",
+  "desc_lang": "de",
+  "desc_src": "Portal, das Anwendungen (Apps, Webseiten, Visualisierungen) auf Basis offener Verwaltungsdaten pr\u00e4sentiert und filterbar macht.",
+  "desc_src_lang": "de",
+  "dev_status": "beta",
+  "entry_url": "https://gitlab.opencode.de/tud-wi/open-data-app-portal-dresden",
+  "fallback_repo": "https://gitlab.opencode.de/tud-wi/open-data-app-portal-dresden.git",
+  "features": [
+   "\u00dcbersichtsseite aller Anwendungen mit Volltextsuche",
+   "Filterung nach Status (Prototyp, lauff\u00e4hig, laufend, veraltet)",
+   "Filterung nach Schlagw\u00f6rtern (Tags)",
+   "Detailseiten pro Anwendung mit Beschreibung und Kontakt",
+   "Redaktionelle Pflege \u00fcber Decap CMS",
+   "Statische Auslieferung ohne Datenbank (Static Site Generation)"
+  ],
+  "forge_path": "tud-wi/open-data-app-portal-dresden",
+  "last_activity": "2026-12-23T09:45:05.152Z",
+  "license": "EUPL-1.2",
+  "long_desc": "Das ODAP (Open Data App Portal) pr\u00e4sentiert Anwendungen \u2013 Apps,\nWebseiten und Visualisierungen \u2013, die auf Basis offener Datens\u00e4tze\nentstanden sind. Nutzerinnen und Nutzer k\u00f6nnen die Anwendungen \u00fcber eine\n\u00dcbersichtsseite erkunden, per Volltextsuche finden, nach Status filtern\n(Prototyp, lauff\u00e4hige Anwendung, laufendes Projekt, veraltete Anwendung)\nund \u00fcber Schlagw\u00f6rter eingrenzen. Jede Anwendung besitzt eine\nDetailseite mit Beschreibung, Status, Schlagw\u00f6rtern und Kontaktangaben.\n\nDie Inhalte werden \u00fcber eine integrierte, Git-basierte\nVerwaltungsoberfl\u00e4che (Decap CMS) gepflegt und k\u00f6nnen so ohne\nProgrammierkenntnisse aktualisiert werden.\n\nDas Projekt ist ein **Prototyp** und nicht f\u00fcr den Produktivbetrieb\nausgelegt. Es ist f\u00fcr den lokalen Betrieb konzipiert; f\u00fcr den\nWebbetrieb wird eine statische Auslieferung (z. B. \u00fcber eine\nBuild-Pipeline einer Git-Instanz) empfohlen.\n",
+  "maintenance": "none",
+  "name": "Open-Data-App-Portal-Dresden",
+  "platforms": [
+   "web"
+  ],
+  "repo": "https://gitlab.opencode.de/tud-wi/open-data-app-portal-dresden.git",
+  "repo_key": "gitlab.opencode.de/tud-wi/open-data-app-portal-dresden",
+  "short_desc": "Portal, das Anwendungen (Apps, Webseiten, Visualisierungen) auf Basis offener Verwaltungsdaten pr\u00e4sentiert und filterbar macht.",
+  "software_type": "standalone/web",
+  "source": "DE/openCode",
+  "tier": "publiccode",
+  "upstream_id": 15733,
+  "version": "1.0.0"
+ },
+ {
+  "categories": [
    "data-analytics",
    "data-visualization",
    "geographic-information-systems"
@@ -19466,15 +19553,15 @@
   "features": [
    "Mobile app for compartments, notes, and open requests",
    "Event-sourced Laravel API with MQTT and admin panel",
-   "Raspberry Pi client for MQTT and Modbus RTU",
-   "KiCad hardware designs and a hardware-free simulator",
+   "Raspberry Pi client for MQTT and RS485 lock panels",
+   "3D models for the cabinet and a hardware-free simulator",
    "Documentation, ADRs, and a live OpenAPI contract"
   ],
   "forge_path": "OC000075481431/open-locker",
   "landing": "https://open-locker.org",
-  "last_activity": "2026-12-19T12:13:46.995Z",
+  "last_activity": "2026-12-28T12:14:03.182Z",
   "license": "AGPL-3.0-only",
-  "long_desc": "Open-Locker is an open IoT platform for lockers that helps municipalities, organizations, and communities lend, store, and share physical items securely. The monorepo includes cloud services (a Laravel API with an admin panel), a React Native mobile app, an on-site MQTT-to-Modbus controller for Raspberry Pi, documentation, a public website, and hardware reference designs.\nPeople discover accessible compartments, maintain content notes, and request opens. The backend authorizes operations, records them with event sourcing, and sends hardware commands over MQTT. Only the locker-client on site speaks Modbus RTU to relay boards. Live door state and note updates reach the app through Laravel Reverb.\nThe project started in Hameln-Pyrmont county for lending equipment such as laptops and VR headsets and continues in a smart-city context. Goals include affordable access to resources, retrofitting existing cabinets, self-hosting, and open interfaces without vendor lock-in, aligned with Public Money, Public Code.\n",
+  "long_desc": "Open-Locker is an open IoT platform for lockers that helps municipalities, organizations, and communities lend, store, and share physical items securely. The monorepo includes cloud services (a Laravel API with an admin panel), a React Native mobile app, an on-site MQTT-to-RS485 controller for Raspberry Pi, documentation, a public website, and 3D models for the cabinet.\nPeople discover accessible compartments, maintain content notes, and request opens. The backend authorizes operations, records them with event sourcing, and sends hardware commands over MQTT. Only the locker-client on site, or the ESP32 firmware on bench builds, talks to the RS485 lock panels. Live door state and note updates reach the app through Laravel Reverb.\nThe project started in Hameln-Pyrmont county for lending equipment such as laptops and VR headsets and continues in a smart-city context. Goals include affordable access to resources, retrofitting existing cabinets, self-hosting, and open interfaces without vendor lock-in, aligned with Public Money, Public Code.\n",
   "maintenance": "community",
   "name": "Open-Locker",
   "platforms": [
@@ -19559,7 +19646,7 @@
   "desc_lang": "de",
   "desc_src": "Offene Fachanwendung f\u00fcr Kommunen: 28 Fachgebiete als Rezepte aus 65 Bausteinen auf einer Plattform, eigene ohne Programmieren.",
   "desc_src_lang": "de",
-  "dev_status": "stable",
+  "dev_status": "beta",
   "entry_url": "https://gitlab.opencode.de/openamtsverwalter/OpenAmtsverwalter",
   "fallback_repo": "https://gitlab.opencode.de/openamtsverwalter/OpenAmtsverwalter.git",
   "features": [
@@ -19574,7 +19661,7 @@
   ],
   "forge_path": "openamtsverwalter/OpenAmtsverwalter",
   "landing": "https://www.openamtsverwalter.de",
-  "last_activity": "2026-12-16T08:26:32.493Z",
+  "last_activity": "2026-12-23T08:52:25.067Z",
   "license": "EUPL-1.2",
   "long_desc": "OpenAmtsverWalter, kurz Walter, ist eine Plattform f\u00fcr kommunale Fachaufgaben. Jedes Fachgebiet ist ein Rezept aus Bausteinen, das die Kommune im Katalog ankreuzt und je Fachgebiet zusammenstellt. Alle Fachgebiete teilen sich eine Datenbasis mit Benutzern, Rechten, Objekten, Personen, Fristen und Kalender. Funktionsmodule wie Bescheide, Vorlagen und Schreiben, E-Akte, Poststelle, Wissensdatenbank, Walter Messenger oder Datenschutz und Arbeitsschutz stehen allen Fachgebieten zur Verf\u00fcgung. In einem gemeinsamen Editor stellt die Kommune Seiten, Pl\u00e4ne, Druckbl\u00e4tter, Regeln und Men\u00fcs selbst zusammen und baut Online-Formulare f\u00fcr Antr\u00e4ge. Eigene Fachgebiete entstehen als signiertes Rezept ohne Programmieren. Walter l\u00e4uft im Browser, wird von der Verwaltung selbst unter Windows oder Linux oder bei einem Dienstleister betrieben und speichert alle Daten im eigenen Haus.",
   "maintenance": "internal",
@@ -19845,7 +19932,7 @@
    "Accessibility"
   ],
   "forge_path": "openculturas/openculturas-distribution",
-  "last_activity": "2026-12-21T09:09:49.618Z",
+  "last_activity": "2026-12-28T12:30:42.518Z",
   "license": "GPL-2.0-or-later",
   "long_desc": "## Cultural event platform with event calendar, profiles, magazine\n\nWeb-based content management platform software, ready for editorial and/or user-generated content such as: personal/group profiles, event locations, points of interest, reusable event descriptions, event dates (repeating dates possible), FAQ, magazine articles.\n\nTagging in many dimensions: common focus tags, per-type categorization, magazine columns, accessibility, trigger warnings etc. Content creation components like reusable media assets (images, video, audio, embeddable remote media, downloadable documents), galleries, press quotes, custom teaser sections, automatic teaser placement for interlinked content.\n\nMultilingual, with publication workflows, WCAG compliant, cookie consent management, search engine optimized. Logged in users can manage personal bookmarks, publish recommendations and write comments to commentable content.\n\nGovernance: Site owners and proven agencies decide jointly on further development as members of OpenCulturas e. V. (non-profit association), open for everyone interested! Budgets for new features and sustainable mainenance are welcome. Full-service offers including hosting and individua",
   "maintenance": "community",
@@ -19853,7 +19940,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-20",
+  "released": "2026-12-24",
   "repo": "https://github.com/openculturas/openculturas-distribution.git",
   "repo_key": "github.com/openculturas/openculturas-distribution",
   "short_desc": "Cultural event platform with event calendar, profiles, magazine",
@@ -19867,7 +19954,48 @@
    "Ostfriesische Landschaft: kultino.de",
    "CMS Garden: cms-garden.org"
   ],
-  "version": "3.1.14"
+  "version": "3.1.15"
+ },
+ {
+  "categories": [
+   "data-visualization",
+   "open-data",
+   "content-management"
+  ],
+  "country": "DE",
+  "desc_lang": "de",
+  "desc_src": "Kuratiertes, redaktionell gepflegtes Verzeichnis von Open-Data-Anwendungen mit Angabe von Datenquelle, API, Lizenz und Repository pro App.",
+  "desc_src_lang": "de",
+  "dev_status": "beta",
+  "entry_url": "https://gitlab.opencode.de/tud-wi/opendataappportal",
+  "fallback_repo": "https://gitlab.opencode.de/tud-wi/opendataappportal.git",
+  "features": [
+   "\u00d6ffentliches App-Verzeichnis mit \u00dcbersichts-, Detail- und Filterseiten",
+   "Redaktionelle Pflege von Apps, Kategorien, Tags und Medien \u00fcber Payload CMS",
+   "Gezielte Cache-Invalidierung im Frontend via Revalidate-Webhook",
+   "Vollst\u00e4ndiger Betrieb per Docker Compose (MongoDB, CMS, Frontend)",
+   "Optionaler Caddy-Proxy mit automatischen Let's-Encrypt-Zertifikaten (HTTPS)",
+   "Idempotenter Seed mit Beispiel-Apps und globalen Inhalten",
+   "Deploy-Skript mit IP-/Domain-Erkennung, Health-Checks und Migrationen",
+   "Backup- und Restore-Routine f\u00fcr Datenbank und Medien"
+  ],
+  "forge_path": "tud-wi/opendataappportal",
+  "last_activity": "2026-12-27T14:53:25.899Z",
+  "license": "EUPL-1.2",
+  "long_desc": "Das Open Data App Portal ist ein kuratiertes, redaktionell gepflegtes\nVerzeichnis von Open-Data-Anwendungen. B\u00fcrgerinnen und B\u00fcrger finden hier\nkonkrete Apps auf Basis offener Daten; Entwicklerinnen und Entwickler\nsehen zu jeder App die zugrunde liegende Datenquelle, API, Lizenz und das\nRepository.\n\nDie Anwendung besteht aus zwei Services plus Datenbank: einem\n\u00f6ffentlichen Frontend auf Basis von Next.js 15 (App Router) sowie einer\nPayload CMS v3 f\u00fcr Apps, Kategorien, Tags, Medien und globale Inhalte,\ndie ihre Daten in einer MongoDB 7 speichert. Das Frontend liest alle\nInhalte \u00fcber die REST-API des CMS. \u00c4nderungen im CMS l\u00f6sen \u00fcber einen\nafterChange-Hook eine gezielte Cache-Invalidierung im Frontend aus\n(On-Demand-Revalidation \u00fcber Cache-Tags).\n\nDer komplette Stack l\u00e4uft per Docker Compose \u2013 lokal oder auf einem\neigenen Linux-Server. Zwei Betriebsarten werden unterst\u00fctzt: Zugriff\n\u00fcber die Server-IP (HTTP) oder \u00fcber eigene Domains mit automatischem\nHTTPS via mitgeliefertem Caddy-Proxy. Ein idempotenter Seed importiert\nBeispiel-Apps (Dresdner Open-Data-Anwendungen) sowie globale Inhalte.\n\n**Hinweis:** Es handelt sich um einen **Prototypen**. Er dient der\nDemonstration des Konzepts und",
+  "maintenance": "none",
+  "name": "OpenDataAppPortal",
+  "platforms": [
+   "web"
+  ],
+  "repo": "https://gitlab.opencode.de/tud-wi/opendataappportal.git",
+  "repo_key": "gitlab.opencode.de/tud-wi/opendataappportal",
+  "short_desc": "Kuratiertes, redaktionell gepflegtes Verzeichnis von Open-Data-Anwendungen mit Angabe von Datenquelle, API, Lizenz und Repository pro App.",
+  "software_type": "standalone/web",
+  "source": "DE/openCode",
+  "tier": "publiccode",
+  "upstream_id": 15616,
+  "version": "1.0.0"
  },
  {
   "categories": [
@@ -19953,7 +20081,7 @@
    "communication"
   ],
   "forge_path": "bmi/opendesk/deployment/opendesk",
-  "last_activity": "2026-12-21T13:56:37.936Z",
+  "last_activity": "2026-12-28T09:34:51.281Z",
   "license": "Apache-2.0",
   "long_desc": "openDesk is the adaptable office and collaboration suite specifically developed to meet the needs of the public administration.\n\nFocusing on data sovereignty, security, and seamless collaboration, openDesk provides all the familiar tools required for day-to-day administrative work. It brings together all essential office applications under a single, user-friendly interface.\n\nopenDesk is the evolution of the \u201cSovereign Workplace,\u201d an initiative by the Federal Ministry of the Interior. With openDesk, the public administration gains greater control over its digital tools and can respond more flexibly to changing requirements. Federal, state, and local authorities receive a comprehensive office solution that works independently of specific providers, in any browser, and on all devices.\n",
   "maintenance": "contract",
@@ -21010,7 +21138,7 @@
    "Project status reports"
   ],
   "forge_path": "bmi/opendesk/component-code/project-management/openproject/openproject",
-  "last_activity": "2026-12-20T01:11:05.149Z",
+  "last_activity": "2026-12-27T02:34:42.156Z",
   "license": "GPL-3.0-or-later",
   "long_desc": "\nOpenProject is a web-based project management solution specifically tailored to the needs of public administration. It supports project planning, task management, Agile workflows, time tracking, and project portfolio management.\nThe software can be deployed on an organization\u2019s own infrastructure, ensuring that users retain full control over their data and systems.\nAdditionally, the manufacturer offers hosting in a data center within the European Union in their [Enterprise Cloud](https://www.openproject.org/enterprise-edition/), which complies with the General Data Protection Regulation (GDPR).\nOpenProject complies with the requirements of the [BSI IT-Grundschutz](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/it-grundschutz_node.html) and is continuously tested against the WCAG 2.1 guidelines, as demonstrated in the [audit report](https://gitlab.opencode.de/bmi/opendesk/info/-/blob/main/24.03/Barrierefreiheit/Barrierefreiheitsbericht%20-%20Komponente%20Projekte.pdf).\nOpenProject is fully compatible with the [German Administrative Cloud Strategy (DVS)](https://www.cio.bund.de/Webs/CIO/DE/digitale-loesungen/digitale-souv",
   "maintenance": "internal",
@@ -21018,7 +21146,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-09",
+  "released": "2026-12-21",
   "repo": "https://github.com/opf/openproject",
   "repo_key": "github.com/opf/openproject",
   "repo_owner": "OpenProject GmbH",
@@ -21043,7 +21171,7 @@
    "ZenDiS GmbH",
    "..."
   ],
-  "version": "18.0.2"
+  "version": "18.0.3"
  },
  {
   "categories": [
@@ -21065,7 +21193,7 @@
    "Anonymization"
   ],
   "forge_path": "openredact/open-redact",
-  "last_activity": "2026-12-19T00:00:09.622Z",
+  "last_activity": "2026-12-22T10:46:56.964Z",
   "license": "AGPL-3.0-or-later",
   "long_desc": "OpenRedact provides a comprehensive, user-friendly interface for semi-automatic anonymization of German documents.\nOpenRedact (formerly LibreRedact) builds on the original OpenRedact, a Prototype Fund project funded by the former Federal Ministry of Education and Research. Source metadata in the OpenRedact repository identifies earlier authorship and development by Jonas Langhabel and PD \u2013 Berater der \u00f6ffentlichen Hand GmbH, with repository ownership metadata pointing to the BMFTR Datenlabor (datenlabor@bmftr.bund.de).\nThe following features are available:\n### Welcome & Compliance Popup\n- When you open OpenRedact for the first time, you'll see a friendly popup that welcomes you and gives you a quick intro. - Here you\u2019ll be reminded to take responsibility for your own redaction choices\u2014just a gentle nudge to stay mindful. - We\u2019ll walk you through the main use cases, like IFG requests, keeping documents longer, or reusing data for something new. - You\u2019ll also get a heads-up: images inside your documents aren\u2019t detected or redacted, so keep an eye out for those.\n<img src=\"docs/screenshot\\_start.png\" alt=\"Welcome screen of the app\" width=\"75%\">\n### Document Upload & Processing\n- Here y",
   "maintenance": "internal",
@@ -21414,7 +21542,7 @@
   ],
   "forge_path": "kielregion-gmbh/quartiersentwicklung/os-ubem-kielregion",
   "landing": "https://www.kielregion.de/zukunftsregion/smarterleben/quartiersentwicklung/#digitalestool",
-  "last_activity": "2026-12-11T00:32:14.035Z",
+  "last_activity": "2026-12-26T08:46:12.556Z",
   "license": "EUPL-1.2",
   "long_desc": "The aim of the Open Source Urban Building Energy Model (OS UBEM) for the KielRegion area is to provide an open data service for building-specific, hourly simulation of heating and cooling demand and for analyzing possible demand scenarios for building stocks of entire municipalities in the KielRegion area via a regional data platform of KielRegion. This is intended to provide municipal employees with an additional, data-based decision-making basis for future updates to municipal heating planning and for energy-efficient district planning and renovation. see more https://www.kielregion.de/zukunftsregion/smarterleben/quartiersentwicklung/#digitalestool",
   "maintenance": "internal",
@@ -21672,7 +21800,7 @@
    "XPlanDokumenteAPI: REST-Schnittstelle f\u00fcr die Dokumentverwaltung"
   ],
   "forge_path": "diplanung/ozgxplanung",
-  "last_activity": "2026-12-21T01:33:45.680Z",
+  "last_activity": "2026-12-21T16:52:28.497Z",
   "license": "AGPL-3.0",
   "long_desc": "Die Anwendung dient der Abbildung der Bauleit- und der Landschaftsplanung und basiert auf den Standards des \nOpen Geospatial Consortium, der INSPIRE Richtlinie und insbesondere dem Standard XPlanung zur Abbildung des \ndeutschen Planungsrechts durch ein GML-Anwendungsschema. Die Anwendung enth\u00e4lt Komponenten zur Validierung,\nVerwaltung und Bereitstellung von Daten basierend auf XPlanGML. Es werden Bebauungspl\u00e4ne,\nFl\u00e4chennutzungspl\u00e4ne, Landschaftspl\u00e4ne und Raumordnungspl\u00e4ne in den XPlanGML-Versionen 4.0, 4.1, 5.0, 5.1,\n5.2, 5.3, 5.4, 6.0 und 6.1 unterst\u00fctzt. F\u00fcr die Transformation des Fachdatenschemas XPlanGML in das INSPIRE PLU\n(Planned Land Use) Schema stehen ebenfalls Komponenten bereit.",
   "maintenance": "internal",
@@ -21723,7 +21851,7 @@
   ],
   "forge_path": "OC000028072444/p2d2",
   "landing": "https://www.data-dna.eu",
-  "last_activity": "2026-12-18T13:11:39.665Z",
+  "last_activity": "2026-12-26T11:41:32.255Z",
   "license": "EUPL-1.2",
   "long_desc": "**p2d2** (Public-Public Data-DNA) is a modern spatial data infrastructure (SDI) \nthat connects open administrative data with citizen-contributed data. The project \naims to synchronize open government data with OpenStreetMap, WikiData, and other \npublic data platforms.\n\nThe application is built on AstroJS and integrates OpenLayers for map visualization \nand PostGIS for geodata management. It enables the collection, quality assurance, \nand provision of geodata by the public in collaboration with government agencies.\n\nTechnical foundation:\n- Frontend: AstroJS, TypeScript, OpenLayers\n- Backend: PostgreSQL/PostGIS\n- SDI components: Mapserver, Mapproxy, Mapnik\n- Deployment: Proxmox-based infrastructure\n",
   "maintenance": "internal",
@@ -21773,7 +21901,7 @@
   ],
   "forge_path": "unbox-cologne/p2d2/p2d2-mirror",
   "landing": "https://www.data-dna.eu",
-  "last_activity": "2026-12-18T13:11:36.084Z",
+  "last_activity": "2026-12-26T11:41:30.195Z",
   "license": "EUPL-1.2",
   "long_desc": "**p2d2** (Public-Public Data-DNA) is a modern spatial data infrastructure (SDI) \nthat connects open administrative data with citizen-contributed data. The project \naims to synchronize open government data with OpenStreetMap, WikiData, and other \npublic data platforms.\n\nThe application is built on AstroJS and integrates OpenLayers for map visualization \nand PostGIS for geodata management. It enables the collection, quality assurance, \nand provision of geodata by the public in collaboration with government agencies.\n\nTechnical foundation:\n- Frontend: AstroJS, TypeScript, OpenLayers\n- Backend: PostgreSQL/PostGIS\n- SDI components: Mapserver, Mapproxy, Mapnik\n- Deployment: Proxmox-based infrastructure\n",
   "maintenance": "internal",
@@ -22623,7 +22751,7 @@
   ],
   "forge_path": "fitko/pvog/produkt/backoffice",
   "landing": "https://produktportal.pvog.fitko.de/",
-  "last_activity": "2026-12-20T16:34:06.016Z",
+  "last_activity": "2026-12-28T12:17:59.370Z",
   "license": "EUPL-1.2",
   "long_desc": "This single-page application serves as a back office for managing and configuring backend systems via REST APIs. It supports users in maintaining configuration data, viewing informational data, controlling import and export processes, and searching and checking the data inventory. The application combines central functions for operational maintenance and quick orientation within PVOG.\n",
   "maintenance": "internal",
@@ -22664,7 +22792,7 @@
   ],
   "forge_path": "fitko/pvog/produkt/bereitstelldienst",
   "landing": "https://produktportal.pvog.fitko.de/docs/bereitstelldienst/ueberblick/",
-  "last_activity": "2026-12-21T13:54:39.933Z",
+  "last_activity": "2026-12-28T12:19:50.215Z",
   "license": "EUPL-1.2",
   "long_desc": "Der Bereitstelldienst ist eine zentrale Komponente des Online Gateways  des Portalverbundes. Er erh\u00e4lt die durch den Sammlerdienst von  unterschiedlichen Redaktionssystemen gesammelten Daten und stellt diese  zentral zum Abruf bereit. Der Bereitstelldienst bietet eine  inkrementelle Schnittstelle, \u00fcber die die Abnehmer den  Gesamtdatenbestand als auch relevante aktuelle \u00c4nderungen abrufen  k\u00f6nnen.\nDer Bereitstelldienst ist eine auf Spring Boot basierende Java-Anwendung. Zur Datenhaltung wird eine relationale Datenbank (PostgreSQL) verwendet.\n",
   "maintenance": "internal",
@@ -22704,7 +22832,7 @@
    "Configurable connection timeouts"
   ],
   "forge_path": "fitko/pvog/produkt/bibliotheken/pv-antivirus",
-  "last_activity": "2026-12-18T07:18:50.689Z",
+  "last_activity": "2026-12-23T06:02:47.774Z",
   "license": "EUPL-1.2",
   "long_desc": "Java library for ICAP-based antivirus scanner integration. Provides APIs for scanning files and streams with configurable timeouts and detailed DEBUG logging for diagnostics. Distributed as Maven dependency. Requires Java 25.\n",
   "maintenance": "internal",
@@ -22741,7 +22869,7 @@
   "entry_url": "https://gitlab.opencode.de/fitko/pvog/produkt/bibliotheken/pv-external-downloader",
   "fallback_repo": "https://gitlab.opencode.de/fitko/pvog/produkt/bibliotheken/pv-external-downloader.git",
   "forge_path": "fitko/pvog/produkt/bibliotheken/pv-external-downloader",
-  "last_activity": "2026-12-18T07:18:45.388Z",
+  "last_activity": "2026-12-28T10:19:37.485Z",
   "license": "EUPL-1.2",
   "long_desc": "This software library is a component of the Portalverbund Online Gateway (PVOG), which is used by several other projects within the PVOG. The PVOG is the central digital infrastructure in Germany that facilitates access to online public administration services. It links the administrative portals and editorial systems of the federal and state governments. The PVOG provides access to data from all state editorial systems, as well as data from the federal editorial system, enabling citizens nationwide to access all online administrative services.\n",
   "maintenance": "internal",
@@ -22784,7 +22912,7 @@
    "Uses the Java annotations from the PVOG pv_schema_annotation library to flag some fields of those XZuFi classes."
   ],
   "forge_path": "fitko/pvog/produkt/bibliotheken/pv-schema",
-  "last_activity": "2026-12-15T10:08:32.854Z",
+  "last_activity": "2026-12-28T10:19:14.137Z",
   "license": "EUPL-1.2",
   "long_desc": "This software library is a component of the Portalverbund Online Gateway (PVOG), which is used by several other projects within the PVOG. The PVOG is the central digital infrastructure in Germany that facilitates access to online public administration services. It links the administrative portals and editorial systems of the federal and state governments. The PVOG provides access to data from all state editorial systems, as well as data from the federal editorial system, enabling citizens nationwide to access all online administrative services.\n",
   "maintenance": "internal",
@@ -22792,7 +22920,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-15",
+  "released": "2026-12-23",
   "repo": "https://gitlab.opencode.de/fitko/pvog/pv_schema",
   "repo_key": "gitlab.opencode.de/fitko/pvog/pv_schema",
   "short_desc": "Basic Library in the Portalverbund Online-Gateway (PVOG) for processing XML files in the XZuFi format.",
@@ -22800,7 +22928,7 @@
   "source": "DE/openCode",
   "tier": "publiccode",
   "upstream_id": 10465,
-  "version": "15.5.14"
+  "version": "15.5.15"
  },
  {
   "categories": [
@@ -22824,7 +22952,7 @@
    "A Java Annotation for fields in files in the XZuFi format that may contain HTML tags."
   ],
   "forge_path": "fitko/pvog/produkt/bibliotheken/pv-schema-annotation",
-  "last_activity": "2026-12-15T09:47:01.230Z",
+  "last_activity": "2026-12-28T10:19:02.169Z",
   "license": "EUPL-1.2",
   "long_desc": "This software library is a component of the Portalverbund Online Gateway (PVOG), which is used by several other projects within the PVOG. The PVOG is the central digital infrastructure in Germany that facilitates access to online public administration services. It links the administrative portals and editorial systems of the federal and state governments. The PVOG provides access to data from all state editorial systems, as well as data from the federal editorial system, enabling citizens nationwide to access all online administrative services.\n",
   "maintenance": "internal",
@@ -22832,7 +22960,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-15",
+  "released": "2026-12-23",
   "repo": "https://gitlab.opencode.de/fitko/pvog/bibliotheken/pv-schema-annotation",
   "repo_key": "gitlab.opencode.de/fitko/pvog/bibliotheken/pv-schema-annotation",
   "short_desc": "Basic library in the Portalverbund Online-Gateway (PVOG) for processing XML files in the XZuFi format.",
@@ -22840,7 +22968,7 @@
   "source": "DE/openCode",
   "tier": "publiccode",
   "upstream_id": 10466,
-  "version": "3.4.11"
+  "version": "3.4.12"
  },
  {
   "categories": [
@@ -22866,7 +22994,7 @@
    "Support for XZuFi 2.2.0 and 2.3.1"
   ],
   "forge_path": "fitko/pvog/produkt/bibliotheken/pv-testdatengenerator",
-  "last_activity": "2026-12-18T07:18:56.802Z",
+  "last_activity": "2026-12-28T07:40:31.808Z",
   "license": "EUPL-1.2",
   "long_desc": "The Test Data Generator is a Java library for generating technically valid XZuFi test data in the Portalverbund Online-Gateway (PVOG). The library offers comprehensive capabilities to create, edit, and export arbitrary combinations of XZuFi data using simple methods in various output formats. It supports all common XZuFi test cases in the PVOG with technical validation against the XZuFi XSD schema. Generated test data can be provided as XML files or PVOG transfer messages in the formats XZuFi 2.2.0 and 2.3.1. The library uses an internal meta-model and builder pattern for flexible configuration with minimal and maximal examples to generate XZuFi data containing only mandatory fields or completely filled business objects.\n",
   "maintenance": "internal",
@@ -22906,7 +23034,7 @@
    "Shared helper classes and methods for the PVOG"
   ],
   "forge_path": "fitko/pvog/produkt/bibliotheken/pv-utils",
-  "last_activity": "2026-12-18T07:18:35.161Z",
+  "last_activity": "2026-12-28T10:18:47.199Z",
   "license": "EUPL-1.2",
   "long_desc": "This software library is a component of the Portalverbund Online Gateway (PVOG), which is used by several other projects within the PVOG. The PVOG is the central digital infrastructure in Germany that facilitates access to online public administration services. It links the administrative portals and editorial systems of the federal and state governments. The PVOG provides access to data from all state editorial systems, as well as data from the federal editorial system, enabling citizens nationwide to access all online administrative services.\n",
   "maintenance": "internal",
@@ -22914,7 +23042,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-15",
+  "released": "2026-12-23",
   "repo": "https://gitlab.opencode.de/fitko/pvog/bibliotheken/pv-utils",
   "repo_key": "gitlab.opencode.de/fitko/pvog/bibliotheken/pv-utils",
   "short_desc": "Basic library in the Portalverbund Online-Gateway (PVOG) for shared helper-classes and -methods.",
@@ -22922,7 +23050,7 @@
   "source": "DE/openCode",
   "tier": "publiccode",
   "upstream_id": 10879,
-  "version": "1.2.2"
+  "version": "1.2.3"
  },
  {
   "categories": [
@@ -22949,7 +23077,7 @@
    "Uses the Java annotations from the PVOG pv_schema_annotation library to flag some fields of those XZuFi classes."
   ],
   "forge_path": "fitko/pvog/produkt/bibliotheken/pv-warteschlange",
-  "last_activity": "2026-12-18T07:18:39.696Z",
+  "last_activity": "2026-12-28T10:19:24.656Z",
   "license": "EUPL-1.2",
   "long_desc": "The PV Warteschlange is a Java/Spring library for the persistent, database-backed management of queue elements. It enables reliable buffering, retrieval, and processing of entries even across restarts, making it particularly suitable for robust, asynchronous processing workflows in distributed domain-specific procedures. In the PVOG context, the library supports the stable operation of backend processes in which messages or tasks must not be lost. It is suitable for use in IT environments where reliability, traceability, and controlled processing are key requirements.\n",
   "maintenance": "internal",
@@ -22988,7 +23116,7 @@
   ],
   "forge_path": "fitko/pvog/produkt/bibliotheken/pv-frontend-configs",
   "landing": "https://produktportal.pvog.fitko.de/",
-  "last_activity": "2026-12-18T22:05:13.601Z",
+  "last_activity": "2026-12-23T09:17:50.557Z",
   "license": "EUPL-1.2",
   "long_desc": "PV-Frontend-Configs is a collection of reusable and combinable configurations for multiple frontend projects in the PVOG. The package is distributed as an npm package, published via a package registry (e.g., GitLab). Currently includes modular configurations for Prettier and ESLint.\n",
   "maintenance": "internal",
@@ -22996,7 +23124,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-24",
+  "released": "2026-12-23",
   "repo": "https://gitlab.opencode.de/fitko/pvog/bibliotheken/pv-frontend-configs",
   "repo_key": "gitlab.opencode.de/fitko/pvog/bibliotheken/pv-frontend-configs",
   "short_desc": "Collection of reusable and combinable configurations for frontend projects in the Portalverbund Online-Gateway (PVOG).\n",
@@ -23004,7 +23132,7 @@
   "source": "DE/openCode",
   "tier": "publiccode",
   "upstream_id": 10461,
-  "version": "2.0.5"
+  "version": "2.0.6"
  },
  {
   "categories": [
@@ -23033,7 +23161,7 @@
    "Links to PVOG services and additional resources"
   ],
   "forge_path": "fitko/pvog/produkt/produktportal",
-  "last_activity": "2026-12-16T14:10:18.341Z",
+  "last_activity": "2026-12-22T09:18:06.209Z",
   "license": "EUPL-1.2",
   "long_desc": "The PVOG landing page is part of the Portalverbund-Onlinegateway project and serves as an overview and technical documentation for PVOG. It is a web application based on Docusaurus. The content includes general information about the structure and functionality of PVOG, guides for using the provided APIs, downloads of manuals and concepts, and current information in the form of blog posts, changelogs, and events.\n",
   "maintenance": "internal",
@@ -23073,7 +23201,7 @@
   ],
   "forge_path": "fitko/pvog/produkt/sammlerdienst",
   "landing": "https://pvog.fitko.de/docs/sammlerdienst/ueberblick/",
-  "last_activity": "2026-12-21T13:18:33.178Z",
+  "last_activity": "2026-12-28T10:21:14.035Z",
   "license": "EUPL-1.2",
   "long_desc": "Der Sammlerdienst ist eine Komponente des Online-Gateways des Portalverbunds. Die Aufgabe des Sammlerdienstes ist das Aufnehmen von Leistungen aus den Redaktionssystemen der L\u00e4nder und des Bundes. Die Leistungen werden dabei gepr\u00fcft und an die anderen Komponenten des Online-Gateways verteilt. Der Sammlerdienst importiert Leistungen im XZuFi Standard (derzeit 2.2.0 und 2.3.1), welcher durch die Firma Teleport i.A. gepflegt wird. Die Daten durchlaufen im Sammlerdienst eine mehrstufige Verarbeitungspipeline. Hierbei werden die Informationen aufgenommen, validiert, auf \u00c4nderungen gepr\u00fcft und weitergeleitet.\nDer Sammlerdienst ist eine auf Spring Boot basierende Java-Anwendung. Zur Datenhaltung wird eine relationale Datenbank (PostgreSQL) verwendet.\n",
   "maintenance": "internal",
@@ -23208,7 +23336,7 @@
   ],
   "forge_path": "fitko/pvog/produkt/bibliotheken/xzufi-konverter",
   "landing": "https://produktportal.pvog.fitko.de/docs/konverter/ueberblick/",
-  "last_activity": "2026-12-18T07:19:17.763Z",
+  "last_activity": "2026-12-28T07:40:16.949Z",
   "license": "EUPL-1.2",
   "long_desc": "Die Aufgabe des XZuFi-Konverters ist es, die vollst\u00e4ndige Umstellung auf neue XZuFi-Standards zu unterst\u00fctzen. In Form einer Java-Bibliothek erlaubt er die Transformation der XML- oder Objektdaten im PVOG zwischen verschiedenen Versionen des XZuFi-Standards. Aktuell werden die Versionen 2.2 und 2.3 unterst\u00fctzt. Zus\u00e4tzlich wird ein Web-Dienst bereitgestellt, der die Konverter-Bibliothek verwendet, um die Konverter-Funktionalit\u00e4t \u00fcber eine REST-API zur einfachen Nachnutzung anzubieten. Die Bibliothek wurde mit Java entwickelt und kann in entsprechenden Java-Backends als Dependency eingebunden werden. Der Konverter unterst\u00fctzt ausschlie\u00dflich Objekte die das PVOG verarbeitet: Leistung, Spezialisierung, Organisationseinheit, Onlinedienst, Formular, Zust\u00e4ndigkeitTransferObjekt.\n",
   "maintenance": "internal",
@@ -23334,7 +23462,7 @@
   ],
   "forge_path": "geoinformationssystem-gis/qfield",
   "landing": "https://qfield.org",
-  "last_activity": "2026-12-17T18:30:23.022Z",
+  "last_activity": "2026-12-26T00:00:13.310Z",
   "license": "GPL-2.0-or-later",
   "long_desc": "QField is the mobile data collection app for QGIS.\nProjects are prepared in QGIS on the desktop and taken to the field on a phone or tablet.\nDeveloped and maintained by OPENGIS.ch, with professional support and hosted cloud services available.\n\n## Features\n\n### 1. Field work\n\n- Simple user interface designed for touch screens\n- Highly configurable data entry forms\n- Adaptable to any data model\n- Capture photos and attach them to features\n- Connect external GNSS receivers over Bluetooth\n- Store positioning accuracy alongside recorded points for quality assurance\n- Print to mobile printers or to PDF\n\n### 2. Spatial data management\n\n- Supports raster, vector, mesh and point cloud data in a range of industry-standard formats\n    - _Raster formats include_: GeoPackage, GeoTIFF, GRASS, ArcInfo binary and ASCII grids, ERDAS Imagine, SDTS, PostgreSQL/PostGIS and [other GDAL-supported formats](https://gdal.org/drivers/raster/index.html).\n    - _Vector formats include_: GeoPackage, Esri shapefiles, GRASS, SpatiaLite, PostgreSQL/PostGIS, vector tiles and [other OGR-supported formats](https://gdal.org/drivers/vector/index.html).\n    - _Point cloud formats_: LAS/LAZ and EPT datasets.\n- Access a",
   "maintenance": "internal",
@@ -24433,7 +24561,7 @@
    "Datenexport in Excel"
   ],
   "forge_path": "samarbeid/samarbeid",
-  "last_activity": "2026-12-21T09:21:31.637Z",
+  "last_activity": "2026-12-28T06:12:17.144Z",
   "license": "MIT",
   "long_desc": "Samarbeid ist eine web-basierte Kollaborationsl\u00f6sung, welche speziell f\u00fcr Teams und kleine Organisationen entwickelt ist, die fallbasiert arbeiten. Mit samarbeid k\u00f6nnen ohne Einbindung von IT-Spezialisten ganz unterschiedliche Arbeitsabl\u00e4ufe digitalisiert werden. Das umfasst Aufgabenmanagement, flexible Workflows sowie das Erfassen und Nutzen aller Daten und Dokumente, die in den Arbeitsabl\u00e4ufen entstehen. Samarbeid kann auf eigenen Servern gehostet werden, so dass volle Souver\u00e4nit\u00e4t \u00fcber Daten, Prozesse  und IT-Budget besteht. Zudem sind [Managed Hosting L\u00f6sungen f\u00fcr samarbeid](https://www.samarbeid.org/samarbeid-hosting/) verf\u00fcgbar. Durch die Nutzung von samarbeid schafft sich das Team oder die Organisation einen zentralen Ort f\u00fcr alle Prozesse, Aufgaben,  Dokumente, Daten und Chats. Mit dem Feature der Zuarbeit k\u00f6nnen auch Externe leicht in die Arbeitsabl\u00e4ufe integriert werden. Es ist eine ausf\u00fchrliche und aktuelle [Awendungs-Dokumentation f\u00fcr samarbeid](https://www.samarbeid.org/support/) sowie ein Community-Support verf\u00fcgbar.",
   "maintenance": "community",
@@ -24477,7 +24605,7 @@
   ],
   "forge_path": "savapage/savapage-make",
   "landing": "https://savapage.org/",
-  "last_activity": "2026-12-10T19:01:24.646Z",
+  "last_activity": "2026-12-25T18:00:33.846Z",
   "license": "AGPL-3.0-or-later",
   "long_desc": "**SavaPage** is an open source print portal for GNU/Linux servers built on open standards (HTML5, IPP) and commodity hardware, with no cloud dependencies, no client apps, and no client-side printer drivers required.\nDesigned for universities, municipalities, public agencies, and enterprises, SavaPage decouples user workstations from physical printer hardware:\n- **Strict Gatekeeper Security:** Physical printers stay isolated behind a GNU/Linux\n  server, shielding vulnerable printer firmware from local networks and the internet.\n\n- **SafePages Browser Sandbox:** Users inspect pages, remove unwanted sheets,\n  apply virtual letterheads, export clean PDFs, or release print jobs from any\n  HTML5-capable browser.\n\n- **Flexible Print Collection & Release:** Supports browser upload, Mail Print,\n  driverless IPP Everywhere / Zeroconf, and secure pull-printing via web app,\n  PIN codes, or NFC/RFID smartcard readers.\n\n- **Enterprise & Campus Integrations:** Connects natively to LDAP/AD,\n  Keycloak/OAuth SSO, Nextcloud, and Moodle, with built-in quotas, prepaid\n  vouchers, Delegated Print, Job Tickets, Point-of-Sale, and payment gateways.\n",
   "maintenance": "contract",
@@ -24948,7 +25076,7 @@
    "Single Sign-On and role-based access management (Keycloak)"
   ],
   "forge_path": "wuerzburg/smart-city-hub",
-  "last_activity": "2026-12-16T13:35:53.188Z",
+  "last_activity": "2026-12-22T10:30:27.603Z",
   "license": "MIT",
   "long_desc": "The Smart City Hub (SCH) is a modular platform providing municipalities with shared infrastructure for data management, application hosting, and access control. It was developed as part of the Smart Cities model project \"Smarte Region W\u00fcrzburg\" and is designed as open-source software for reuse by other municipalities.\n\n**Data Market**\nThe SCH provides a central data market through which data from various sources can be ingested, processed, and made available to other applications. ETL processes enable transformation and forwarding of data, e.g. to an open data portal.\n\n**Application Hosting**\nAn integrated app store allows authorized users to independently install and manage applications. The platform supports multi-tenant group hierarchies for simultaneous use by multiple administrative units.\n\n**Identity and Access Management**\nKeycloak provides centralized Single Sign-On (SSO) and role-based access control across all connected services. Data management is designed to be GDPR-compliant.\n",
   "maintenance": "contract",
@@ -25038,7 +25166,7 @@
   ],
   "forge_path": "bad-belzig/smart-village-app",
   "landing": "https://smart-village.app",
-  "last_activity": "2026-12-16T16:56:11.945Z",
+  "last_activity": "2026-12-28T07:43:06.536Z",
   "license": "GPL-3.0-or-later",
   "long_desc": "The Smart Village App is an information and service app. In addition to administrative services, which are made available in bundled form via the app, locals and tourists can obtain information on and from the respective municipality. For example, hiking routes are provided via the app, local news and events are published, and basic public services are offered. Citizens can use the Smart Village App to report current issues or learn about administrative services, among other things. The Smart Village App thus contributes to improving the exchange of information between administrations and citizens. It was developed by municipalities for municipalities and is adaptable to the individual needs of each city or town. Counties and municipal associations also use the Smart Village App for their areas. All participating municipalities are in constant exchange with one another. The goal of this network is to facilitate work sharing: the joint creation and utilization of synergies from the ideas and experiences of the participants reduces costs and helps launch new apps more successfully. The Smart Village App is a nationwide offering that has already been implemented in numerous municipali",
   "maintenance": "contract",
@@ -25596,7 +25724,7 @@
   ],
   "forge_path": "zki.de/ak-sec/test-goat-anwendungen/sni-weiterleitung-1",
   "landing": "https://gitlab.opencode.de/zki.de/ak-sec/test-goat-anwendungen/sni-weiterleitung-1",
-  "last_activity": "2026-12-11T17:30:04.158Z",
+  "last_activity": "2026-12-22T17:46:00.712Z",
   "license": "EUPL-1.2",
   "long_desc": "\ud83d\udee0\ufe0f\ud83d\udea7\u2753Security-Advice: Die Inhalte dieses Repositorys sind Ergebnisse und Gegenstand von Tests und Ver\u00e4nderungen. Sie k\u00f6nnen deshalb nur in diesem Sinne verwendet werden.\n\nTexte zwischen den Bot-Markern \ud83e\udd16\u25b6\ufe0f und \ud83e\udd16\u25c0\ufe0f k\u00f6nnen KI-generierte Bestandteile enthalten.\n\n\ud83e\udd16\u25b6\ufe0f\n\nEntstanden im ZKI-Arbeitskreis Informationssicherheit. Ein Cluster mit \u00f6ffentlicher Adresse reicht bestimmte Namen an einen Knoten weiter, der selbst keine hat, etwa \u00fcber WireGuard. Auf Port 443 liest Traefik nur den Namen aus dem TLS-Handschlag und gibt die Verbindung unver\u00e4ndert weiter; Zertifikat und Schl\u00fcssel bleiben beim Ziel. Auf Port 80 geht nur die HTTP-01-Pr\u00fcfung von Let's Encrypt an das Ziel, alles andere wird auf https umgeleitet.\n\nWas der Baustein nicht leistet, steht in RESTRISIKEN.md: Der weiterleitende Cluster kann sich mit einem eigenen Zertifikat als Ziel ausgeben, und das Ziel sieht ihn statt der Besucher als Absender.\n\n\ud83e\udd16\u25c0\ufe0f",
   "maintenance": "community",
@@ -26425,7 +26553,7 @@
    "Self-hostable backend based on Supabase"
   ],
   "forge_path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/sports-athletic",
-  "last_activity": "2026-12-21T01:13:29.168Z",
+  "last_activity": "2026-12-28T01:11:29.931Z",
   "license": "Apache-2.0",
   "long_desc": "Sports Athletic is an open training platform for sports clubs and associations. It consists of three parts that work together.\nThe mobile app (React Native, Expo) is for athletes. It guides them through daily trainings, short trainings such as warm up, mobility or stability, and their own trainings. The app shows progress and performance data, for example as a radar chart, and supports many sports such as handball, soccer, basketball or volleyball.\nThe web dashboard (React, Vite) is for trainers. They manage teams, invite athletes with an invite code and see evaluations of their training status.\nThe backend uses Supabase with PostgreSQL functions. Sign-in uses a one-time code sent by email. The platform can be fully self-hosted.\nDeveloped on behalf of Handballverband Schleswig-Holstein e.V. under the \"Landesprogramm offene Innovation\" in Schleswig-Holstein.",
   "maintenance": "internal",
@@ -26775,7 +26903,7 @@
   ],
   "forge_path": "fitko/pvog/produkt/suchclient",
   "landing": "https://pvog.fitko.net",
-  "last_activity": "2026-12-20T22:03:22.519Z",
+  "last_activity": "2026-12-28T11:24:28.436Z",
   "license": "EUPL-1.2",
   "long_desc": "This single-page application provides citizens with a powerful, easy-to-use platform to find and display administrative services, online offerings and points of contact in the Portalverbund Online-Gateway (PVOG). It serves as a reference implementation and a production-ready example, consolidating offerings from the federal government, states and municipalities, organizing them clearly and enabling precise search using various filtering and sorting options. In addition to detailed information about points of contact and online services, the modules of administrative services transmitted via XZuFi, as well as related business objects, are prepared for easy viewing. The user interface is accessible, optimized for different devices and currently available in German and English.\n",
   "maintenance": "internal",
@@ -26911,7 +27039,7 @@
   "fallback_repo": "https://gitlab.opencode.de/bad-belzig/sva-studio/sva-studio.git",
   "forge_path": "bad-belzig/sva-studio/sva-studio",
   "landing": "https://smart-village.app",
-  "last_activity": "2026-12-20T22:54:18.256Z",
+  "last_activity": "2026-12-27T23:03:46.288Z",
   "license": "EUPL-1.2",
   "long_desc": "SVA Studio modernisiert das Redaktionssystem der Smart Village App zu einer integrierten, API-first ausgerichteten Plattform f\u00fcr Kommunen und andere \u00f6ffentliche Organisationen. Das System b\u00fcndelt Content-Management, Identit\u00e4ts- und Rechteverwaltung, Design- und Modulkonfiguration sowie die Anbindung externer Fachverfahren in einer erweiterbaren Webanwendung. Der Schwerpunkt liegt auf typsicherer, modularer Architektur, nachnutzbaren Schnittstellen, sicherem Betrieb und der Unterst\u00fctzung kommunaler Redaktions- und Verwaltungsprozesse.",
   "maintenance": "community",
@@ -28430,7 +28558,7 @@
    "Construction sites"
   ],
   "forge_path": "urbo-community/urbo",
-  "last_activity": "2026-12-21T01:58:41.910Z",
+  "last_activity": "2026-12-28T01:54:15.967Z",
   "license": "EUPL-1.2",
   "long_desc": "Urbo is an open source city app platform that retrieves services and information from various sources and makes them available on a single platform for citizens.\n\nThe app accesses data from city-specific backends and bundles the available content into thematic-functional modules. Cities configure which modules are active and adapt the branding to their own identity.\n\nUrbo is developed and maintained by SWCode, with support from the federal funding programme \"Modellprojekte Smart Cities (MPSC)\" of the Kreditanstalt f\u00fcr Wiederaufbau (KfW) and the Bundesministerium des Innern und f\u00fcr Heimat (BMI).\n",
   "maintenance": "contract",
@@ -28640,7 +28768,7 @@
   ],
   "forge_path": "sh/digitalhub-sh/landesprogramm-offene-innovationen/vereinfacht",
   "landing": "https://vereinfacht.digital/",
-  "last_activity": "2026-12-09T01:12:54.959Z",
+  "last_activity": "2026-12-23T01:18:47.633Z",
   "license": "MIT",
   "long_desc": "**vereinfacht** is an open\u2011source, web\u2011based club management software, designed to digitize core organizational tasks for nonprofit and volunteer-based associations. It replaces paper forms and manual processes with flexible, multilingual online membership applications, customizable to each club's branding, structure, and member\u2011type needs. It includes an descriptive management interface and is built on an open source tools and dependencies, supporting smooth integration and self\u2011hosting at no cost.\n",
   "maintenance": "internal",
@@ -29062,7 +29190,6 @@
  {
   "categories": [
    "digital-citizenship",
-   "content-management",
    "document-management"
   ],
   "contacts": [
@@ -29088,7 +29215,7 @@
   ],
   "forge_path": "vivodepot/vivodepot",
   "landing": "https://vivodepot.de/?von=github",
-  "last_activity": "2026-12-21T06:15:51.148Z",
+  "last_activity": "2026-12-27T14:24:53.629Z",
   "license": "EUPL-1.2",
   "long_desc": "Anyone who applies for something hands over the same details again and again, and every office wants them in its own format. That means retyping, or the records stay with whoever received them once.\nVivodepot keeps the records with the person. They sit in one encrypted file the person holds, for one's own life. The application is a single HTML file and runs in the browser. To serve a recipient, the person hands out an extract in an open format such as FHIR. Without the person's action the application sends no data from the depot to any server. Only when the person explicitly chooses \"Send link\" or \"Share securely\" is an encrypted file made for share.vivodepot.de; the person uploads it there themselves, and the key is only in the link.\nThe source code of the application core is open (EUPL-1.2). The core can be rebuilt from the public source code; the shipped products cannot. From version v1.0.1075, Vivodepot's own templates carry a separate short notice (LICENSING.md).\n",
   "maintenance": "internal",
@@ -29096,7 +29223,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-20",
+  "released": "2026-12-27",
   "repo": "https://gitlab.opencode.de/vivodepot/vivodepot",
   "repo_key": "gitlab.opencode.de/vivodepot/vivodepot",
   "short_desc": "Application with an open-source core that lets people keep their own records and hand out extracts where they are needed.\n",
@@ -29104,7 +29231,7 @@
   "source": "DE/openCode",
   "tier": "publiccode",
   "upstream_id": 10391,
-  "version": "1.0.1101"
+  "version": "1.0.1118"
  },
  {
   "categories": [
@@ -29794,7 +29921,7 @@
   ],
   "forge_path": "xleitstelle/xmas-core",
   "landing": "https://xleitstelle.usercontent.opencode.de/xmas-core/",
-  "last_activity": "2026-12-21T12:58:08.719Z",
+  "last_activity": "2026-12-28T01:45:09.262Z",
   "license": "EUPL-1.2+",
   "long_desc": "XMAS-Core bildet die Anwendungsschemas der [XLeitstelle](https://xleitstelle.de) als [Pydantic](https://pydantic.dev)-Modelle ab und dient als Bibliothek f\u00fcr darauf aufbauende Anwendungen, etwa das [XMAS-Plugin](https://gitlab.opencode.de/xleitstelle/xmas-plugin) und die [XMAS-App](https://gitlab.opencode.de/xleitstelle/xmas-app). Das CLI-Tool `xmas` stellt dieselben Funktionen bereit.\n\nDie Python-Repr\u00e4sentation der Anwendungsschemas wird aus den zugrundeliegenden UML-Modellen erzeugt. Kodierung, Speicherung, Migration und Stilregeln werden generisch aus den Modell-Metadaten gesteuert statt durch klassenspezifischen Code.\n\nUnterst\u00fctzt werden derzeit:\n- [XPlanung](https://xleitstelle.de/xplanung)\n- [XTrasse](https://xleitstelle.de/xtrassexbreitband)\n- [XW\u00e4rmeplan](https://xleitstelle.de/releases/objektartenkatalogWaermeplan)\n",
   "maintenance": "internal",
@@ -29843,7 +29970,7 @@
   ],
   "forge_path": "xleitstelle/xmas-plugin",
   "landing": "https://xleitstelle.usercontent.opencode.de/xmas-plugin/",
-  "last_activity": "2026-12-21T12:08:47.728Z",
+  "last_activity": "2026-12-28T01:46:30.547Z",
   "license": "EUPL-1.2-or-later",
   "long_desc": "Das **X**Leistelle **m**odelgetriebene **A**nwendungs**s**chema Plugin ist eine QGIS-Erweiterung zur Visualisierung, Erfassung und Bearbeitung von Daten nach Standards und Spezifikationen der [XLeitstelle](https://xleitstelle.de).\n\nUnterst\u00fctzt werden derzeit:\n\n- der verbindliche Standard f\u00fcr r\u00e4umliche Planwerke [XPlanung](https://xleitstelle.de/xplanung)\n\n- der Standard f\u00fcr Leitungsnetze und trassenf\u00f6rmige Planungen [XTrasse](https://xleitstelle.de/xtrassexbreitband)\n\n- der Entwurf eines Standards f\u00fcr kommunale W\u00e4rmeplanungen nach WPG [XWaermeplan](https://xleitstelle.de/releases/objektartenkatalogWaermeplan)\n\nZus\u00e4tzlich wird die komplement\u00e4re Webanwendung [XMAS-App](https://gitlab.opencode.de/xleitstelle/xmas-app) ben\u00f6tigt.",
   "maintenance": "internal",
@@ -29941,7 +30068,7 @@
   ],
   "forge_path": "zammad/zammad",
   "landing": "https://zammad.com/",
-  "last_activity": "2026-12-21T13:10:53.949Z",
+  "last_activity": "2026-12-23T22:58:34.302Z",
   "license": "AGPL-3.0-only",
   "long_desc": "# Welcome to Zammad\nAre you juggling countless customer inquiries and tickets across multiple channels? Struggling to keep your support team on the same page? Or spending more time managing your helpdesk than delivering exceptional support to your customers?\nZammad is your Swiss Army knife - a web-based, open-source helpdesk and customer support platform for ticket management, knowledge base and SLA tracking, available as SaaS or self-hosted in your own environment, packed with features to streamline customer communication across channels like email, chat, telephone and social media. Also known as a ticket system, customer service platform or shared inbox: one place for all your customer requests.\n## The Zammad software: open source under the AGPL\nThe Zammad software is and will stay open source. It is licensed under the GNU AGPLv3. The source code is [available on GitHub](https://github.com/zammad/zammad) and owned by the [Zammad Foundation](https://zammad-foundation.org/), which is independent of commercial providers such as Zammad GmbH.\n## Development by Zammad GmbH and the community\nThe development of Zammad is carried out by the [amazing team of people](https://zammad.com/en/c",
   "maintenance": "internal",
@@ -29991,7 +30118,7 @@
   ],
   "forge_path": "zki.de/ak-sec/test-goat-anwendungen/zammad-opencode-1",
   "landing": "https://gitlab.opencode.de/zki.de/ak-sec/test-goat-anwendungen/zammad-opencode-1",
-  "last_activity": "2026-12-21T12:56:20.997Z",
+  "last_activity": "2026-12-22T21:14:15.557Z",
   "license": "EUPL-1.2 AND AGPL-3.0-only",
   "long_desc": "\ud83d\udee0\ufe0f\ud83d\udea7\u2753Security-Advice: Die Inhalte dieses Repositorys sind Ergebnisse und Gegenstand von Tests und Ver\u00e4nderungen. Sie k\u00f6nnen deshalb nur in diesem Sinne verwendet werden.\n\nTexte zwischen den Bot-Markern \ud83e\udd16\u25b6\ufe0f und \ud83e\udd16\u25c0\ufe0f k\u00f6nnen KI-generierte Bestandteile enthalten.\n\n\ud83e\udd16\u25b6\ufe0f\n\nEntstanden im ZKI-Arbeitskreis Informationssicherheit als eine von zwei Varianten desselben Ticketsystems. Diese baut das Image selbst aus dem openCode-Spiegel zammad/zammad am festen Commit, mit der Bauanleitung des Herstellers und Basis-Images per Digest, und versieht es auf openCode mit Signatur, SBOM, VEX und SLSA-Provenance. Die andere (zammad-1) bezieht das Image vom Hersteller. Betrieb und H\u00e4rtung sind gleich; VERGLEICH.md zeigt, was der eigene Bau an belegbaren Aussagen bringt.\n\nWas offen ist, steht in RESTRISIKEN.md, vor allem: Der Bau ist nicht bitgleich wiederholbar, weil die Bauanleitung zur Bauzeit Pakete aktualisiert.\n\n\ud83e\udd16\u25c0\ufe0f",
   "maintenance": "community",
@@ -30051,6 +30178,100 @@
   "tier": "publiccode",
   "upstream_id": 13619,
   "version": "7.2.1"
+ },
+ {
+  "categories": [
+   "it-security",
+   "compliance-management",
+   "application-development"
+  ],
+  "contacts": [
+   "Ilya Sibiryakov"
+  ],
+  "country": "DE",
+  "desc_en": "Local stdio Model Context Protocol server implementing ZTDS RFC v1.0 in-memory PII sanitization for AI agents.",
+  "desc_lang": "en",
+  "desc_src": "Lokaler stdio-MCP-Server zur Zero-Trust-Bereinigung personenbezogener Daten im RAM nach ZTDS RFC v1.0.",
+  "desc_src_lang": "de",
+  "dev_status": "stable",
+  "entry_url": "https://gitlab.opencode.de/OC000198424220/ztds-mcp",
+  "fallback_repo": "https://gitlab.opencode.de/OC000198424220/ztds-mcp.git",
+  "features": [
+   "Local stdio MCP server with zero external network egress prior to sanitization",
+   "Volatile-memory (RAM) deterministic reversible tokenization for agent tool loops",
+   "Compatible with MCP-enabled AI assistants, coding tools, and local orchestration",
+   "Zero telemetry and zero external cloud subprocessor chain (GDPR Art. 28 alignment)",
+   "Local cryptographic compliance receipts for verifiable audit workflows",
+   "Aligned with ZTDS RFC v1.0 and IETF draft-sibiryakov-ztds-protocol"
+  ],
+  "forge_path": "OC000198424220/ztds-mcp",
+  "last_activity": "2026-12-24T16:33:31.732Z",
+  "license": "Apache-2.0",
+  "long_desc": "The ZTDS MCP Server is the open-source Model Context Protocol (MCP) reference server implementing Zero-Trust Data Sanitization (ZTDS RFC v1.0, IETF draft-sibiryakov-ztds-protocol: https://datatracker.ietf.org/doc/draft-sibiryakov-ztds-protocol/).\n\nRunning locally over standard I/O without cloud dependencies or telemetry, it sanitizes sensitive identifiers and personally identifiable information directly inside local volatile memory (RAM) before AI assistants, IDE copilots, or agent tool loops transmit context to external language models. Deterministic reversible tokenization keeps agent reasoning coherent while keeping raw values confined to the local perimeter, supporting technical risk minimization under GDPR Art. 32 and Art. 28 as well as EU AI Act governance controls.\n\nThe server produces local integrity receipts for auditability and runs cleanly in isolated environments. Full protocol documentation is available at https://ztds.ai/mcp/, and accredited implementations are cataloged neutrally at https://ztds.ai/registry/.\n",
+  "maintenance": "community",
+  "name": "ZTDS MCP Server",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "released": "2026-12-03",
+  "repo": "https://gitlab.opencode.de/OC000198424220/ztds-mcp",
+  "repo_key": "gitlab.opencode.de/oc000198424220/ztds-mcp",
+  "repo_owner": "ZTDS AI Consortium",
+  "short_desc": "Local stdio Model Context Protocol server implementing ZTDS RFC v1.0 in-memory PII sanitization for AI agents.",
+  "software_type": "standalone/backend",
+  "source": "DE/openCode",
+  "tier": "publiccode",
+  "upstream_id": 15778,
+  "version": "1.2.2"
+ },
+ {
+  "categories": [
+   "it-security",
+   "compliance-management",
+   "application-development"
+  ],
+  "contacts": [
+   "Ilya Sibiryakov"
+  ],
+  "country": "DE",
+  "desc_en": "Local in-memory PII sanitization library implementing the open ZTDS RFC v1.0 protocol for AI and RAG workflows.",
+  "desc_lang": "en",
+  "desc_src": "Lokale RAM-Bibliothek zur Zero-Trust-Anonymisierung personenbezogener Daten nach ZTDS RFC v1.0 fuer KI-Workflows.",
+  "desc_src_lang": "de",
+  "dev_status": "stable",
+  "entry_url": "https://gitlab.opencode.de/OC000198424220/ztds-python",
+  "fallback_repo": "https://gitlab.opencode.de/OC000198424220/ztds-python.git",
+  "features": [
+   "Zero external network egress prior to sanitization in local volatile memory (RAM)",
+   "Deterministic reversible tokenization preserving syntactic context for AI workflows",
+   "Zero external runtime dependencies for reproducible, air-gapped deployment",
+   "Supports GDPR Art. 32 and Art. 28 technical safeguards and EU AI Act readiness",
+   "Conformance test vectors aligned with ZTDS RFC v1.0 and IETF draft-sibiryakov-ztds-protocol",
+   "Drop-in integration adapters for Python AI and RAG pipelines"
+  ],
+  "forge_path": "OC000198424220/ztds-python",
+  "last_activity": "2026-12-24T16:32:24.205Z",
+  "license": "MIT",
+  "long_desc": "The ZTDS Python Reference Implementation is the open-source Python library for Zero-Trust Data Sanitization (ZTDS RFC v1.0, IETF draft-sibiryakov-ztds-protocol: https://datatracker.ietf.org/doc/draft-sibiryakov-ztds-protocol/).\n\nIt sanitizes personally identifiable information and confidential fields directly inside local volatile memory (RAM) before any payload leaves the execution perimeter for external AI models, RAG pipelines, or automation agents. By enforcing zero external network egress prior to sanitization and deterministic reversible tokenization, it supports technical due diligence and statutory risk minimization under GDPR Art. 32 and Art. 28 as well as EU AI Act data governance expectations.\n\nThe library has zero runtime dependencies, ships with reproducible test vectors, and integrates cleanly with enterprise AI orchestration stacks. Full protocol specification and conformance guidance are published at https://ztds.ai/standard/, and accredited implementations are listed in the vendor-neutral registry at https://ztds.ai/registry/.\n",
+  "maintenance": "community",
+  "name": "ZTDS Python Reference Implementation",
+  "platforms": [
+   "linux",
+   "mac",
+   "windows"
+  ],
+  "released": "2026-11-29",
+  "repo": "https://gitlab.opencode.de/OC000198424220/ztds-python",
+  "repo_key": "gitlab.opencode.de/oc000198424220/ztds-python",
+  "repo_owner": "ZTDS AI Consortium",
+  "short_desc": "Local in-memory PII sanitization library implementing the open ZTDS RFC v1.0 protocol for AI and RAG workflows.",
+  "software_type": "library",
+  "source": "DE/openCode",
+  "tier": "publiccode",
+  "upstream_id": 15777,
+  "version": "1.1.3"
  },
  {
   "categories": [

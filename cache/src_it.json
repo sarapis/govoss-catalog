@@ -540,7 +540,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-10",
+  "released": "2026-12-27",
   "repo": "https://github.com/pcrt/albo-pretorio-joomla",
   "repo_key": "github.com/pcrt/albo-pretorio-joomla",
   "short_desc": "Online legal notice board (albo pretorio) for Joomla 5 and 6 sites of Italian public bodies: certified dates, sealed acts, automatic withdrawal.",
@@ -548,7 +548,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "10d0cb98-d53e-4ece-88b2-a49b02b3ff10",
-  "version": "1.2.3"
+  "version": "1.3.0"
  },
  {
   "active": true,
@@ -2540,7 +2540,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-20",
+  "released": "2026-12-23",
   "repo": "https://github.com/Comune-di-Montesilvano/ComunicaPA.git",
   "repo_key": "github.com/comune-di-montesilvano/comunicapa",
   "short_desc": "HUB open-source per l'invio massivo asincrono di comunicazioni della PA (TARI, avvisi, sanzioni) su PEC, Email, App IO, SEND, Postalizzazione.",
@@ -2548,7 +2548,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "e3bb9350-dc26-4137-a9b2-2af786d9fcf6",
-  "version": "v1.40.3"
+  "version": "v1.41.0"
  },
  {
   "active": true,
@@ -2888,7 +2888,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-12-17",
+  "released": "2026-12-20",
   "repo": "https://github.com/consiglionazionaledellericerche/cool-jconon",
   "repo_key": "github.com/consiglionazionaledellericerche/cool-jconon",
   "short_desc": "The system manages all the phases of a public call, from the publication, to the presentation of the application.",
@@ -2909,7 +2909,7 @@
    "AMA SpA L'Aquila",
    "SED SpA L'Aquila"
   ],
-  "version": "6.0.13"
+  "version": "6.0.14"
  },
  {
   "active": true,
@@ -3159,7 +3159,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-11-26",
+  "released": "2026-12-22",
   "repo": "https://github.com/Comune-di-Montesilvano/CruscottoPA",
   "repo_key": "github.com/comune-di-montesilvano/cruscottopa",
   "repo_owner": "Comune di Montesilvano",
@@ -3171,7 +3171,7 @@
   "used_by": [
    "Comune di Montesilvano"
   ],
-  "version": "0.27.1"
+  "version": "0.28.2"
  },
  {
   "active": true,
@@ -4207,7 +4207,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-10-22",
+  "released": "2026-12-25",
   "repo": "https://github.com/igorsmoleac/design-laravel-kit",
   "repo_key": "github.com/igorsmoleac/design-laravel-kit",
   "short_desc": "Composer package with Blade components compliant with Bootstrap Italia and the Italian Public Administration design guidelines.\n",
@@ -4218,7 +4218,7 @@
   "used_by": [
    "Agenzie digitali e system integrator della Pubblica Amministrazione italiana"
   ],
-  "version": "1.0.0"
+  "version": "1.0.2"
  },
  {
   "active": true,
@@ -5482,7 +5482,7 @@
    "web",
    "linux"
   ],
-  "released": "2026-12-17",
+  "released": "2026-12-22",
   "repo": "https://github.com/consiglionazionaledellericerche/epas",
   "repo_key": "github.com/consiglionazionaledellericerche/epas",
   "short_desc": "ePAS \u00e8 il nuovo sistema di rilevazione e gestione delle presenze del personale pensato per le specifiche esigenze degli Enti Pubblici di Ricerca.",
@@ -5496,7 +5496,7 @@
    "Consorzio LAMMA",
    "Ministero dei Trasporti"
   ],
-  "version": "2.48.0"
+  "version": "2.49.2"
  },
  {
   "active": true,
@@ -5810,7 +5810,7 @@
    "windows",
    "mac"
   ],
-  "released": "2026-12-05",
+  "released": "2026-12-25",
   "repo": "https://github.com/eullm/eullm",
   "repo_key": "github.com/eullm/eullm",
   "repo_owner": "I3K Technologies Srl",
@@ -5819,7 +5819,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "16acf815-4cb2-4b97-aeeb-cca79049b13d",
-  "version": "0.10.40"
+  "version": "0.10.71"
  },
  {
   "active": true,
@@ -7434,7 +7434,7 @@
    "linux"
   ],
   "released": "2026-10-20",
-  "repo": "https://gitlab.com/regione-sardegna/gestione-minori.git",
+  "repo": "https://gitlab.com/regione-sardegna/gestione-minori",
   "repo_key": "gitlab.com/regione-sardegna/gestione-minori",
   "short_desc": "Web platform where residential care homes, social services, prosecutors and the juvenile court follow together the minors placed in residential care.",
   "software_type": "standalone/web",
@@ -16523,7 +16523,7 @@
    "ios",
    "android"
   ],
-  "released": "2026-12-18",
+  "released": "2026-12-23",
   "repo": "https://github.com/pagopa/io-app",
   "repo_key": "github.com/pagopa/io-app",
   "repo_owner": "https://www.pagopa.it/",
@@ -16532,7 +16532,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "af6056fc-b2b2-4d31-9961-c9bd94e32bd4",
-  "version": "3.46.0-rc.5"
+  "version": "3.46.0-rc.8"
  },
  {
   "active": true,
@@ -16643,7 +16643,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-14",
+  "released": "2026-12-21",
   "repo": "https://github.com/italia/design-comuni-plone-theme",
   "repo_key": "github.com/italia/design-comuni-plone-theme",
   "repo_owner": "RedTurtle Technology srl",
@@ -16764,7 +16764,7 @@
    "Unione Val di Bisenzio",
    "Unioncamere Emilia-Romagna"
   ],
-  "version": "12.19.3"
+  "version": "12.19.4"
  },
  {
   "active": true,
@@ -17237,13 +17237,13 @@
   ],
   "landing": "https://www.protocollicreativi.it/joomla-italia-theme-template-open-source-joomla-5-6",
   "license": "AGPL-3.0-or-later",
-  "long_desc": "The **Designers Italia school model** defines the content structure, design and\naccessibility of Italian school websites. It was published as a WordPress theme;\n**Italia Theme for Joomla** (named Joomla Italia Theme up to version 2.0.0) brings\nthe same model to Joomla, so schools running Joomla\ncan adopt it without changing CMS, rebuilding content or retraining staff.\n\nThe template only uses Joomla core features (articles, categories, menus, modules,\ncustom fields) and changes how they are presented. It provides all the page types of\nthe model with their fields already configured, 27 module positions and eight\ndedicated menu item types, Bootstrap Italia components and locally served fonts.\n\nVersion 2.0 supports Joomla 5 and 6, fixes several WCAG 2.1 AA accessibility issues,\nremoves 44 redundant files and ships 15 guides in Italian. Version 1.2.1 remains\navailable for sites still on Joomla 4.\n",
+  "long_desc": "The **Designers Italia school model** defines the content structure, design and\naccessibility of Italian school websites. It was published as a WordPress theme;\n**Italia Theme for Joomla** (named Joomla Italia Theme up to version 2.0.0) brings\nthe same model to Joomla, so schools running Joomla\ncan adopt it without changing CMS, rebuilding content or retraining staff.\n\nThe template only uses Joomla core features (articles, categories, menus, modules,\ncustom fields) and changes how they are presented. It provides all the page types of\nthe model with their fields already configured, 27 module positions and eight\ndedicated menu item types, Bootstrap Italia components and locally served fonts.\n\nVersion 2.0 supports Joomla 5 and 6, fixes several WCAG 2.1 AA accessibility issues,\nremoves 44 redundant files and ships 15 guides in Italian. Version 1.2.1 remains\navailable for sites still on Joomla 4.\n\n**Requirements:** Joomla 5 or 6, PHP 8.1 or later.\n",
   "maintenance": "internal",
   "name": "Italia Theme for Joomla",
   "platforms": [
    "web"
   ],
-  "released": "2026-11-07",
+  "released": "2026-12-27",
   "repo": "https://github.com/pcrt/italia-theme-for-joomla",
   "repo_key": "github.com/pcrt/italia-theme-for-joomla",
   "short_desc": "Joomla 5 and 6 template for Italian school websites, following the Designers Italia school model and built on Bootstrap Italia.",
@@ -17251,7 +17251,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "f26dbed2-ca55-4dc6-9a73-dabd7f9e53ee",
-  "version": "2.1.0"
+  "version": "2.1.1"
  },
  {
   "active": true,
@@ -20084,7 +20084,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-17",
+  "released": "2026-12-24",
   "repo": "https://gitlab.com/opencity-labs/area-personale/core",
   "repo_key": "gitlab.com/opencity-labs/area-personale/core",
   "repo_owner": "OpenCity Labs srl",
@@ -20572,7 +20572,7 @@
    "Comune di Villadossola",
    "Citt\u00e0 Metropolitana di Genova"
   ],
-  "version": "4.23.0"
+  "version": "4.24.0"
  },
  {
   "active": true,
@@ -20722,7 +20722,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-18",
+  "released": "2026-12-24",
   "repo": "https://gitlab.com/opencity-labs/sito-istituzionale/cms",
   "repo_key": "gitlab.com/opencity-labs/sito-istituzionale/cms",
   "repo_owner": "OpenCity Labs srl",
@@ -20984,7 +20984,7 @@
    "Comune di Ville di Fiemme",
    "Comune di Volano"
   ],
-  "version": "4.3.5"
+  "version": "4.4.1"
  },
  {
   "active": true,
@@ -21095,23 +21095,21 @@
   "country": "IT",
   "desc_en": "OpeNoise Map is a QGIS plugin to compute the noise level generated by point source or by road source at fixed receiver points and buildings",
   "desc_lang": "en",
-  "desc_src": "OpeNoise Map \u00e8 un plugin di QGIS per calcolare i livelli di rumore generati da sorgenti puntuali o stradali presso punti ricettori e edifici",
-  "desc_src_lang": "it",
   "dev_status": "stable",
   "fallback_repo": "https://github.com/Arpapiemonte/openoise-map.git",
   "features": [
    "Compute noise level"
   ],
   "license": "GPL-2.0-or-later",
-  "long_desc": "OpeNoise Map is a QGIS plugin to compute the noise level generated by point source or by road source at fixed receiver points and buildings.\nThe plugin allows to compute the noise level generated  by point source or by road source at fixed receiver points and buildings.  NMPB-Routes-96 and CNOSSOS method for road emission are implemented.\nPlease consider the following semplifications:  - the modelization is 2D;  - the geometrical divergence, atmospheric absorption and diffractions are taken into account;  - no reflections are calculated;  - the terrain is flat.\n",
+  "long_desc": "The plugin allows to compute the noise level generated by point source or by road source at fixed receiver points and buildings.\nAssigns dwellings and people living in dwellings to receiver points, according to 2002/49/EC Annex II and evaluates the harmful effects of ambient noise according to Annex III.\nPlease consider the following condition:\n- geometrical divergence\n- atmospheric absorption ISO 9613-1\n- pure diffraction without ground effects, for horizontal and vertical obstacles\n- modelization is 3D\n",
   "maintenance": "internal",
   "name": "Openoise Map - QGIS plugin",
   "platforms": [
    "web"
   ],
-  "released": "2019-05-20",
-  "repo": "https://github.com/Arpapiemonte/openoise",
-  "repo_key": "github.com/arpapiemonte/openoise",
+  "released": "2026-12-15",
+  "repo": "https://github.com/Arpapiemonte/openoise-map",
+  "repo_key": "github.com/arpapiemonte/openoise-map",
   "repo_owner": "Arpa Piemonte",
   "short_desc": "OpeNoise Map is a QGIS plugin to compute the noise level generated by point source or by road source at fixed receiver points and buildings",
   "software_type": "addon",
@@ -21121,7 +21119,7 @@
   "used_by": [
    "Comune di Torino"
   ],
-  "version": "1.2"
+  "version": "2.3"
  },
  {
   "active": true,
@@ -21533,7 +21531,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-20",
+  "released": "2026-12-25",
   "repo": "https://github.com/zero419-web/Panzer-Core-Framework",
   "repo_key": "github.com/zero419-web/panzer-core-framework",
   "short_desc": "Zero-Trust & Zero-Dependency security blueprint for PA field operators with Offline-First PWA, encrypted vault, and isolated Sandbox Viewer.",
@@ -23444,7 +23442,7 @@
    "windows",
    "linux"
   ],
-  "released": "2026-07-27",
+  "released": "2026-12-22",
   "repo": "https://github.com/isprambiente/pdnd-ruby-client.git",
   "repo_key": "github.com/isprambiente/pdnd-ruby-client",
   "short_desc": "Client Ruby per autenticazione e chiamata API PDND (Piattaforma Digitale Nazionale Dati).",
@@ -25267,7 +25265,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "0c1127af-c1cc-4c16-89d7-539cbaa3c430",
-  "version": "1.0.32"
+  "version": "1.0.34"
  },
  {
   "active": true,
@@ -32291,7 +32289,7 @@
    "linux",
    "web"
   ],
-  "released": "2026-12-05",
+  "released": "2026-12-23",
   "repo": "https://github.com/UniversitaDellaCalabria/unicms-template-unical",
   "repo_key": "github.com/universitadellacalabria/unicms-template-unical",
   "short_desc": "Universit\u00e0 della Calabria template for uniCMS",
@@ -32302,7 +32300,7 @@
   "used_by": [
    "Universit\u00e0 della Calabria - https://www.unical.it"
   ],
-  "version": "1.9.9"
+  "version": "1.9.10"
  },
  {
   "active": true,
@@ -32651,7 +32649,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-17",
+  "released": "2026-12-24",
   "repo": "https://github.com/Comune-di-Montesilvano/UtenzePA.git",
   "repo_key": "github.com/comune-di-montesilvano/utenzepa",
   "short_desc": "Gestionale per il patrimonio, le utenze, i fornitori e le fatture del Comune di Montesilvano.",
@@ -32659,7 +32657,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "57151f0b-06a8-416e-95bd-66a200fe6390",
-  "version": "v1.75.2"
+  "version": "v1.76.2"
  },
  {
   "active": true,
@@ -32819,7 +32817,7 @@
   "platforms": [
    "web"
   ],
-  "released": "2026-12-15",
+  "released": "2026-12-23",
   "repo": "https://github.com/Comune-di-Montesilvano/VarcoPA.git",
   "repo_key": "github.com/comune-di-montesilvano/varcopa",
   "short_desc": "Gateway API e hub dati dell'ente: raccoglie una volta i dati (es. anagrafe scuole MIUR) e li distribuisce a sito, moduli form.io e applicativi.",
@@ -32827,7 +32825,7 @@
   "source": "IT/developers-italia",
   "tier": "publiccode",
   "upstream_id": "02aa5b18-6511-4c23-ae2b-58b89b9d7211",
-  "version": "v0.1.6"
+  "version": "v0.2.0"
  },
  {
   "active": true,
